@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:53:37.097Z",
+  "generatedAt": "2026-11-30T12:54:56.992Z",
   "connected": true,
   "summary": "25 prioritized actions from real Search Console demand (top priority: /tools/fix-and-flip-calculator).",
   "items": [
@@ -7,120 +7,120 @@
       "type": "improve-meta",
       "target": "/tools/fix-and-flip-calculator",
       "category": "Fix & Flip",
-      "priority": 648,
-      "impressions": 324,
-      "position": 19.3,
-      "rationale": "324 impressions at position 19.3 but only 1 clicks.",
+      "priority": 662,
+      "impressions": 331,
+      "position": 19.2,
+      "rationale": "331 impressions at position 19.2 but only 1 clicks.",
       "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
     },
     {
       "type": "improve-meta",
       "target": "/lending/new-jersey/jersey-city",
       "category": "General",
-      "priority": 630,
-      "impressions": 315,
-      "position": 12.7,
-      "rationale": "315 impressions at position 12.7 but only 0 clicks.",
+      "priority": 644,
+      "impressions": 322,
+      "position": 13.2,
+      "rationale": "322 impressions at position 13.2 but only 0 clicks.",
       "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
     },
     {
       "type": "build-demand-page",
       "target": "New York",
       "category": "Geo",
-      "priority": 500,
-      "impressions": 500,
+      "priority": 487,
+      "impressions": 487,
       "position": 0,
-      "rationale": "500 impressions across 11 queries mention New York.",
+      "rationale": "487 impressions across 11 queries mention New York.",
       "action": "Strengthen the New York state page and its city pages with local rates, market specifics, and links to DSCR/bridge/hard-money products."
     },
     {
       "type": "build-demand-page",
       "target": "New Jersey",
       "category": "Geo",
-      "priority": 386,
-      "impressions": 386,
+      "priority": 389,
+      "impressions": 389,
       "position": 0,
-      "rationale": "386 impressions across 13 queries mention New Jersey.",
+      "rationale": "389 impressions across 13 queries mention New Jersey.",
       "action": "Strengthen the New Jersey state page and its city pages with local rates, market specifics, and links to DSCR/bridge/hard-money products."
     },
     {
       "type": "build-demand-page",
       "target": "Connecticut",
       "category": "Geo",
-      "priority": 350,
-      "impressions": 350,
+      "priority": 352,
+      "impressions": 352,
       "position": 0,
-      "rationale": "350 impressions across 12 queries mention Connecticut.",
+      "rationale": "352 impressions across 12 queries mention Connecticut.",
       "action": "Strengthen the Connecticut state page and its city pages with local rates, market specifics, and links to DSCR/bridge/hard-money products."
     },
     {
       "type": "improve-meta",
       "target": "/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
       "category": "General",
-      "priority": 314,
-      "impressions": 157,
+      "priority": 304,
+      "impressions": 152,
       "position": 6,
-      "rationale": "157 impressions at position 6 but only 1 clicks.",
+      "rationale": "152 impressions at position 6 but only 1 clicks.",
       "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
     },
     {
       "type": "expand-content",
       "target": "fix and flip calculator",
       "category": "Fix & Flip",
-      "priority": 198,
-      "impressions": 132,
-      "position": 18.9,
-      "rationale": "Ranking at position 18.9 with 132 impressions — within striking distance of page 1.",
-      "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
-    },
-    {
-      "type": "expand-content",
-      "target": "fix and flip loans jersey city",
-      "category": "Fix & Flip",
-      "priority": 191,
-      "impressions": 127,
-      "position": 15.3,
-      "rationale": "Ranking at position 15.3 with 127 impressions — within striking distance of page 1.",
+      "priority": 206,
+      "impressions": 137,
+      "position": 19.4,
+      "rationale": "Ranking at position 19.4 with 137 impressions — within striking distance of page 1.",
       "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "type": "improve-meta",
       "target": "/lending/new-york/yonkers",
       "category": "General",
-      "priority": 188,
-      "impressions": 94,
-      "position": 13.7,
-      "rationale": "94 impressions at position 13.7 but only 0 clicks.",
+      "priority": 196,
+      "impressions": 98,
+      "position": 14.2,
+      "rationale": "98 impressions at position 14.2 but only 0 clicks.",
+      "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
+    },
+    {
+      "type": "expand-content",
+      "target": "fix and flip loans jersey city",
+      "category": "Fix & Flip",
+      "priority": 194,
+      "impressions": 129,
+      "position": 15,
+      "rationale": "Ranking at position 15 with 129 impressions — within striking distance of page 1.",
+      "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
+    },
+    {
+      "type": "improve-meta",
+      "target": "/lending/new-york/new-rochelle",
+      "category": "General",
+      "priority": 162,
+      "impressions": 81,
+      "position": 8,
+      "rationale": "81 impressions at position 8 but only 0 clicks.",
       "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
     },
     {
       "type": "improve-meta",
       "target": "/blog/dscr-loans-explained",
       "category": "DSCR / Rental",
-      "priority": 162,
-      "impressions": 81,
-      "position": 11.5,
-      "rationale": "81 impressions at position 11.5 but only 0 clicks.",
+      "priority": 152,
+      "impressions": 76,
+      "position": 10.6,
+      "rationale": "76 impressions at position 10.6 but only 0 clicks.",
       "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
     },
     {
       "type": "improve-meta",
       "target": "/lending/new-york/valley-stream",
       "category": "General",
-      "priority": 162,
-      "impressions": 81,
-      "position": 19.3,
-      "rationale": "81 impressions at position 19.3 but only 0 clicks.",
-      "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
-    },
-    {
-      "type": "improve-meta",
-      "target": "/lending/new-york/new-rochelle",
-      "category": "General",
-      "priority": 160,
-      "impressions": 80,
-      "position": 7.9,
-      "rationale": "80 impressions at position 7.9 but only 0 clicks.",
+      "priority": 152,
+      "impressions": 76,
+      "position": 19.5,
+      "rationale": "76 impressions at position 19.5 but only 0 clicks.",
       "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
     },
     {
@@ -129,19 +129,9 @@
       "category": "Fix & Flip",
       "priority": 146,
       "impressions": 97,
-      "position": 15.6,
-      "rationale": "Ranking at position 15.6 with 97 impressions — within striking distance of page 1.",
+      "position": 14.9,
+      "rationale": "Ranking at position 14.9 with 97 impressions — within striking distance of page 1.",
       "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
-    },
-    {
-      "type": "add-internal-links",
-      "target": "hard money lender new rochelle",
-      "category": "Hard Money",
-      "priority": 120,
-      "impressions": 80,
-      "position": 8.3,
-      "rationale": "Ranking at position 8.3 with 80 impressions — within striking distance of page 1.",
-      "action": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
     },
     {
       "type": "expand-content",
@@ -155,12 +145,22 @@
     },
     {
       "type": "add-internal-links",
+      "target": "hard money lender new rochelle",
+      "category": "Hard Money",
+      "priority": 117,
+      "impressions": 78,
+      "position": 8,
+      "rationale": "Ranking at position 8 with 78 impressions — within striking distance of page 1.",
+      "action": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
+    },
+    {
+      "type": "add-internal-links",
       "target": "how do lenders verify rent for a dscr loan?",
       "category": "DSCR / Rental",
-      "priority": 107,
-      "impressions": 71,
-      "position": 9.4,
-      "rationale": "Ranking at position 9.4 with 71 impressions — within striking distance of page 1.",
+      "priority": 101,
+      "impressions": 67,
+      "position": 9.6,
+      "rationale": "Ranking at position 9.6 with 67 impressions — within striking distance of page 1.",
       "action": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
     },
     {
@@ -174,33 +174,33 @@
       "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
+      "type": "expand-content",
+      "target": "hard money loans long branch",
+      "category": "Hard Money",
+      "priority": 75,
+      "impressions": 50,
+      "position": 16.1,
+      "rationale": "Ranking at position 16.1 with 50 impressions — within striking distance of page 1.",
+      "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
+    },
+    {
       "type": "add-internal-links",
       "target": "hard money newark",
       "category": "Hard Money",
       "priority": 71,
       "impressions": 47,
-      "position": 8.3,
-      "rationale": "Ranking at position 8.3 with 47 impressions — within striking distance of page 1.",
+      "position": 8.1,
+      "rationale": "Ranking at position 8.1 with 47 impressions — within striking distance of page 1.",
       "action": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
-    },
-    {
-      "type": "expand-content",
-      "target": "hard money loans long branch",
-      "category": "Hard Money",
-      "priority": 69,
-      "impressions": 46,
-      "position": 16.2,
-      "rationale": "Ranking at position 16.2 with 46 impressions — within striking distance of page 1.",
-      "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "type": "expand-content",
       "target": "fix and flip loan calculator",
       "category": "Fix & Flip",
-      "priority": 63,
-      "impressions": 42,
-      "position": 18.4,
-      "rationale": "Ranking at position 18.4 with 42 impressions — within striking distance of page 1.",
+      "priority": 69,
+      "impressions": 46,
+      "position": 18.5,
+      "rationale": "Ranking at position 18.5 with 46 impressions — within striking distance of page 1.",
       "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
@@ -209,19 +209,19 @@
       "category": "Hard Money",
       "priority": 63,
       "impressions": 42,
-      "position": 14.5,
-      "rationale": "Ranking at position 14.5 with 42 impressions — within striking distance of page 1.",
+      "position": 14.7,
+      "rationale": "Ranking at position 14.7 with 42 impressions — within striking distance of page 1.",
       "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
-      "type": "expand-content",
-      "target": "hard money lender islip",
-      "category": "Hard Money",
-      "priority": 59,
-      "impressions": 39,
-      "position": 19.7,
-      "rationale": "Ranking at position 19.7 with 39 impressions — within striking distance of page 1.",
-      "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
+      "type": "improve-meta",
+      "target": "/lending/georgia/augusta-richmond-county",
+      "category": "General",
+      "priority": 60,
+      "impressions": 30,
+      "position": 18.7,
+      "rationale": "30 impressions at position 18.7 but only 0 clicks.",
+      "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
     },
     {
       "type": "expand-content",
@@ -234,24 +234,24 @@
       "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
-      "type": "improve-meta",
-      "target": "/lending/georgia/augusta-richmond-county",
-      "category": "General",
-      "priority": 54,
-      "impressions": 27,
-      "position": 18.7,
-      "rationale": "27 impressions at position 18.7 but only 0 clicks.",
-      "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
+      "type": "expand-content",
+      "target": "hard money lender islip",
+      "category": "Hard Money",
+      "priority": 56,
+      "impressions": 37,
+      "position": 19.7,
+      "rationale": "Ranking at position 19.7 with 37 impressions — within striking distance of page 1.",
+      "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
-      "type": "improve-meta",
-      "target": "/how-it-works",
-      "category": "General",
-      "priority": 52,
-      "impressions": 26,
-      "position": 7,
-      "rationale": "26 impressions at position 7 but only 0 clicks.",
-      "action": "Rewrite the title tag and meta description to be specific and compelling for the queries this page already ranks for."
+      "type": "expand-content",
+      "target": "hard money lenders newark",
+      "category": "Hard Money",
+      "priority": 50,
+      "impressions": 33,
+      "position": 15.4,
+      "rationale": "Ranking at position 15.4 with 33 impressions — within striking distance of page 1.",
+      "action": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     }
   ]
 }
