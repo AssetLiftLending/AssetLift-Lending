@@ -3,7 +3,7 @@
 *Last updated: May 11, 2026*
 
 ## Product Overview
-**One-liner:** Private lending for real estate investors -- fix & flip, DSCR rental, bridge, and construction loans in 46 states.
+**One-liner:** Private lending for real estate investors -- fix & flip, DSCR rental, bridge, and construction loans in 44 states.
 **What it does:** AssetLift Lending is primarily a mortgage broker that white-labels lending through capital partners, providing fast private financing for non-owner-occupied investment properties. They also do some direct lending when it's the best fit. Loan amounts range from $100K to $5M with closings possible in as fast as 5 business days.
 **Product category:** Mortgage broker / White-label private lender
 **Product type:** Financial services (lending)
@@ -55,7 +55,7 @@
 - Response within 24 hours (usually hours) -- faster than most competitors
 - Hybrid broker/lender model: primarily brokers through white-label capital partners, with some direct lending -- borrowers get a seamless branded experience either way
 - Work with first-time investors on a case-by-case basis (many lenders won't)
-- 46-state coverage with local market knowledge (city/state landing pages)
+- 44-state coverage with local market knowledge (city/state landing pages)
 - Full spectrum of loan products under one roof (flip, rental, bridge, construction)
 
 **How we do it differently:** White-label broker model means access to multiple capital sources with institutional-style underwriting, combined with the speed and flexibility of a private lender. Borrowers deal with AssetLift as their lender while we match them to the best capital partner behind the scenes.
@@ -114,7 +114,7 @@
 
 ## Proof Points
 **Metrics:**
-- 46 states covered
+- 44 states covered
 - $100K - $5M loan range
 - Up to 90% purchase financing (fix & flip)
 - 100% rehab funding available
@@ -132,7 +132,7 @@
 |-------|-------|
 | Speed | Many files close in as fast as 5 business days; response within 24 hours |
 | Flexibility | Lend directly + broker through capital partners; work with first-timers |
-| Coverage | 46 states, 4 loan products, $100K-$5M range |
+| Coverage | 44 states, 4 loan products, $100K-$5M range |
 | Investor-first | Asset-based underwriting, no W-2 required for DSCR |
 
 ## Goals
