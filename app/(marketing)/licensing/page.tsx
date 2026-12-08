@@ -165,7 +165,7 @@ export default function LicensingPage() {
               <h2 className="text-2xl font-bold text-foreground mb-3">State Disclosures</h2>
               <div className="space-y-4">
                 <p>
-                  AssetLift Lending operates nationwide with the exception of AK, ND, SD, and VT.
+                  AssetLift Lending operates nationwide with the exception of AK, AZ, CA, MN, NV, ND, OR, SD, UT, and VT.
                 </p>
                 <p>
                   Certain loan products may not be available in all states. Contact us for
