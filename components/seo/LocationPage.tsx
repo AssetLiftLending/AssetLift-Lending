@@ -14,6 +14,7 @@ import {
 import { CITIES } from '@/lib/data/cities';
 import { shouldIndexCity } from '@/lib/seo/routing-policy';
 import { STATES, type StateData } from '@/lib/data/states';
+import { DSCR_EXCLUDED_STATE_SLUGS } from '@/lib/data/non-lending-states';
 
 interface LocationPageProps {
   state: StateData;
@@ -138,7 +139,9 @@ export default function LocationPage({ state }: LocationPageProps) {
               Hard Money Loans in {state.name}
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mb-8">
-              Fast, flexible real estate investment financing for {state.name} investors. Fix & flip, construction, DSCR rental, and bridge loans available statewide.
+              {DSCR_EXCLUDED_STATE_SLUGS.has(state.slug)
+                ? `Fast, flexible real estate investment financing for ${state.name} investors. Fix & flip, construction, and bridge loans available statewide.`
+                : `Fast, flexible real estate investment financing for ${state.name} investors. Fix & flip, construction, DSCR rental, and bridge loans available statewide.`}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-6 glow-primary">
@@ -255,8 +258,9 @@ export default function LocationPage({ state }: LocationPageProps) {
                 {state.name} Investor Lending Markets
               </h2>
               <p className="text-lg text-muted-foreground text-center max-w-3xl mx-auto mb-8">
-                Review city and county pages for local hard money, bridge, fix and flip, and DSCR
-                rental loan context before uploading a scenario.
+                {DSCR_EXCLUDED_STATE_SLUGS.has(state.slug)
+                  ? 'Review city and county pages for local hard money, bridge, and fix and flip loan context before uploading a scenario.'
+                  : 'Review city and county pages for local hard money, bridge, fix and flip, and DSCR rental loan context before uploading a scenario.'}
               </p>
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {stateCities.map((city) => (
@@ -487,7 +491,9 @@ export default function LocationPage({ state }: LocationPageProps) {
               { title: 'Ground-Up Construction', desc: 'Project-specific terms; confirm eligible costs, leverage, equity, draw procedures, rate, and term in writing.', href: '/loans/ground-up-construction' },
               { title: 'DSCR Rental Loans', desc: 'Up to 85% LTV. 30-year fixed rate. No income verification.', href: '/loans/dscr-rental' },
               { title: 'Bridge Loans', desc: 'Up to 80% LTV. Close in as fast as 5 days. Flexible exit strategies.', href: '/loans/bridge' },
-            ].map((program, i) => (
+            ]
+              .filter((program) => !(DSCR_EXCLUDED_STATE_SLUGS.has(state.slug) && program.href === '/loans/dscr-rental'))
+              .map((program, i) => (
               <Link
                 key={i}
                 href={program.href}

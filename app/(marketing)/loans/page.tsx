@@ -122,7 +122,7 @@ export default function LoansHubPage() {
                 {
                   title: 'Nationwide Coverage',
                   detail:
-                    'We lend across 46 states for investment-property deals, covering most major and secondary markets.',
+                    'We lend across 40 states for investment-property deals, covering most major and secondary markets.',
                 },
               ].map((item) => (
                 <div

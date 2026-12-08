@@ -92,52 +92,6 @@
     "publishedAt": "2026-06-10"
   },
   {
-    "loanType": "hard-money-lenders",
-    "loanTypeLabel": "Hard Money Lenders",
-    "loanTypeSlug": "hard-money",
-    "state": "California",
-    "stateSlug": "california",
-    "stateAbbreviation": "CA",
-    "title": "Hard Money Lenders in California | Private Lending for Real Estate Investors",
-    "metaDescription": "Hard money lenders in California. Fast closings, asset-based underwriting, 46-state coverage. Fix & flip, DSCR, bridge, and construction loans from $50K to $5M.",
-    "intro": "California is the largest real estate investment market in the United States and one of the most active hard money lending markets in the country. High property values, strong equity positions, complex deal structures, and an active investor community across Los Angeles, the Bay Area, San Diego, and the Central Valley create consistent demand for private lending solutions that move faster and more flexibly than traditional banks. AssetLift Lending funds fix-and-flip, bridge, DSCR, and ground-up construction deals across California for investors who need speed, creative structuring, and direct access to capital.",
-    "marketHighlight": "California's combination of high property values and strong rental demand creates unique opportunities for both short-term fix-and-flip operators and long-term DSCR investors. Bridge lending is particularly active in California due to the complexity of many deals — off-market acquisitions, 1031 exchange gaps, equity extraction, and repositioning scenarios all require the kind of flexible capital that hard money provides.",
-    "topCities": ["Los Angeles", "San Diego", "San Francisco", "Sacramento", "San Jose", "Long Beach", "Fresno", "Bakersfield"],
-    "keyStats": [
-      { "label": "Fix & Flip Leverage", "value": "Up to 95% LTC" },
-      { "label": "Bridge LTV", "value": "Up to 80%" },
-      { "label": "DSCR LTV", "value": "Up to 85%" },
-      { "label": "Rates From", "value": "8.5% (Fix & Flip)" },
-      { "label": "Close As Fast As", "value": "5 Business Days" },
-      { "label": "Loan Range", "value": "$50K – $5M" }
-    ],
-    "sections": [
-      {
-        "heading": "Why Investors Use Hard Money Lenders in California",
-        "content": "California real estate investors rely on hard money lenders for situations where traditional bank financing is too slow, too restrictive, or simply not available. The state's competitive markets — where off-market deals close in days and investors routinely need to beat bank-financed buyers — make private lending a competitive necessity rather than a last resort. Investors also use hard money for properties that don't qualify for conventional financing: heavily distressed homes needing significant rehabilitation, vacant land with a construction plan, or commercial-residential mixed-use properties that fall outside bank underwriting guidelines. AssetLift's California hard money programs cover fix-and-flip, bridge, DSCR rental, and ground-up construction across all major California markets."
-      },
-      {
-        "heading": "Hard Money Loan Terms in California",
-        "content": "California hard money loans from AssetLift typically provide up to 95% LTC on fix-and-flip purchases, capped at 70–75% of ARV. Bridge loans go up to 80% LTV on current as-is value. DSCR loans for stabilized California rentals go up to 85% LTV on purchases. Rates on fix-and-flip and bridge products start at 8.5% to 10% depending on deal structure, borrower profile, and market. Ground-up construction loans provide up to 92.5% LTC with 100% of construction costs funded in milestone-based draws. Loan terms for short-term products run 6 to 24 months; DSCR loans use 30-year fixed or ARM structures. Most clean California files close in 7 to 15 business days."
-      },
-      {
-        "heading": "California Markets With Active Hard Money Activity",
-        "content": "Los Angeles remains the single most active hard money market in California due to its deal volume, property value diversity, and mix of fix-and-flip and DSCR activity. Highland Park, East LA, and South LA consistently produce fix-and-flip opportunities where investors buy distressed properties, renovate, and sell to an active first-time buyer pool. The Bay Area and San Jose see more bridge and DSCR activity than traditional flipping given acquisition costs, with investors using hard money to acquire and reposition multifamily properties for long-term DSCR refinancing. Sacramento and the Central Valley markets — Fresno, Bakersfield, Stockton — offer more accessible entry prices and viable fix-and-flip margins relative to coastal markets."
-      },
-      {
-        "heading": "California-Specific Considerations for Hard Money Borrowers",
-        "content": "California has specific regulatory considerations for hard money lenders. Licensed lenders operating in California must comply with the California Financing Law (CFL) or the Real Estate Law, and borrowers should verify lender licensing before proceeding. AssetLift operates with appropriate licensing in California. Additionally, California's permitting process, particularly in Los Angeles and the Bay Area, can affect renovation timelines — borrowers should factor potential permit delays into their hold period estimates and communicate any permit requirements to the lender upfront. California property taxes reset at acquisition, which affects both carrying costs and DSCR calculations for rental hold strategies."
-      }
-    ],
-    "faqs": [
-      { "question": "What are current hard money loan rates in California?", "answer": "Hard money rates in California typically range from 9% to 13% for fix-and-flip and bridge loans, with DSCR rates starting at 6.25% on qualifying rental scenarios. California's higher property values mean larger loan amounts, which can sometimes improve rate pricing at the lender level. Rates are primarily driven by deal structure, borrower experience, and LTV rather than geography." },
-      { "question": "How fast can a California hard money loan close?", "answer": "Straightforward California fix-and-flip and bridge loans can close in 5 to 10 business days on clean files. More complex deals — high-value properties, ground-up construction, or files with title complications — typically take 2 to 3 weeks. Having a clean entity structure, clear title, and complete documentation submitted upfront is the best way to achieve the fastest close." },
-      { "question": "Do hard money lenders in California require an appraisal?", "answer": "Most California hard money lenders order a BPO (Broker Price Opinion) or drive-by appraisal for fix-and-flip transactions, and a full appraisal for DSCR loans. Given California's high and sometimes volatile property values, lenders want independent value confirmation. Full appraisals add 3 to 7 days to the closing timeline. Some lenders offer desktop valuations for smaller loans in well-established markets." },
-      { "question": "Can I use hard money for a California condo or multi-unit property?", "answer": "Yes. AssetLift funds 1-4 unit residential investment properties in California including condos (warrantable), townhomes, duplexes, triplexes, and fourplexes. Condos with HOA litigation, non-warrantable condos, or properties with unusual title situations may require additional review. Provide the full property details when submitting your application." }
-    ],
-    "publishedAt": "2026-06-10"
-  },
-  {
     "loanType": "fix-and-flip-loans",
     "loanTypeLabel": "Fix and Flip Loans",
     "loanTypeSlug": "fix-and-flip",

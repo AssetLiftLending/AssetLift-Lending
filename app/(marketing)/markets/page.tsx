@@ -11,7 +11,7 @@ import { CITIES } from "@/lib/data/cities";
 export const metadata: Metadata = createMetadata({
   title: "Hard Money Lenders by State & City | AssetLift Lending",
   description:
-    "Private lending for real estate investors in 46 states. Find fix-and-flip, bridge, DSCR and construction loans by state and city. Call 929-639-2284.",
+    "Private lending for real estate investors in 40 states. Find fix-and-flip, bridge, DSCR and construction loans by state and city. Call 929-639-2284.",
   path: "/markets",
 });
 
@@ -119,7 +119,7 @@ export default function MarketsPage() {
             <div className="bg-card border border-border rounded-2xl p-6 md:p-8">
               <h2 className="text-2xl md:text-3xl font-bold mb-3">States We Serve</h2>
               <p className="text-muted-foreground mb-6">
-                We lend across 46 states for investment-property deals, including fix and flip,
+                We lend across 40 states for investment-property deals, including fix and flip,
                 bridge, DSCR rental, and ground-up construction scenarios.
               </p>
               <div className="grid md:grid-cols-2 gap-4">

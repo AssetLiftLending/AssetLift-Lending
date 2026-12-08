@@ -11,15 +11,15 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
     items: [
       {
         question: "What is AssetLift Lending?",
-        answer: "AssetLift Lending is a business-purpose real estate investment financing platform. We work with borrowers on fix and flip, ground-up construction, DSCR rental, and bridge scenarios for non-owner-occupied investment properties across 46 states. Loans are funded with our capital partners."
+        answer: "AssetLift Lending is a business-purpose real estate investment financing platform. We work with borrowers on fix and flip, ground-up construction, DSCR rental, and bridge scenarios for non-owner-occupied investment properties across 40 states. Loans are funded with our capital partners."
       },
       {
         question: "What states do you lend in?",
-        answer: "We lend in 46 U.S. states. We currently do not operate in Alaska, North Dakota, South Dakota, or Vermont. We are heavily focused on high-growth urban and suburban markets."
+        answer: "We lend in 40 U.S. states. We currently do not operate in Alaska, Arizona, California, Minnesota, Nevada, North Dakota, Oregon, South Dakota, Utah, or Vermont. We are heavily focused on high-growth urban and suburban markets."
       },
       {
         question: "Are you a direct lender or a broker?",
-        answer: "AssetLift Lending is a direct private lender, not a broker. Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners."
+        answer: "AssetLift Lending is a direct private lender, not a broker. Private lending for real estate investors in 40 states. Fast closings, direct communication, funded with our capital partners."
       },
       {
         question: "Do you work with mortgage brokers?",

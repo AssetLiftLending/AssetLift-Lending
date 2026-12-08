@@ -88,7 +88,7 @@ export default function LendingCoverageMap({ compact = false }: LendingCoverageM
         <div className="flex flex-col justify-between bg-card p-6 md:p-8">
           <div>
             <h3 className="text-2xl md:text-3xl font-bold tracking-tight mb-3">
-              Lending Across 46 States
+              Lending Across 40 States
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Hover over a state to preview coverage, then click through for local lending
