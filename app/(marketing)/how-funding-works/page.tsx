@@ -69,7 +69,7 @@ export default function HowFundingWorksPage() {
                     },
                     {
                       title: 'Funded With Capital Partners',
-                      text: 'The capital for AssetLift loans comes from our capital partners, which lets us fund loans across 46 states.',
+                      text: 'The capital for AssetLift loans comes from our capital partners, which lets us fund loans across 44 states.',
                     },
                     {
                       title: 'One Team, Start to Close',

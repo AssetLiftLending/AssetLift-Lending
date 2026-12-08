@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { createMetadata } from "@/lib/metadata";
 import Hero from "@/components/landing/Hero";
 import WhyAssetLift from "@/components/landing/WhyAssetLift";
@@ -13,7 +14,7 @@ import JsonLd from "@/components/JsonLd";
 export const metadata: Metadata = createMetadata({
   title: "Hard Money & Private Real Estate Lender | AssetLift Lending",
   description:
-    "Direct private lender for investors in 46 states: fix & flip, DSCR, bridge and construction loans funded with our capital partners. Call 929-639-2284.",
+    "Direct private lender for investors in 44 states: fix & flip, DSCR, bridge and construction loans funded with our capital partners. Call 929-639-2284.",
   path: "/",
   keywords: [
     "hard money lender",
@@ -52,7 +53,7 @@ export default function HomePage() {
     {
       question: "What states do you lend in?",
       answer:
-        "We provide financing in 46 states for qualifying real estate investment deals.",
+        "We provide financing in 44 states for qualifying real estate investment deals.",
     },
   ];
 
@@ -191,8 +192,17 @@ export default function HomePage() {
               <div className="space-y-4 text-muted-foreground">
                 <p>
                   AssetLift Lending reviews fix and flip, DSCR rental, bridge, and ground-up
-                  construction scenarios for real estate investors. The site preserves approved
-                  licensing and funding-role language on the legal and disclosure pages.
+                  construction scenarios for real estate investors. Every loan is business-purpose
+                  financing for a non-owner-occupied investment property, funded with our capital
+                  partners. See our{" "}
+                  <Link href="/licensing" className="text-primary hover:underline">
+                    licensing
+                  </Link>{" "}
+                  and{" "}
+                  <Link href="/state-disclosures" className="text-primary hover:underline">
+                    state disclosures
+                  </Link>{" "}
+                  pages for details.
                 </p>
               </div>
             </div>

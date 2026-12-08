@@ -1,3 +1,5 @@
+import { NON_LENDING_STATE_SLUGS } from './non-lending-states';
+
 export interface StateFAQ {
   question: string;
   answer: string;
@@ -16,7 +18,7 @@ export interface StateData {
   metaDescription?: string;
 }
 
-export const STATES: StateData[] = [
+const ALL_STATES: StateData[] = [
   {
     name: "Alabama",
     abbreviation: "AL",
@@ -1272,3 +1274,7 @@ export const STATES: StateData[] = [
     ],
   },
 ];
+
+// Drop states we do not lend in (see lib/data/non-lending-states.ts).
+export const STATES: StateData[] = ALL_STATES.filter((entry) => !NON_LENDING_STATE_SLUGS.has(entry.slug));
+

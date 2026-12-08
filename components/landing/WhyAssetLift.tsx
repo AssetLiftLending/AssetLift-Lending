@@ -13,7 +13,7 @@ const proofCards = [
   {
     title: "You Deal Directly With the Lender",
     content:
-      "Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners. No chain of middlemen between you and the answers on your file.",
+      "Private lending for real estate investors in 44 states. Fast closings, direct communication, funded with our capital partners. No chain of middlemen between you and the answers on your file.",
     icon: Handshake,
   },
   {
@@ -47,8 +47,8 @@ const WhyAssetLift = () => {
               <span className="gradient-text">AssetLift Lending</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              The pitch is simple: move faster than a bank, stay cleaner than a messy broker chain,
-              and give investors a financing process that feels organized from the first call to funding.
+              We move faster than a bank, keep communication direct, and run a financing process
+              that stays organized from the first call to funding.
             </p>
             <div className="mt-8 border-t border-border pt-6">
               <p className="mb-3 text-sm font-semibold text-primary">
@@ -103,8 +103,8 @@ const WhyAssetLift = () => {
               matters and the wrong lender wastes weeks.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              The goal is a lender experience that feels more organized, more technical, and easier
-              to trust on the first visit.
+              Expect a straight answer on what works, what needs support, and what could slow the
+              file down, before you spend money on it.
             </p>
           </div>
         </motion.div>

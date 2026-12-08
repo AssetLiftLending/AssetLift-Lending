@@ -1,3 +1,5 @@
+import { NON_LENDING_STATE_SLUGS } from './non-lending-states';
+
 export interface CityFAQ {
   question: string;
   answer: string;
@@ -34,7 +36,7 @@ export interface CityData {
   localChecks?: { heading: string; intro: string; checklist: string[]; sources: Array<{ label: string; href: string }> };
 }
 
-export const CITIES: CityData[] = [
+const ALL_CITIES: CityData[] = [
   // California (3 cities)
   {
     cityName: "Los Angeles",
@@ -6076,3 +6078,7 @@ export const CITIES: CityData[] = [
     faqs: [{"question": "Can I get a hard money loan in Athens, GA?", "answer": "AssetLift reviews qualifying business-purpose fix-and-flip, bridge, DSCR rental, and construction loans for non-owner-occupied Athens-Clarke County properties. Strong files include the contract or target price, zoning, line-item scope, nearby comps, borrower experience, reserves, and a credible exit."}, {"question": "How many unrelated tenants can live in an Athens rental?", "answer": "An Athens-Clarke County resident guide (2018) says no more than two unrelated people may live in a dwelling in a single-family residential (RS) zone, and in some agricultural-residential areas within single-family neighborhoods. Confirm the property's zoning and the current rule with the Planning Department before underwriting rent by the room."}, {"question": "Can I run a short-term rental in Athens?", "answer": "Short-term rentals of under 31 days need an Athens-Clarke County permit. The home-occupation permit requires the owner or the owner's long-term tenant to live there; other STRs go through commercial plan review. Both need a business occupation tax certificate and must collect the local hotel-motel tax."}, {"question": "Does Athens have rent control or a rental registry?", "answer": "No. Georgia law (O.C.G.A. 44-7-19) bars local rent control on private rental property, and O.C.G.A. 36-74-30 bars local governments from requiring registration of residential rental property."}, {"question": "Does AssetLift finance owner-occupied homes in Athens?", "answer": "No. The programs described here are business-purpose financing for non-owner-occupied investment properties only."}],
   },
 ];
+
+// Drop states we do not lend in (see lib/data/non-lending-states.ts).
+export const CITIES: CityData[] = ALL_CITIES.filter((entry) => !NON_LENDING_STATE_SLUGS.has(entry.stateSlug));
+

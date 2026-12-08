@@ -45,7 +45,7 @@ function useCountUp(target: number, duration = 2000) {
 const stats = [
   { target: 500, prefix: '', suffix: '+', label: 'Projects Funded' },
   { target: 150, prefix: '$', suffix: 'M+', label: 'Loans Originated' },
-  { target: 46, prefix: '', suffix: '', label: 'States Covered' },
+  { target: 44, prefix: '', suffix: '', label: 'States Covered' },
 ];
 
 /* ── Component ───────────────────────────────────────────────────── */

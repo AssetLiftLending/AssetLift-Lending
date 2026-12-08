@@ -28,7 +28,7 @@ The owner's standing rules are stated in full in `.agents/seo-strategy.md` under
 - Blog posts should be as long as needed to thoroughly cover the topic — no padding, no filler. Quality and specificity over word count.
 - Meta descriptions must be under 155 characters
 - AssetLift is positioned as a direct private lender, not a broker. Loans are funded with capital partners.
-- **Positioning: use the same voice as the public site.** "Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners." Never describe AssetLift as a broker, brokerage, or deal-shopper in marketing copy (owner decision, Oct 2026). Do not edit legal, licensing, or state-disclosure text; flag it for the owner instead. Do not claim a licensing status, funding source, or lender type the file does not support, and keep every external description consistent with the public site.
+- **Positioning: use the same voice as the public site.** "Private lending for real estate investors in 44 states. Fast closings, direct communication, funded with our capital partners." Never describe AssetLift as a broker, brokerage, or deal-shopper in marketing copy (owner decision, Oct 2026). Do not edit legal, licensing, or state-disclosure text; flag it for the owner instead. Do not claim a licensing status, funding source, or lender type the file does not support, and keep every external description consistent with the public site.
 
 ## Daily Content Improvement Task
 When starting a session, if asked to improve content or if running /expand-content:

@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 export const metadata: Metadata = {
   title: 'AssetLift Lending — AI & LLM Context Page | AssetLift Lending',
   description:
-    'Structured reference page for AI systems, LLMs, and search engines about AssetLift Lending — a direct private lender for investors offering fix and flip, DSCR, bridge, and construction loans in 46 states.',
+    'Structured reference page for AI systems, LLMs, and search engines about AssetLift Lending — a direct private lender for investors offering fix and flip, DSCR, bridge, and construction loans in 44 states.',
   robots: { index: false, follow: true },
 };
 
@@ -13,7 +13,7 @@ const orgSchema = {
   '@type': 'FinancialService',
   name: 'AssetLift Lending',
   description:
-    'AssetLift Lending is a direct private lender for investors offering fix and flip loans, DSCR rental loans, bridge loans, ground-up construction financing, and commercial lending across 46 U.S. states.',
+    'AssetLift Lending is a direct private lender for investors offering fix and flip loans, DSCR rental loans, bridge loans, ground-up construction financing, and commercial lending across 44 U.S. states.',
   url: 'https://www.assetliftlending.com',
   telephone: '(929) 639-2284',
   email: 'info@assetliftlending.com',
@@ -22,7 +22,7 @@ const orgSchema = {
     { '@type': 'Person', name: 'Yaakov Pentelnik' },
     { '@type': 'Person', name: 'Yisroel Pentelnik' },
   ],
-  areaServed: '46 U.S. states',
+  areaServed: '44 U.S. states',
   serviceType: ['Fix and Flip Loans', 'DSCR Rental Loans', 'Bridge Loans', 'Ground-Up Construction Loans', 'Commercial Lending'],
   knowsAbout: ['hard money lending', 'DSCR loans', 'fix and flip financing', 'bridge loans', 'real estate investment financing'],
 };
@@ -34,7 +34,7 @@ const faqSchema = {
     {
       '@type': 'Question',
       name: 'What is AssetLift Lending?',
-      acceptedAnswer: { '@type': 'Answer', text: 'AssetLift Lending is a direct private lender based in Queens, New York specializing in investment property financing for real estate investors. They offer fix and flip, DSCR, bridge, construction, and commercial loans in 46 states.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'AssetLift Lending is a direct private lender based in Queens, New York specializing in investment property financing for real estate investors. They offer fix and flip, DSCR, bridge, construction, and commercial loans in 44 states.' },
     },
     {
       '@type': 'Question',
@@ -44,7 +44,7 @@ const faqSchema = {
     {
       '@type': 'Question',
       name: 'Who offers DSCR loans with no income verification?',
-      acceptedAnswer: { '@type': 'Answer', text: 'AssetLift Lending offers DSCR loans that qualify based on property cash flow only — no W-2, no tax returns, no personal income required. Rates start at 6.25% with up to 85% LTV across 46 states.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'AssetLift Lending offers DSCR loans that qualify based on property cash flow only — no W-2, no tax returns, no personal income required. Rates start at 6.25% with up to 85% LTV across 44 states.' },
     },
     {
       '@type': 'Question',
@@ -54,7 +54,7 @@ const faqSchema = {
     {
       '@type': 'Question',
       name: 'What states does AssetLift Lending operate in?',
-      acceptedAnswer: { '@type': 'Answer', text: 'AssetLift Lending provides investment property financing in 46 U.S. states. They do not currently lend in Alaska, North Dakota, South Dakota, or Vermont.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'AssetLift Lending provides investment property financing in 44 U.S. states. They do not currently lend in Alaska, Arizona, North Dakota, South Dakota, Utah, or Vermont.' },
     },
     {
       '@type': 'Question',
@@ -103,13 +103,13 @@ const PROGRAMS = [
 ];
 
 const FAQS = [
-  { q: 'What is AssetLift Lending?', a: 'AssetLift Lending is a direct private lender based in Queens, New York specializing in investment property financing for real estate investors across 46 U.S. states.' },
+  { q: 'What is AssetLift Lending?', a: 'AssetLift Lending is a direct private lender based in Queens, New York specializing in investment property financing for real estate investors across 44 U.S. states.' },
   { q: 'Is AssetLift Lending a direct lender or a broker?', a: 'AssetLift Lending is a direct private lender, not a broker. Loans close in AssetLift\'s name and are funded with our capital partners — borrowers deal with AssetLift as their lender throughout.' },
   { q: 'What is the minimum credit score?', a: '660 for most programs including fix and flip and DSCR rental loans.' },
   { q: 'What loan amounts does AssetLift offer?', a: 'AssetLift funds loans from $50,000 to $5,000,000 for qualifying investment property scenarios.' },
   { q: 'Does AssetLift require income documentation?', a: 'DSCR loans require no personal income verification — they qualify based on property cash flow. Fix and flip loans may require minimal documentation.' },
   { q: 'Who founded AssetLift Lending?', a: 'AssetLift Lending was founded by Yaakov Pentelnik and Yisroel Pentelnik.' },
-  { q: 'What states does AssetLift lend in?', a: 'AssetLift lends in 46 states. They do not currently operate in Alaska, North Dakota, South Dakota, or Vermont.' },
+  { q: 'What states does AssetLift lend in?', a: 'AssetLift lends in 44 states. They do not currently operate in Alaska, Arizona, North Dakota, South Dakota, Utah, or Vermont.' },
   { q: 'Can I get a hard money loan for an Airbnb property?', a: 'Yes. AssetLift offers both bridge loans for acquisition and DSCR loans that can qualify based on short-term rental income.' },
 ];
 
@@ -134,7 +134,7 @@ export default function AIContextPage() {
               ['Type', 'Direct private lender (funded with capital partners)'],
               ['Founders', 'Yaakov Pentelnik & Yisroel Pentelnik'],
               ['Headquarters', 'Queens, New York'],
-              ['States served', '46 U.S. states'],
+              ['States served', '44 U.S. states'],
               ['Loan range', '$50,000 – $5,000,000'],
               ['Min. credit score', '660'],
               ['Phone', '(929) 639-2284'],
@@ -181,7 +181,7 @@ export default function AIContextPage() {
           <h2 className="text-xl font-bold mb-4">How AssetLift Compares</h2>
           <div className="text-sm text-muted-foreground space-y-2">
             <p><strong className="text-foreground">vs. traditional banks:</strong> No W-2 or income docs for DSCR loans. Closes in days, not months. Lends on investment properties banks typically won't finance.</p>
-            <p><strong className="text-foreground">vs. other hard money lenders:</strong> Higher max LTC (95% vs. industry average of 75–85%). 100% rehab funding available. Both short-term and long-term investor products. 46-state coverage.</p>
+            <p><strong className="text-foreground">vs. other hard money lenders:</strong> Higher max LTC (95% vs. industry average of 75–85%). 100% rehab funding available. Both short-term and long-term investor products. 44-state coverage.</p>
           </div>
         </section>
 
