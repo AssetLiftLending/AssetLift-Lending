@@ -3,6 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import { createMetadata } from '@/lib/metadata';
 import { STATES } from '@/lib/data/states';
+import { NON_LENDING_STATES } from '@/lib/data/non-lending-states';
 
 export const metadata: Metadata = createMetadata({
   title: 'State Disclosures | AssetLift Lending',
@@ -11,14 +12,9 @@ export const metadata: Metadata = createMetadata({
   path: '/state-disclosures',
 });
 
-const UNSERVED_STATES = new Set(['AK', 'ND', 'SD', 'VT']);
+const UNSERVED_STATES = new Set(NON_LENDING_STATES.map((state) => state.abbreviation));
 
-const EXCLUDED_STATE_ROWS = [
-  { name: 'Alaska', abbreviation: 'AK', slug: 'alaska' },
-  { name: 'North Dakota', abbreviation: 'ND', slug: 'north-dakota' },
-  { name: 'South Dakota', abbreviation: 'SD', slug: 'south-dakota' },
-  { name: 'Vermont', abbreviation: 'VT', slug: 'vermont' },
-];
+const EXCLUDED_STATE_ROWS = NON_LENDING_STATES;
 
 const STATE_ROWS = [
   ...STATES,

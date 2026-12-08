@@ -1,5 +1,10 @@
 import type { NextConfig } from "next";
 import { CITIES } from "./lib/data/cities";
+import {
+  REMOVED_BLOG_SLUGS,
+  REMOVED_CITY_BLOG_SLUGS,
+  REMOVED_STATE_SLUGS,
+} from "./lib/data/non-lending-states";
 
 const nextConfig: NextConfig = {
   images: {
@@ -12,11 +17,30 @@ const nextConfig: NextConfig = {
     // duplicated the lending pages and were getting crawled-but-not-indexed by
     // Google. 301 keeps any earned authority and external links pointing at the
     // single strong page per market.
-    return CITIES.map((city) => ({
+    const cityRedirects = CITIES.map((city) => ({
       source: `/blog/hard-money-loans-${city.citySlug}-${city.stateAbbreviation.toLowerCase()}`,
       destination: `/lending/${city.stateSlug}/${city.citySlug}`,
       permanent: true,
     }));
+
+    // Arizona and Utah were removed from the lending footprint (Dec 2026).
+    // Their state, city and blog pages redirect to the markets page, which
+    // lists where AssetLift does lend.
+    const removedStateRedirects = REMOVED_STATE_SLUGS.flatMap((slug) => [
+      { source: `/lending/${slug}`, destination: '/markets', permanent: true },
+      { source: `/lending/${slug}/:path*`, destination: '/markets', permanent: true },
+    ]);
+    const removedBlogRedirects = [...REMOVED_BLOG_SLUGS, ...REMOVED_CITY_BLOG_SLUGS].map((slug) => ({
+      source: `/blog/${slug}`,
+      destination: '/markets',
+      permanent: true,
+    }));
+
+    const removedAnswerRedirects = [
+      { source: '/answers/hard-money-lenders-arizona', destination: '/markets', permanent: true },
+    ];
+
+    return [...cityRedirects, ...removedStateRedirects, ...removedBlogRedirects, ...removedAnswerRedirects];
   },
 };
 
