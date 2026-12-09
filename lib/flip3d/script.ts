@@ -97,7 +97,7 @@ export const HOME_CHAPTERS: Chapter[] = [
       status: 'Closing',
       lines: [
         { text: 'Up to 95% of the purchase financed', tone: 'gold' },
-        { text: 'As fast as 5 business days', tone: 'blue' },
+        { text: 'As fast as 5 business days, subject to underwriting', tone: 'blue' },
         { text: 'Rehab budget approved with the loan', tone: 'green' },
       ],
     },
@@ -226,7 +226,6 @@ export const FULL_CHAPTERS: Chapter[] = [
       lines: [
         { text: 'Address, price, rehab budget, ARV', tone: 'gold' },
         { text: 'Preliminary options within 24 hours', tone: 'blue' },
-        { text: 'No obligation at this stage', tone: 'green' },
       ],
     },
     links: [{ href: '/resources/fix-and-flip-borrower-package', label: 'What to send: the borrower package' }],
@@ -262,7 +261,7 @@ export const FULL_CHAPTERS: Chapter[] = [
       status: 'Closed',
       lines: [
         { text: 'Up to 95% of the purchase financed', tone: 'gold' },
-        { text: 'As fast as 5 business days', tone: 'blue' },
+        { text: 'As fast as 5 business days, subject to underwriting', tone: 'blue' },
         { text: 'Rehab budget held in escrow', tone: 'green' },
       ],
     },
