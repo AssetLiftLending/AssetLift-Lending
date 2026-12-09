@@ -85,7 +85,7 @@ const CHAPTERS: Chapter[] = [
     tag: 'Draws',
     title: 'Paid as the work',
     accent: 'gets done.',
-    body: 'Each draw is released as work is completed. No interest on undrawn renovation funds when the draw structure supports it.',
+    body: 'Each draw is released as work is completed.',
     card: {
       status: 'Rehab in progress',
       lines: [
@@ -100,13 +100,12 @@ const CHAPTERS: Chapter[] = [
     tag: 'Exit',
     title: 'Sell it,',
     accent: 'or keep it.',
-    body: 'No prepayment penalty when you sell early. If the numbers say hold, refinance into a DSCR rental loan instead.',
+    body: 'Sell when the work is done. If the numbers say hold, refinance into a DSCR rental loan instead.',
     card: {
       status: 'Sold',
       lines: [
-        { text: 'No prepayment penalty', tone: 'green' },
+        { text: 'Sell when the work is done', tone: 'green' },
         { text: 'Or refinance into a DSCR rental loan', tone: 'blue' },
-        { text: '6 to 18 month terms', tone: 'gold' },
       ],
     },
   },
