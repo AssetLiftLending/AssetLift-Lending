@@ -55,8 +55,8 @@ export default {
           DEFAULT: "hsl(var(--gold))",
           dark: "hsl(var(--gold-dark))",
         },
-        night: "hsl(var(--night, 210 17% 5%))",
-        blueprint: "hsl(var(--blueprint, 208 23% 19%))",
+        night: "hsl(var(--night, 210 17% 5%) / <alpha-value>)",
+        blueprint: "hsl(var(--blueprint, 208 23% 19%) / <alpha-value>)",
         charcoal: {
           DEFAULT: "hsl(var(--charcoal))",
           light: "hsl(var(--charcoal-light))",

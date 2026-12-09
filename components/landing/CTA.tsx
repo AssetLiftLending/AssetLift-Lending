@@ -9,8 +9,9 @@ import Image from "next/image";
 const CTA = () => {
   return (
     <section className="dark relative overflow-hidden bg-night py-28 text-foreground md:py-40">
-      <Image src="/renovation-funding-hero.png" alt="" fill sizes="100vw" className="object-cover object-[65%_50%] opacity-60" />
-      <div className="absolute inset-0 bg-gradient-to-b from-night via-night/75 to-night" />
+      <Image src="/renovation-funding-hero.png" alt="" fill sizes="100vw" className="object-cover object-[65%_50%] opacity-80" />
+      <div className="absolute inset-0 bg-gradient-to-b from-night via-night/45 to-night" />
+      <div className="absolute inset-0 bg-night/35" />
       <div className="container px-4 md:px-6 relative z-10">
         <motion.div
           className="max-w-3xl mx-auto text-center"

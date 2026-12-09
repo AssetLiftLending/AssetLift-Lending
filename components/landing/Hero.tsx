@@ -177,7 +177,7 @@ export default function Hero() {
           sizes="100vw"
         />
         {/* Dusk grade: deep on the left where the words sit, the sunset kept on the right. */}
-        <div className="absolute inset-0 bg-gradient-to-r from-night via-night/80 to-night/25" />
+        <div className="absolute inset-0 bg-gradient-to-r from-night/95 via-night/65 to-night/10" />
         <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-night to-transparent" />
       </div>
 

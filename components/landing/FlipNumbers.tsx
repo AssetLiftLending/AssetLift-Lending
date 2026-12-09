@@ -72,8 +72,8 @@ export default function FlipNumbers() {
   return (
     <section aria-labelledby="flip-numbers-heading" className="dark relative overflow-hidden bg-night">
       <Image src="/hero-house.jpg" alt="" fill sizes="100vw" className="object-cover object-[50%_35%]" />
-      <div className="absolute inset-0 bg-gradient-to-r from-night via-night/85 to-night/60" />
-      <div className="absolute inset-0 bg-gradient-to-t from-night/90 via-transparent to-night/40" />
+      <div className="absolute inset-0 bg-gradient-to-r from-night/95 via-night/70 to-night/15" />
+      <div className="absolute inset-0 bg-gradient-to-t from-night/85 via-transparent to-night/30" />
       <div ref={ref} className="container relative px-4 py-24 md:px-6 sm:py-32">
         <h2 id="flip-numbers-heading" className="max-w-2xl font-display text-4xl font-bold leading-[1.04] text-white sm:text-5xl">
           The whole flip, financed. Purchase, rehab and the time to finish.
