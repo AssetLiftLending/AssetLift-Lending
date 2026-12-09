@@ -166,17 +166,19 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative flex min-h-[92svh] items-center overflow-hidden py-20 sm:py-28">
-      <div className="absolute inset-0 z-0">
+    <section className="dark relative flex min-h-[100svh] items-center overflow-hidden py-24 text-foreground sm:py-28">
+      <div className="hero-photo absolute inset-0 z-0 transition-opacity duration-1000">
         <Image
           src="/hero-house.jpg"
           alt="Finished investment property exterior representing real estate investor financing"
           fill
-          className="object-cover object-center"
+          className="object-cover object-[60%_40%]"
           priority
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-zinc-950/70" />
+        {/* Dusk grade: deep on the left where the words sit, the sunset kept on the right. */}
+        <div className="absolute inset-0 bg-gradient-to-r from-night/95 via-night/65 to-night/10" />
+        <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-night to-transparent" />
       </div>
 
       <div className="container relative z-20 px-4 md:px-6">
@@ -185,10 +187,11 @@ export default function Hero() {
             <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/45 bg-zinc-950/45 px-4 py-2 text-xs font-medium text-primary shadow-sm backdrop-blur-md sm:text-sm">
               Direct private lender for real estate investors
             </p>
-            <h1 className="mb-4 text-4xl font-bold tracking-tight sm:mb-6 sm:text-5xl md:text-6xl">
-              Private Money &amp; Hard Money Lender for Real Estate Investors
+            <h1 className="mb-5 font-display text-[2.6rem] font-extrabold text-white sm:mb-7 sm:text-6xl lg:text-7xl">
+              Private Money &amp; Hard Money Lender{' '}
+              <span className="block text-primary">for Real Estate Investors</span>
             </h1>
-            <p className="mb-4 max-w-2xl text-base text-white/85 sm:text-lg md:text-xl">
+            <p className="mb-4 max-w-2xl text-base text-white/70 sm:text-lg md:text-xl">
               Capital that keeps investor deals moving: fix &amp; flip, DSCR rental, bridge, and
               ground-up construction financing for business-purpose investment properties.
               Serving Camden County and South Jersey first, lending nationwide. Send the deal
@@ -241,7 +244,7 @@ export default function Hero() {
           </div>
 
           <div className="w-full max-w-md justify-self-end text-foreground">
-            <div className="rounded-2xl border border-white/25 bg-background/94 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.34)] backdrop-blur-xl sm:p-7">
+            <div className="rounded-3xl border border-white/12 bg-night/80 p-6 shadow-[0_30px_90px_rgba(0,0,0,0.55)] backdrop-blur-xl sm:p-7">
               {submitted ? (
                 <div className="py-12 text-center sm:py-14">
                   <div className="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-full bg-primary/15">
@@ -375,6 +378,14 @@ export default function Hero() {
           </div>
         </div>
       </div>
+
+      <a
+        href="#walk-the-flip"
+        className="absolute bottom-0 left-1/2 z-20 hidden -translate-x-1/2 flex-col items-center gap-2 pb-2 text-sm font-medium text-white/75 transition-colors hover:text-primary md:flex"
+      >
+        Scroll to walk a flip
+        <span aria-hidden="true" className="h-10 w-px bg-gradient-to-b from-primary to-transparent" />
+      </a>
     </section>
   );
 }

@@ -7,7 +7,9 @@ import Link from "next/link";
 
 const CTA = () => {
   return (
-    <section className="py-24 md:py-32 relative overflow-hidden bg-secondary/20">
+    <section className="dark relative overflow-hidden bg-night py-28 text-foreground md:py-40">
+      {/* Dusk navy with a low warm glow, like the last light over the street. */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_55%_at_50%_110%,rgba(124,92,255,0.22),transparent_70%),radial-gradient(ellipse_45%_35%_at_50%_100%,rgba(224,172,58,0.16),transparent_70%)]" aria-hidden="true" />
       <div className="container px-4 md:px-6 relative z-10">
         <motion.div
           className="max-w-3xl mx-auto text-center"
@@ -16,8 +18,9 @@ const CTA = () => {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-            Have a Deal. Need Capital. <span className="gradient-text">Let's Talk.</span>
+          <h2 className="mb-6 font-display text-3xl font-extrabold text-white sm:text-4xl md:text-5xl lg:text-6xl">
+            Have a Deal. Need Capital.{' '}
+            <span className="gradient-text block">Let's Talk.</span>
           </h2>
 
           <p className="text-lg text-muted-foreground mb-10 max-w-xl mx-auto">
