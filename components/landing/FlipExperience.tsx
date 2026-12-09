@@ -64,6 +64,15 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
   const [c, setC] = useState(0);
   const [ready, setReady] = useState(false);
   const [playing, setPlaying] = useState(false);
+  // Phones: the hero is tall and see-through, so the counters wait until it has scrolled away.
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 639px)');
+    const on = () => setNarrow(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
   const playRef = useRef(0);
 
   /** Chapter position for a scroll offset: the hero scrolls away as 0..1, then one screen per chapter. */
@@ -226,6 +235,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
 
   const active = Math.round(c);
   const heroFade = clamp(c * 1.6);
+  const counterFade = narrow ? clamp((c - 0.9) * 10) : heroFade;
   const chapter = CHAPTERS[active];
   const fallbackPhoto = active >= 4 && active <= 5 ? '/renovation-funding-hero.png' : '/hero-house.jpg';
 
@@ -272,7 +282,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-night/80 via-transparent to-night/30" />
 
         {/* Live counters. */}
-        <div className="pointer-events-none absolute left-4 right-4 top-20 transition-opacity duration-500 sm:left-6 sm:top-24" style={{ opacity: heroFade }}>
+        <div className="pointer-events-none absolute left-4 right-4 top-20 transition-opacity duration-500 sm:left-6 sm:top-24" style={{ opacity: counterFade }}>
           <Counters c={c} chapters={CHAPTERS} />
         </div>
 
