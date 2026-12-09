@@ -12,7 +12,7 @@ export default function Providers({ children }: { children: React.ReactNode }) {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <ThemeProvider defaultTheme="system" storageKey="asset-lift-theme">
+      <ThemeProvider defaultTheme="dark" storageKey="asset-lift-theme">
         <TooltipProvider>
           <Toaster />
           <Sonner />

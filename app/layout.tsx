@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/inter-tight";
 import "./globals.css";
 import Providers from "@/components/Providers";
 import Script from "next/script";
@@ -81,7 +83,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="dark" suppressHydrationWarning>
       <head>
         {/* Anti-FOUC: set theme before paint */}
         <script
@@ -90,9 +92,10 @@ export default function RootLayout({
               (function() {
                 try {
                   var theme = localStorage.getItem('asset-lift-theme');
-                  if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-                    document.documentElement.classList.add('dark');
-                  }
+                  // Dark (dusk) is the default look; only a saved choice of light, or of
+                  // "system" on a light device, opts out.
+                  var light = theme === 'light' || (theme === 'system' && !window.matchMedia('(prefers-color-scheme: dark)').matches);
+                  if (!light) document.documentElement.classList.add('dark');
                 } catch(e) {}
               })();
             `,

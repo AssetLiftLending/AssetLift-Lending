@@ -49,43 +49,50 @@
     --grid-offset: 0px;
   }
 
+  /*
+   * Dusk: the cinematic default. Asphalt base, lumber gold, paper-white
+   * headlines and a faint blueprint line for rules and grids.
+   */
   .dark {
-    --background: 220 15% 8%;
-    --foreground: 0 0% 98%;
+    --background: 216 12% 8%;          /* asphalt #121417 */
+    --foreground: 38 30% 91%;          /* paper #EEE9E0 */
 
-    --card: 220 15% 12%;
-    --card-foreground: 0 0% 98%;
+    --card: 216 11% 11%;
+    --card-foreground: 38 30% 91%;
 
-    --popover: 220 15% 12%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 216 11% 11%;
+    --popover-foreground: 38 30% 91%;
 
-    --primary: 45 93% 58%;
-    --primary-foreground: 220 15% 8%;
+    --primary: 41 69% 52%;             /* lumber gold #D9A531 */
+    --primary-foreground: 216 15% 6%;
 
-    --secondary: 220 15% 18%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 213 13% 15%;
+    --secondary-foreground: 38 30% 91%;
 
-    --muted: 220 15% 18%;
-    --muted-foreground: 220 10% 60%;
+    --muted: 213 13% 15%;
+    --muted-foreground: 34 6% 64%;     /* stone #A8A29A */
 
-    --accent: 45 93% 58%;
-    --accent-foreground: 220 15% 8%;
+    --accent: 41 69% 52%;
+    --accent-foreground: 216 15% 6%;
 
-    --destructive: 0 62% 30%;
+    --destructive: 0 62% 42%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 220 15% 20%;
-    --input: 220 15% 20%;
-    --ring: 45 93% 58%;
+    --border: 208 23% 19%;             /* blueprint line #26323D */
+    --input: 208 23% 21%;
+    --ring: 41 69% 52%;
 
-    --gold: 45 93% 58%;
-    --gold-dark: 45 93% 48%;
-    --charcoal: 220 15% 8%;
-    --charcoal-light: 220 15% 12%;
-    --charcoal-lighter: 220 15% 18%;
+    --gold: 41 69% 52%;
+    --gold-dark: 41 75% 40%;
+    --charcoal: 210 17% 5%;            /* night #0B0D0F */
+    --charcoal-light: 216 12% 8%;
+    --charcoal-lighter: 216 11% 12%;
 
-    --grid-color: rgba(255, 255, 255, 0.08);
-    --bg-color: hsl(220 15% 8%);
+    --night: 210 17% 5%;
+    --blueprint: 208 23% 19%;
+
+    --grid-color: rgba(120, 150, 175, 0.07);
+    --bg-color: hsl(216 12% 8%);
   }
 }
 
@@ -95,8 +102,25 @@
   }
 
   body {
-    @apply bg-background text-foreground;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  /* Headlines are set tight and heavy in Inter Tight: the type carries the brand. */
+  h1, h2, h3 {
+    font-family: "Inter Tight Variable", "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+
+  h1 {
+    letter-spacing: -0.032em;
+    line-height: 1.02;
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.35);
   }
 
   html {
@@ -138,6 +162,43 @@
   .dark .retro-shadow-lg {
     box-shadow: 12px 12px 0px 0px hsl(var(--border));
   }
+}
+
+/* Blueprint paper: a faint measured grid behind diagrams. */
+.blueprint-grid {
+  background-color: hsl(var(--background));
+  background-image:
+    linear-gradient(hsl(var(--blueprint) / 0.55) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--blueprint) / 0.55) 1px, transparent 1px),
+    linear-gradient(hsl(var(--blueprint) / 0.25) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--blueprint) / 0.25) 1px, transparent 1px);
+  background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+}
+
+/* Measuring-tape ticks: a long mark every inch, short marks between. */
+.tape-ticks {
+  background-image:
+    repeating-linear-gradient(90deg, rgb(0 0 0 / 0.55) 0 2px, transparent 2px 20%),
+    repeating-linear-gradient(90deg, rgb(0 0 0 / 0.35) 0 1px, transparent 1px 2.5%);
+  background-size: 100% 100%, 100% 40%;
+  background-repeat: no-repeat;
+  background-position: 0 0, 0 0;
+}
+
+/* The vertical tape rail in "Walk the flip". */
+.rail-ticks {
+  background-image:
+    repeating-linear-gradient(180deg, hsl(var(--foreground) / 0.35) 0 2px, transparent 2px 64px),
+    repeating-linear-gradient(180deg, hsl(var(--foreground) / 0.18) 0 1px, transparent 1px 16px);
+  background-size: 70% 100%, 40% 100%;
+  background-repeat: no-repeat;
+  background-position: 0 0, 0 0;
+}
+
+.rail-ticks-dark {
+  background-image:
+    repeating-linear-gradient(180deg, rgb(0 0 0 / 0.6) 0 2px, transparent 2px 64px),
+    repeating-linear-gradient(180deg, rgb(0 0 0 / 0.35) 0 1px, transparent 1px 16px);
 }
 
 /* Grid background pattern */
