@@ -128,7 +128,7 @@ export const HOME_CHAPTERS: Chapter[] = [
     tag: 'Draws',
     title: 'Paid as the work',
     accent: 'gets done.',
-    body: 'Each draw is released as work is completed. No interest on undrawn renovation funds when the draw structure supports it.',
+    body: 'Each draw is released as work is completed.',
     card: {
       status: 'Rehab in progress',
       lines: [
@@ -146,13 +146,12 @@ export const HOME_CHAPTERS: Chapter[] = [
     tag: 'Exit',
     title: 'Sell it,',
     accent: 'or keep it.',
-    body: 'No prepayment penalty when you sell early. If the numbers say hold, refinance into a DSCR rental loan instead.',
+    body: 'Sell when the work is done. If the numbers say hold, refinance into a DSCR rental loan instead.',
     card: {
       status: 'Sold',
       lines: [
-        { text: 'No prepayment penalty', tone: 'green' },
+        { text: 'Sell when the work is done', tone: 'green' },
         { text: 'Or refinance into a DSCR rental loan', tone: 'blue' },
-        { text: '6 to 18 month terms', tone: 'gold' },
       ],
     },
     counters: { ...CLOSED, rehab: 100, draws: 3 },
@@ -312,7 +311,7 @@ export const FULL_CHAPTERS: Chapter[] = [
     tag: 'Finishes',
     title: 'Paint, porch and',
     accent: 'the punch list.',
-    body: 'Fresh paint, a new porch and the final punch list. The last draw follows completed work, and there is no interest on undrawn renovation funds when the draw structure supports it.',
+    body: 'Fresh paint, a new porch and the final punch list. The last draw follows completed work.',
     card: {
       status: 'Rehab: finishes',
       lines: [
@@ -330,13 +329,13 @@ export const FULL_CHAPTERS: Chapter[] = [
     tag: 'Listed',
     title: 'List it',
     accent: 'looking its best.',
-    body: 'Landscaping in, lights on, sign in the yard. Fix and flip loans run 6 to 18 months, so there is time to finish and sell without rushing.',
+    body: 'Landscaping in, lights on, sign in the yard. The rehab is done and the house goes on the market.',
     card: {
       status: 'For sale',
       lines: [
         { text: 'Rehab complete, all draws released', tone: 'green' },
         { text: 'Listed for sale', tone: 'blue' },
-        { text: '6 to 18 month terms', tone: 'gold' },
+        { text: 'Ready for showings', tone: 'gold' },
       ],
     },
     counters: { ...CLOSED, rehab: 100, draws: 3 },
@@ -348,13 +347,12 @@ export const FULL_CHAPTERS: Chapter[] = [
     tag: 'Exit',
     title: 'Sold.',
     accent: 'Pay off the loan.',
-    body: 'Sell whenever you are ready. There is no prepayment penalty, so you pay interest only for the time you used the capital.',
+    body: 'The house sells and the loan is paid off at closing. What is left after payoff and selling costs is your profit.',
     card: {
       status: 'Sold',
       lines: [
         { text: 'Loan paid off at closing', tone: 'green' },
-        { text: 'No prepayment penalty', tone: 'gold' },
-        { text: 'Interest only for the time used', tone: 'blue' },
+        { text: 'Ready for the next deal', tone: 'blue' },
       ],
     },
     counters: { ...CLOSED, rehab: 100, draws: 3 },
@@ -366,13 +364,12 @@ export const FULL_CHAPTERS: Chapter[] = [
     tag: 'Another exit',
     title: 'Or keep it',
     accent: 'as a rental.',
-    body: 'If the market changes or the numbers say hold, refinance into a DSCR rental loan instead of selling, without a prepayment penalty on the flip loan.',
+    body: 'If the market changes or the numbers say hold, refinance into a DSCR rental loan instead of selling.',
     card: {
       status: 'Rented',
       lines: [
         { text: 'Refinance into a DSCR rental loan', tone: 'blue' },
         { text: 'Qualify on the property’s cash flow', tone: 'gold' },
-        { text: 'No prepayment penalty on the flip loan', tone: 'green' },
       ],
     },
     links: [{ href: '/loans/dscr-rental', label: 'See DSCR rental loans' }],
