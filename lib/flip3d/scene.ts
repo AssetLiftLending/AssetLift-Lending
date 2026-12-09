@@ -12,8 +12,10 @@ import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { HOME_CHAPTERS, type HouseState, type Shot } from './script';
 
-export type FlipStage = 'distressed' | 'rehab' | 'finished';
+export type { HouseState, Shot };
+
 
 export interface FlipSceneHandle {
   /** 0..1 through the walk. */
@@ -215,9 +217,9 @@ function buildFlipHouse(glowTex: THREE.Texture) {
   root.rotation.y = -Math.PI / 2; // faces the street (-x)
 
   const std = (c: THREE.ColorRepresentation) => new THREE.MeshStandardMaterial({ color: c, flatShading: true, roughness: 0.9 });
-  const basic = (c: THREE.ColorRepresentation) => {
+  const glow = (c: THREE.ColorRepresentation, k = 1.4) => {
     const m = new THREE.MeshBasicMaterial({ color: c, toneMapped: false });
-    m.color.multiplyScalar(1.4);
+    m.color.multiplyScalar(k);
     return m;
   };
   const add = (g: THREE.Object3D, geo: THREE.BufferGeometry, mat: THREE.Material, x: number, y: number, z: number, rx = 0, ry = 0, rz = 0) => {
@@ -227,80 +229,109 @@ function buildFlipHouse(glowTex: THREE.Texture) {
     g.add(m);
     return m;
   };
+  const part = () => {
+    const g = new THREE.Group();
+    root.add(g);
+    return g;
+  };
   const windowsAt: Array<[number, number]> = [[-3.4, 1.7], [3.4, 1.7], [-3.4, 4.7], [0, 4.7], [3.4, 4.7]];
 
-  // ---- distressed: weathered, boarded up, overgrown, a sign out front
-  const distressed = new THREE.Group();
-  add(distressed, box(W, H, D), std('#6c645b'), 0, H / 2, 0);
-  add(distressed, gable(W + 0.6, D + 0.8, 3), std('#3a322e'), 0, H, 0, 0, 0, 0.03);
-  add(distressed, box(W * 0.6, 0.45, 2.2), std('#4a413a'), 0, 0.22, D / 2 + 1.1, 0, 0, -0.04);
-  for (const [wx, wy] of windowsAt) {
-    add(distressed, box(1.6, 1.7, 0.1), basic('#141820'), wx, wy, D / 2 + 0.05);
-    add(distressed, box(2.0, 0.22, 0.08), std('#8a6a45'), wx, wy, D / 2 + 0.14, 0, 0, 0.75);
-    add(distressed, box(2.0, 0.22, 0.08), std('#7a5c3c'), wx, wy, D / 2 + 0.18, 0, 0, -0.75);
-  }
-  add(distressed, box(1.2, 2.3, 0.1), std('#6d5233'), 0, 1.15, D / 2 + 0.06);
-  const weeds = rng(7);
-  for (let i = 0; i < 26; i++) add(distressed, new THREE.IcosahedronGeometry(0.35 + weeds() * 0.6, 0), std(i % 2 ? '#3d4a2a' : '#4f5a30'), -W / 2 + weeds() * W, 0.25, D / 2 + 2 + weeds() * 6);
-  const sign1 = new THREE.Group();
-  add(sign1, box(0.12, 2.2, 0.12), std('#d8d2c6'), 0, 1.1, 0);
-  add(sign1, new THREE.PlaneGeometry(2.4, 1.2), new THREE.MeshBasicMaterial({ map: textTexture(['UNDER', 'CONTRACT'], '#c8392b', '#ffffff') }), 0, 1.7, 0.08);
-  sign1.position.set(-W / 2 + 1.5, 0, D / 2 + 7.5);
-  distressed.add(sign1);
+  // walls
+  const walls = { old: part(), primer: part(), paint: part() };
+  add(walls.old, box(W, H, D), std('#6c645b'), 0, H / 2, 0);
+  add(walls.primer, box(W, H, D), std('#cfc7b8'), 0, H / 2, 0);
+  add(walls.paint, box(W, H, D), std('#e9e2d3'), 0, H / 2, 0);
+  for (const [wx, wy] of windowsAt) add(walls.paint, box(1.9, 0.14, 0.18), std('#ffffff'), wx, wy - 0.95, D / 2 + 0.1);
 
-  // ---- rehab: primer walls, scaffolding, dumpster, bright work lights
-  const rehab = new THREE.Group();
-  add(rehab, box(W, H, D), std('#cfc7b8'), 0, H / 2, 0);
-  add(rehab, gable(W + 0.6, D + 0.8, 3), std('#5a5550'), 0, H, 0);
-  add(rehab, new THREE.PlaneGeometry(W * 0.5, 2.4), std('#8aa0a8'), W / 4, H - 0.2, 0, -0.55, 0, 0); // tarp on the roof
-  for (const [wx, wy] of windowsAt) add(rehab, box(1.6, 1.7, 0.1), basic('#eaf2ff'), wx, wy, D / 2 + 0.05);
-  const pipe = std('#c99a2e');
-  for (let i = 0; i <= 5; i++) add(rehab, new THREE.CylinderGeometry(0.07, 0.07, H + 1.5, 5), pipe, -W / 2 + (i * W) / 5, (H + 1.5) / 2, D / 2 + 1.3);
-  for (const y of [1.5, 3.2, 4.9, 6.6]) {
-    add(rehab, new THREE.CylinderGeometry(0.06, 0.06, W, 5), pipe, 0, y, D / 2 + 1.3, 0, 0, Math.PI / 2);
-    add(rehab, box(W, 0.08, 1.1), std('#8b6a3e'), 0, y - 0.06, D / 2 + 1.0);
+  // roof
+  const roof = { old: part(), tarp: part(), new: part() };
+  add(roof.old, gable(W + 0.6, D + 0.8, 3), std('#3a322e'), 0, H, 0, 0, 0, 0.03);
+  add(roof.old, box(1.6, 0.1, 1.4), std('#1a1614'), 2.5, H + 1.6, 1.2, 0.6); // a missing patch
+  add(roof.tarp, gable(W + 0.6, D + 0.8, 3), std('#5a5550'), 0, H, 0);
+  add(roof.tarp, new THREE.PlaneGeometry(W * 0.55, 2.6), std('#4f7ea8'), W / 4, H + 1.4, 2.05, -0.58);
+  add(roof.new, gable(W + 0.8, D + 1, 3.2), std('#23272e'), 0, H, 0);
+
+  // windows and door
+  const windows = { boarded: part(), work: part(), new: part(), lit: part() };
+  for (const [wx, wy] of windowsAt) {
+    add(windows.boarded, box(1.6, 1.7, 0.1), glow('#141820', 1), wx, wy, D / 2 + 0.05);
+    add(windows.boarded, box(2.0, 0.22, 0.08), std('#8a6a45'), wx, wy, D / 2 + 0.14, 0, 0, 0.75);
+    add(windows.boarded, box(2.0, 0.22, 0.08), std('#7a5c3c'), wx, wy, D / 2 + 0.18, 0, 0, -0.75);
+    add(windows.work, box(1.6, 1.7, 0.1), glow('#eaf2ff', 1.5), wx, wy, D / 2 + 0.05);
+    add(windows.new, box(1.6, 1.7, 0.1), glow('#2b3a4c', 1), wx, wy, D / 2 + 0.05);
+    add(windows.new, box(0.08, 1.7, 0.14), std('#ffffff'), wx, wy, D / 2 + 0.1);
+    add(windows.lit, box(1.6, 1.7, 0.1), glow('#ffc56e', 1.45), wx, wy, D / 2 + 0.05);
+    add(windows.lit, box(0.08, 1.7, 0.14), std('#ffffff'), wx, wy, D / 2 + 0.1);
   }
-  const dumpster = new THREE.Group();
+  add(windows.boarded, box(1.2, 2.3, 0.1), std('#6d5233'), 0, 1.15, D / 2 + 0.06);
+  add(windows.work, box(1.2, 2.3, 0.1), glow('#eaf2ff', 1.2), 0, 1.15, D / 2 + 0.06);
+  add(windows.new, box(1.2, 2.3, 0.1), std('#1f3b4d'), 0, 1.15, D / 2 + 0.06);
+  add(windows.lit, box(1.2, 2.3, 0.1), std('#1f3b4d'), 0, 1.15, D / 2 + 0.06);
+
+  // porch
+  const porch = { old: part(), gone: part(), new: part() };
+  add(porch.old, box(W * 0.6, 0.45, 2.2), std('#4a413a'), 0, 0.22, D / 2 + 1.1, 0, 0, -0.04);
+  add(porch.old, box(0.2, 2.4, 0.2), std('#5b5048'), -W * 0.27, 1.4, D / 2 + 2, 0, 0, 0.12);
+  add(porch.gone, box(W * 0.6, 0.1, 2.2), std('#5c5147'), 0, 0.05, D / 2 + 1.1);
+  add(porch.new, box(W * 0.6, 0.45, 2.2), std('#8c7a69'), 0, 0.22, D / 2 + 1.1);
+  for (const x of [-W * 0.27, W * 0.27]) add(porch.new, box(0.25, 2.6, 0.25), std('#ffffff'), x, 1.7, D / 2 + 2);
+  add(porch.new, box(W * 0.62, 0.2, 2.5), std('#23272e'), 0, 3.05, D / 2 + 1.1);
+
+  // yard
+  const yard = { weeds: part(), dirt: part(), lawn: part() };
+  const weeds = rng(7);
+  add(yard.weeds, new THREE.PlaneGeometry(W + 6, 9), std('#3c4a2c'), 0, 0.03, D / 2 + 5.5, -Math.PI / 2);
+  for (let i = 0; i < 28; i++) add(yard.weeds, new THREE.IcosahedronGeometry(0.35 + weeds() * 0.6, 0), std(i % 2 ? '#3d4a2a' : '#4f5a30'), -W / 2 + weeds() * W, 0.25, D / 2 + 2 + weeds() * 6);
+  add(yard.weeds, new THREE.CylinderGeometry(0.2, 0.3, 4, 5), std('#3a2c24'), W / 2 + 1, 2, D / 2 + 6);
+  add(yard.weeds, new THREE.CylinderGeometry(0.06, 0.1, 2, 4), std('#3a2c24'), W / 2 + 1.6, 3.6, D / 2 + 6, 0, 0, -0.7);
+  add(yard.dirt, new THREE.PlaneGeometry(W + 6, 9), std('#5a4636'), 0, 0.03, D / 2 + 5.5, -Math.PI / 2);
+  add(yard.lawn, new THREE.PlaneGeometry(W + 6, 9), std('#3e6b3c'), 0, 0.04, D / 2 + 5.5, -Math.PI / 2);
+  const sh = rng(11);
+  for (let i = 0; i < 10; i++) add(yard.lawn, new THREE.IcosahedronGeometry(0.55 + sh() * 0.3, 0), std('#2f5a34'), -W / 2 + 0.6 + (i * (W - 1.2)) / 9, 0.45, D / 2 + 0.9);
+  add(yard.lawn, box(1.4, 0.06, 7), std('#a39b90'), 0, 0.07, D / 2 + 5.6);
+
+  // scaffolding
+  const scaffold = part();
+  const pipe = std('#c99a2e');
+  for (let i = 0; i <= 5; i++) add(scaffold, new THREE.CylinderGeometry(0.07, 0.07, H + 1.5, 5), pipe, -W / 2 + (i * W) / 5, (H + 1.5) / 2, D / 2 + 1.3);
+  for (const y of [1.5, 3.2, 4.9, 6.6]) {
+    add(scaffold, new THREE.CylinderGeometry(0.06, 0.06, W, 5), pipe, 0, y, D / 2 + 1.3, 0, 0, Math.PI / 2);
+    add(scaffold, box(W, 0.08, 1.1), std('#8b6a3e'), 0, y - 0.06, D / 2 + 1.0);
+  }
+
+  // dumpster
+  const dumpster = part();
   add(dumpster, box(2.6, 1.6, 5.2), std('#2f6040'), 0, 0.8, 0);
   const deb = rng(3);
   for (let i = 0; i < 9; i++) add(dumpster, box(0.4 + deb() * 1.2, 0.2 + deb() * 0.4, 0.3 + deb() * 0.6), std(['#8b6a3e', '#a9a39a', '#5c534b'][i % 3]), -0.8 + deb() * 1.6, 1.7 + deb() * 0.3, -2 + deb() * 4, deb(), deb(), deb());
   dumpster.position.set(W / 2 + 2.5, 0, D / 2 + 5);
-  rehab.add(dumpster);
-  const sign2 = new THREE.Group();
-  add(sign2, box(0.12, 2.2, 0.12), std('#d8d2c6'), 0, 1.1, 0);
-  add(sign2, new THREE.PlaneGeometry(2.6, 1.3), new THREE.MeshBasicMaterial({ map: textTexture(['REHAB IN', 'PROGRESS'], '#e2a92f', '#141414') }), 0, 1.7, 0.08);
-  sign2.position.set(-W / 2 + 1.5, 0, D / 2 + 7.5);
-  rehab.add(sign2);
 
-  // ---- finished: fresh paint, new roof, every light on, landscaped, SOLD
-  const finished = new THREE.Group();
-  add(finished, box(W, H, D), std('#e9e2d3'), 0, H / 2, 0);
-  add(finished, gable(W + 0.8, D + 1, 3.2), std('#23272e'), 0, H, 0);
-  add(finished, box(W * 0.6, 0.45, 2.2), std('#8c7a69'), 0, 0.22, D / 2 + 1.1);
-  for (const x of [-W * 0.27, W * 0.27]) add(finished, box(0.25, 2.6, 0.25), std('#ffffff'), x, 1.7, D / 2 + 2);
-  add(finished, box(W * 0.62, 0.2, 2.5), std('#23272e'), 0, 3.05, D / 2 + 1.1);
-  for (const [wx, wy] of windowsAt) {
-    add(finished, box(1.6, 1.7, 0.1), basic('#ffc56e'), wx, wy, D / 2 + 0.05);
-    add(finished, box(1.9, 0.14, 0.18), std('#ffffff'), wx, wy - 0.95, D / 2 + 0.1);
-  }
-  add(finished, box(1.2, 2.3, 0.1), std('#1f3b4d'), 0, 1.15, D / 2 + 0.06);
-  const lamp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
-  lamp.scale.set(3, 3, 1);
-  lamp.position.set(1.1, 2.6, D / 2 + 0.4);
-  finished.add(lamp);
-  add(finished, new THREE.PlaneGeometry(W + 6, 9), std('#3e6b3c'), 0, 0.04, D / 2 + 5.5, -Math.PI / 2);
-  const sh = rng(11);
-  for (let i = 0; i < 10; i++) add(finished, new THREE.IcosahedronGeometry(0.55 + sh() * 0.3, 0), std('#2f5a34'), -W / 2 + 0.6 + (i * (W - 1.2)) / 9, 0.45, D / 2 + 0.9);
-  const sign3 = new THREE.Group();
-  add(sign3, box(0.12, 2.2, 0.12), std('#ffffff'), 0, 1.1, 0);
-  add(sign3, new THREE.PlaneGeometry(2.4, 1.2), new THREE.MeshBasicMaterial({ map: textTexture(['SOLD'], '#d9a531', '#141414') }), 0, 1.7, 0.08);
-  sign3.position.set(-W / 2 + 1.5, 0, D / 2 + 7.5);
-  finished.add(sign3);
+  // porch lamp
+  const lamp = part();
+  const lampSprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
+  lampSprite.scale.set(3, 3, 1);
+  lampSprite.position.set(1.1, 2.6, D / 2 + 0.4);
+  lamp.add(lampSprite);
 
-  // ---- the gold outline that marks the flip, like a highlighted listing
+  // yard signs
+  const makeSign = (lines: string[], bg: string, fg: string) => {
+    const g = part();
+    add(g, box(0.12, 2.2, 0.12), std('#e8e2d6'), 0, 1.1, 0);
+    add(g, new THREE.PlaneGeometry(2.5, 1.25), new THREE.MeshBasicMaterial({ map: textTexture(lines, bg, fg) }), 0, 1.7, 0.08);
+    g.position.set(-W / 2 + 1.5, 0, D / 2 + 7.5);
+    return g;
+  };
+  const signs = {
+    contract: makeSign(['UNDER', 'CONTRACT'], '#c8392b', '#ffffff'),
+    rehab: makeSign(['REHAB IN', 'PROGRESS'], '#e2a92f', '#141414'),
+    listed: makeSign(['FOR', 'SALE'], '#1f3b4d', '#ffffff'),
+    sold: makeSign(['SOLD'], '#d9a531', '#141414'),
+  };
+
+  // the gold outline that marks the flip, like a highlighted listing
   const outline = new THREE.LineSegments(
     new THREE.EdgesGeometry(box(W + 0.3, H + 0.3, D + 0.3)),
-    new THREE.LineBasicMaterial({ color: '#f0c25a', transparent: true, opacity: 0.0 }),
+    new THREE.LineBasicMaterial({ color: '#f0c25a', transparent: true, opacity: 0 }),
   );
   outline.position.y = H / 2;
   const ring = new THREE.Mesh(
@@ -309,41 +340,54 @@ function buildFlipHouse(glowTex: THREE.Texture) {
   );
   ring.rotation.x = -Math.PI / 2;
   ring.position.set(0, 0.06, D / 2 + 2);
-  root.add(distressed, rehab, finished, outline, ring);
+  root.add(outline, ring);
 
-  return { root, stages: { distressed, rehab, finished }, outline, ring, height: H };
+  /** Every part, with when it should show. */
+  const parts: Array<{ g: THREE.Group; on: (s: HouseState) => boolean; k: number }> = [
+    ...(['old', 'primer', 'paint'] as const).map((v) => ({ g: walls[v], on: (s: HouseState) => s.walls === v, k: v === 'old' ? 1 : 0 })),
+    ...(['old', 'tarp', 'new'] as const).map((v) => ({ g: roof[v], on: (s: HouseState) => s.roof === v, k: v === 'old' ? 1 : 0 })),
+    ...(['boarded', 'work', 'new', 'lit'] as const).map((v) => ({ g: windows[v], on: (s: HouseState) => s.windows === v, k: v === 'boarded' ? 1 : 0 })),
+    ...(['old', 'gone', 'new'] as const).map((v) => ({ g: porch[v], on: (s: HouseState) => s.porch === v, k: v === 'old' ? 1 : 0 })),
+    ...(['weeds', 'dirt', 'lawn'] as const).map((v) => ({ g: yard[v], on: (s: HouseState) => s.yard === v, k: v === 'weeds' ? 1 : 0 })),
+    { g: scaffold, on: (s: HouseState) => s.scaffold, k: 0 },
+    { g: dumpster, on: (s: HouseState) => s.dumpster, k: 0 },
+    { g: lamp, on: (s: HouseState) => s.lamp, k: 0 },
+    ...(['contract', 'rehab', 'listed', 'sold'] as const).map((v) => ({ g: signs[v], on: (s: HouseState) => s.sign === v, k: 0 })),
+  ];
+  for (const p of parts) p.g.visible = p.k > 0.02;
+
+  /** Ease every part toward the state: new work rises into place, old work sinks away. */
+  function update(state: HouseState, dt: number) {
+    for (const p of parts) {
+      p.k += ((p.on(state) ? 1 : 0) - p.k) * Math.min(1, dt * 6);
+      p.g.visible = p.k > 0.02;
+      p.g.scale.set(1, 0.6 + p.k * 0.4, 1);
+      p.g.position.y = (1 - p.k) * -1.5;
+    }
+  }
+
+  return { root, update, outline, ring, height: H };
 }
 
 // ---------------------------------------------------------------- camera path
-
-/** One shot per chapter: where the camera is and what it looks at. */
-const SHOTS: Array<{ pos: [number, number, number]; look: [number, number, number] }> = [
-  { pos: [26, 24, 52], look: [-4, 2, -90] }, // arrival: above the street, looking into the sunset
-  { pos: [-2, 4.2, 30], look: [4, 3, -40] }, // the street
-  { pos: [-4, 3.6, -48], look: [22, 3.5, -66] }, // the house, under contract
-  { pos: [-7, 9, -78], look: [22, 3, -63] }, // the close: around the corner
-  { pos: [3, 5, -54], look: [23, 4, -64] }, // the rehab
-  { pos: [1, 4.2, -80], look: [22, 4, -62] }, // the draws: three-quarter view of the scaffold
-  { pos: [-2, 3.4, -50], look: [22, 3.4, -66] }, // the sale
-  { pos: [44, 40, -6], look: [10, 0, -70] }, // the picture: rise back up
-];
-
-export const CHAPTER_COUNT = SHOTS.length;
 
 function smooth(t: number) {
   return t * t * (3 - 2 * t);
 }
 
-export function stageAt(p: number): FlipStage {
-  const c = p * (SHOTS.length - 1);
-  if (c < 3.55) return 'distressed';
-  if (c < 5.55) return 'rehab';
-  return 'finished';
-}
-
 // ---------------------------------------------------------------- scene
 
-export function createFlipScene(canvas: HTMLCanvasElement, opts: { lowPower?: boolean } = {}): FlipSceneHandle {
+export interface FlipSceneOptions {
+  lowPower?: boolean;
+  /** One camera shot per chapter. */
+  shots?: Shot[];
+  /** How the house looks at each chapter. */
+  house?: HouseState[];
+}
+
+export function createFlipScene(canvas: HTMLCanvasElement, opts: FlipSceneOptions = {}): FlipSceneHandle {
+  const SHOTS = opts.shots ?? HOME_CHAPTERS.map((c) => c.shot);
+  const HOUSE = opts.house ?? HOME_CHAPTERS.map((c) => c.house);
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: !opts.lowPower, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, opts.lowPower ? 1.25 : 1.75));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -478,8 +522,7 @@ export function createFlipScene(canvas: HTMLCanvasElement, opts: { lowPower?: bo
   let h = 1;
   let raf = 0;
   let last = performance.now();
-  let stage: FlipStage = 'distressed';
-  const stageScale = { distressed: 1, rehab: 0, finished: 0 } as Record<FlipStage, number>;
+  let highlight = 0;
   const tmpPos = new THREE.Vector3();
   const tmpLook = new THREE.Vector3();
   const anchorWorld = new THREE.Vector3();
@@ -517,22 +560,15 @@ export function createFlipScene(canvas: HTMLCanvasElement, opts: { lowPower?: bo
     look.lerp(lookTarget, Math.min(1, dt * 5));
     placeCamera(progress, now);
 
-    // house stages grow in and out
-    const want = stageAt(progress);
-    if (want !== stage) stage = want;
-    for (const k of ['distressed', 'rehab', 'finished'] as FlipStage[]) {
-      stageScale[k] += ((k === stage ? 1 : 0) - stageScale[k]) * Math.min(1, dt * 6);
-      const g = flip.stages[k];
-      g.visible = stageScale[k] > 0.02;
-      g.scale.setScalar(0.92 + stageScale[k] * 0.08);
-      g.position.y = (1 - stageScale[k]) * -2;
-    }
-    // highlight the flip once we're on the street
+    // the house changes part by part as the chapters go by
     const c = progress * (SHOTS.length - 1);
-    const hi = Math.min(1, Math.max(0, c - 1.2)) * (c < 6.6 ? 1 : Math.max(0, 7 - c) * 2.5);
+    const state = HOUSE[Math.min(HOUSE.length - 1, Math.round(c))];
+    flip.update(state, dt);
+    // the gold outline marks the flip while it's the subject
+    highlight += ((state.highlight ? 1 : 0) - highlight) * Math.min(1, dt * 3);
     const pulse = 0.55 + Math.sin(now * 0.003) * 0.25;
-    (flip.outline.material as THREE.LineBasicMaterial).opacity = hi * pulse;
-    (flip.ring.material as THREE.MeshBasicMaterial).opacity = hi * 0.6 * pulse;
+    (flip.outline.material as THREE.LineBasicMaterial).opacity = highlight * pulse;
+    (flip.ring.material as THREE.MeshBasicMaterial).opacity = highlight * 0.6 * pulse;
 
     for (const m of movers) {
       m.mesh.position.z += m.speed * dt;

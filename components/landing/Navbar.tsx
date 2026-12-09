@@ -23,6 +23,7 @@ const RESOURCES = [
   { label: 'How Funding Works', href: '/how-funding-works' },
   { label: 'State Disclosures', href: '/state-disclosures' },
   { label: 'Fix & Flip Borrower Package', href: '/resources/fix-and-flip-borrower-package' },
+  { label: 'Fix & Flip, Start to Finish', href: '/how-a-fix-and-flip-works' },
   { label: 'Fix & Flip Calculator', href: '/tools/fix-and-flip-calculator' },
   { label: 'DSCR Calculator', href: '/tools/dscr-calculator' },
   { label: 'FAQ', href: '/faq' },
