@@ -58,9 +58,9 @@ export const WALKTHROUGH_PATH = '/how-a-fix-and-flip-works';
 // ---------------------------------------------------------------- home page
 
 export const HOME_CHAPTERS: Chapter[] = [
-  { nav: 'Arrival', counters: ZERO, shot: ARRIVAL_SHOT, house: { ...DISTRESSED, highlight: false } },
+  { nav: 'Start', counters: ZERO, shot: ARRIVAL_SHOT, house: { ...DISTRESSED, highlight: false } },
   {
-    nav: 'The street',
+    nav: 'Street',
     tag: 'Fix & flip, start to finish',
     title: 'Every flip starts on a street',
     accent: 'like this.',
@@ -70,7 +70,7 @@ export const HOME_CHAPTERS: Chapter[] = [
     house: DISTRESSED,
   },
   {
-    nav: 'The house',
+    nav: 'Contract',
     tag: 'Under contract',
     title: 'Send us',
     accent: 'the deal.',
@@ -88,7 +88,7 @@ export const HOME_CHAPTERS: Chapter[] = [
     house: DISTRESSED,
   },
   {
-    nav: 'The close',
+    nav: 'Closing',
     tag: 'Closing',
     title: 'Close on',
     accent: 'your timeline.',
@@ -106,7 +106,7 @@ export const HOME_CHAPTERS: Chapter[] = [
     house: DISTRESSED,
   },
   {
-    nav: 'The rehab',
+    nav: 'Rehab',
     tag: 'Rehab',
     title: 'Rehab money moves',
     accent: 'when the work does.',
@@ -124,7 +124,7 @@ export const HOME_CHAPTERS: Chapter[] = [
     house: REHAB,
   },
   {
-    nav: 'The draws',
+    nav: 'Draws',
     tag: 'Draws',
     title: 'Paid as the work',
     accent: 'gets done.',
@@ -142,7 +142,7 @@ export const HOME_CHAPTERS: Chapter[] = [
     house: REHAB,
   },
   {
-    nav: 'The sale',
+    nav: 'Exit',
     tag: 'Exit',
     title: 'Sell it,',
     accent: 'or keep it.',
@@ -159,7 +159,7 @@ export const HOME_CHAPTERS: Chapter[] = [
     house: FINISHED,
   },
   {
-    nav: 'The picture',
+    nav: 'Full deal',
     tag: 'The whole flip',
     title: 'The whole flip,',
     accent: 'financed.',
@@ -177,7 +177,7 @@ export const HOME_CHAPTERS: Chapter[] = [
 // ---------------------------------------------------------------- full walkthrough
 
 export const FULL_CHAPTERS: Chapter[] = [
-  { nav: 'Arrival', counters: ZERO, shot: ARRIVAL_SHOT, house: { ...DISTRESSED, sign: null, highlight: false } },
+  { nav: 'Start', counters: ZERO, shot: ARRIVAL_SHOT, house: { ...DISTRESSED, sign: null, highlight: false } },
   {
     nav: 'Find it',
     tag: 'Find the deal',

@@ -76,7 +76,7 @@ export default function FixAndFlipWalkthroughPage() {
                 Every step, in order.
               </h2>
               <p className="mt-4 text-lg text-white/70">
-                The same walk as text, for reading at your own pace. The house above is a sample, not a real property.
+                The same walk as text, for reading at your own pace. The house above is illustrative, not a real property.
               </p>
             </div>
             <ol className="mt-12 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 sm:grid-cols-2">
