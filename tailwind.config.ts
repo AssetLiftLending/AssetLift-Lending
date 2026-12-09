@@ -70,7 +70,7 @@ export default {
       },
       fontFamily: {
         sans: ['"Inter Variable"', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
-        display: ['"Inter Tight Variable"', '"Inter Variable"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        display: ['"Manrope Variable"', '"Inter Tight Variable"', '"Inter Variable"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
       },
       keyframes: {
         "accordion-down": {

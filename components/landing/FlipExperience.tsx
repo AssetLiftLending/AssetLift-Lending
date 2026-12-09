@@ -1,0 +1,458 @@
+'use client';
+
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
+import { ArrowRight, Pause, Play } from 'lucide-react';
+import { PROGRAM_TERMS } from '@/lib/data/program-terms';
+import type { FlipSceneHandle } from '@/lib/flip3d/scene';
+
+/**
+ * The home page's opening: a 3D neighbourhood at dusk that the camera flies
+ * through as you scroll, landing on one house that goes from boarded up to
+ * rehab to sold. The hero sits over the opening shot; each later chapter has
+ * a story card, live counters and a card pinned to the house.
+ *
+ * If WebGL is missing or the visitor prefers reduced motion, the same
+ * chapters play over still photos instead.
+ */
+
+type Chapter = {
+  nav: string;
+  tag?: string;
+  title?: string;
+  accent?: string;
+  body?: string;
+  card?: { status: string; lines: Array<{ text: string; tone: 'gold' | 'green' | 'red' | 'blue' }> };
+};
+
+const CHAPTERS: Chapter[] = [
+  { nav: 'Arrival' },
+  {
+    nav: 'The street',
+    tag: 'Fix & flip, start to finish',
+    title: 'Every flip starts on a street',
+    accent: 'like this.',
+    body: "Walk a fix-and-flip with us, from contract to closing table, and see where AssetLift's capital shows up at each stop.",
+  },
+  {
+    nav: 'The house',
+    tag: 'Under contract',
+    title: 'Send us',
+    accent: 'the deal.',
+    body: 'Address, purchase price, rehab budget and after-repair value. That is enough for preliminary options within 24 hours, before you spend money on a full file.',
+    card: {
+      status: 'Under contract',
+      lines: [
+        { text: 'Boarded up, needs a full rehab', tone: 'red' },
+        { text: 'Send address, price, rehab budget, ARV', tone: 'gold' },
+        { text: 'Preliminary options within 24 hours', tone: 'blue' },
+      ],
+    },
+  },
+  {
+    nav: 'The close',
+    tag: 'Closing',
+    title: 'Close on',
+    accent: 'your timeline.',
+    body: 'Up to 95% of the purchase financed, with closings in as fast as 5 business days, subject to underwriting, valuation, title and file complexity.',
+    card: {
+      status: 'Closing',
+      lines: [
+        { text: 'Up to 95% of the purchase financed', tone: 'gold' },
+        { text: 'As fast as 5 business days', tone: 'blue' },
+        { text: 'Rehab budget approved with the loan', tone: 'green' },
+      ],
+    },
+  },
+  {
+    nav: 'The rehab',
+    tag: 'Rehab',
+    title: 'Rehab money moves',
+    accent: 'when the work does.',
+    body: 'Up to 100% of the approved rehab budget is held in escrow and released in draws as the work is completed, so capital follows the job, not the calendar.',
+    card: {
+      status: 'Rehab in progress',
+      lines: [
+        { text: 'Up to 100% of approved rehab funded', tone: 'gold' },
+        { text: 'Held in escrow, released in draws', tone: 'blue' },
+        { text: 'Draw 1 released', tone: 'green' },
+      ],
+    },
+  },
+  {
+    nav: 'The draws',
+    tag: 'Draws',
+    title: 'Paid as the work',
+    accent: 'gets done.',
+    body: 'Each draw is released as work is completed. No interest on undrawn renovation funds when the draw structure supports it.',
+    card: {
+      status: 'Rehab in progress',
+      lines: [
+        { text: 'Draw 1 released', tone: 'green' },
+        { text: 'Draw 2 released', tone: 'green' },
+        { text: 'Draw 3 on completion', tone: 'gold' },
+      ],
+    },
+  },
+  {
+    nav: 'The sale',
+    tag: 'Exit',
+    title: 'Sell it,',
+    accent: 'or keep it.',
+    body: 'No prepayment penalty when you sell early. If the numbers say hold, refinance into a DSCR rental loan instead.',
+    card: {
+      status: 'Sold',
+      lines: [
+        { text: 'No prepayment penalty', tone: 'green' },
+        { text: 'Or refinance into a DSCR rental loan', tone: 'blue' },
+        { text: '6 to 18 month terms', tone: 'gold' },
+      ],
+    },
+  },
+  {
+    nav: 'The picture',
+    tag: 'The whole flip',
+    title: 'The whole flip,',
+    accent: 'financed.',
+    body: `Purchase, rehab and the time to finish, with one lender. ${PROGRAM_TERMS.fixAndFlip.disclosure}`,
+  },
+];
+
+const N = CHAPTERS.length;
+const TONE = { gold: 'bg-[#e0ac3a]', green: 'bg-emerald-500', red: 'bg-red-500', blue: 'bg-sky-400' } as const;
+
+const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+function Counters({ c }: { c: number }) {
+  const purchase = Math.round(95 * clamp(c - 2.2));
+  const days = Math.round(5 * clamp(c - 2.2));
+  const rehab = Math.round(100 * clamp(c - 3.4));
+  const draws = Math.floor(3 * clamp((c - 4.1) / 1.3));
+  const chips = [
+    { dot: 'bg-[#e0ac3a]', label: 'Purchase financed', value: purchase ? `up to ${purchase}%` : '0%' },
+    { dot: 'bg-sky-400', label: 'Days to close', value: days ? `as fast as ${days}` : '0' },
+    { dot: 'bg-emerald-500', label: 'Rehab funded', value: rehab ? `up to ${rehab}%` : '0%' },
+    { dot: 'bg-violet-400', label: 'Draws released', value: `${draws} of 3` },
+  ];
+  return (
+    <ul className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap sm:gap-2" aria-label="Where the money is on this flip">
+      {chips.map((x) => (
+        <li key={x.label} className="flex min-w-0 items-center gap-1.5 rounded-full border border-white/10 bg-black/45 px-2.5 py-1 text-[10px] text-white/80 backdrop-blur-md sm:gap-2 sm:px-3 sm:py-1.5 sm:text-xs">
+          <span className={`h-2 w-2 rounded-full ${x.dot}`} aria-hidden="true" />
+          {x.label}
+          <span className="ml-auto whitespace-nowrap font-display text-xs font-bold tabular-nums text-white sm:ml-0 sm:text-sm">{x.value}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function FlipExperience({ hero }: { hero: ReactNode }) {
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const heroRef = useRef<HTMLDivElement>(null);
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const cardRef = useRef<HTMLDivElement>(null);
+  const sceneRef = useRef<FlipSceneHandle | null>(null);
+  const cRef = useRef(0);
+  const [c, setC] = useState(0);
+  const [ready, setReady] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const playRef = useRef(0);
+
+  /** Chapter position for a scroll offset: the hero scrolls away as 0..1, then one screen per chapter. */
+  const chapterFor = useCallback((s: number) => {
+    const heroH = heroRef.current?.offsetHeight ?? window.innerHeight;
+    if (s < heroH) return s / heroH;
+    return clamp(1 + (s - heroH) / window.innerHeight, 0, N - 1);
+  }, []);
+
+  const scrollForChapter = useCallback((k: number) => {
+    const wrap = wrapRef.current;
+    if (!wrap) return 0;
+    const top = wrap.getBoundingClientRect().top + window.scrollY;
+    const heroH = heroRef.current?.offsetHeight ?? window.innerHeight;
+    return top + (k <= 1 ? k * heroH : heroH + (k - 1) * window.innerHeight);
+  }, []);
+
+  // The walk's height follows the hero's real height (taller on phones).
+  useEffect(() => {
+    const hero = heroRef.current;
+    const wrap = wrapRef.current;
+    if (!hero || !wrap) return;
+    const ro = new ResizeObserver(() => wrap.style.setProperty('--flip-hero', `${hero.offsetHeight}px`));
+    ro.observe(hero);
+    return () => ro.disconnect();
+  }, []);
+
+  // Scroll drives the chapter.
+  useEffect(() => {
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const wrap = wrapRef.current;
+      if (!wrap) return;
+      const s = -wrap.getBoundingClientRect().top;
+      const next = chapterFor(Math.max(0, s));
+      cRef.current = next;
+      setC(next);
+      sceneRef.current?.setProgress(next / (N - 1));
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(measure);
+    };
+    measure();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (frame) cancelAnimationFrame(frame);
+    };
+  }, [chapterFor]);
+
+  // Load the 3D scene once the page is idle, unless motion is off or WebGL is missing.
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let cancelled = false;
+    let onResize: (() => void) | null = null;
+    const start = async () => {
+      const canvas = canvasRef.current;
+      if (!canvas || cancelled) return;
+      try {
+        const test = document.createElement('canvas');
+        if (!(test.getContext('webgl2') || test.getContext('webgl'))) return;
+        const { createFlipScene } = await import('@/lib/flip3d/scene');
+        if (cancelled) return;
+        const lowPower = window.innerWidth < 768 || (navigator.hardwareConcurrency ?? 8) <= 4;
+        const handle = createFlipScene(canvas, { lowPower });
+        handle.setProgress(cRef.current / (N - 1));
+        sceneRef.current = handle;
+        onResize = () => handle.resize();
+        window.addEventListener('resize', onResize);
+        setReady(true);
+      } catch (err) {
+        console.warn('3D walk unavailable, showing photos instead', err);
+      }
+    };
+    const idle = (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }).requestIdleCallback;
+    if (idle) idle(start, { timeout: 1200 });
+    else setTimeout(start, 300);
+    return () => {
+      cancelled = true;
+      if (onResize) window.removeEventListener('resize', onResize);
+      sceneRef.current?.dispose();
+      sceneRef.current = null;
+    };
+  }, []);
+
+  // Keep the floating card pinned to the house.
+  useEffect(() => {
+    if (!ready) return;
+    let raf = 0;
+    const tick = () => {
+      raf = requestAnimationFrame(tick);
+      const el = cardRef.current;
+      const a = sceneRef.current?.anchor();
+      if (!el || !a) return;
+      // Keep it clear of the counters and inside the screen.
+      const x = Math.min(window.innerWidth - 160, Math.max(160, a.x));
+      const y = Math.max(window.innerWidth < 1024 ? 280 : 300, a.y);
+      el.style.transform = `translate3d(${Math.round(x)}px, ${Math.round(y)}px, 0) translate(-50%, -100%)`;
+      el.dataset.offscreen = a.visible ? 'false' : 'true';
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [ready]);
+
+  // Drag to look around (mouse only, so touch scrolling still works).
+  const drag = useRef<{ x: number; y: number } | null>(null);
+  const onPointerDown = (e: React.PointerEvent) => {
+    if (e.pointerType !== 'mouse' || !sceneRef.current) return;
+    drag.current = { x: e.clientX, y: e.clientY };
+    (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+  };
+  const onPointerMove = (e: React.PointerEvent) => {
+    if (!drag.current) return;
+    const el = e.currentTarget as HTMLElement;
+    sceneRef.current?.setLook(clamp(((e.clientX - drag.current.x) / el.clientWidth) * 2, -1, 1), clamp(((e.clientY - drag.current.y) / el.clientHeight) * 2, -1, 1));
+  };
+  const onPointerUp = () => {
+    drag.current = null;
+    sceneRef.current?.setLook(0, 0);
+  };
+
+  // "Play the walk": scroll through the chapters on its own, until the visitor takes over.
+  const stopPlay = useCallback(() => {
+    cancelAnimationFrame(playRef.current);
+    playRef.current = 0;
+    setPlaying(false);
+  }, []);
+  const play = () => {
+    if (playing) return stopPlay();
+    const end = scrollForChapter(N - 1);
+    let y = Math.max(window.scrollY, scrollForChapter(1) - 2);
+    setPlaying(true);
+    let last = performance.now();
+    const step = (now: number) => {
+      const dt = now - last;
+      last = now;
+      y += (window.innerHeight / 3600) * dt; // about 3.6s per chapter
+      window.scrollTo(0, y);
+      if (y >= end) return stopPlay();
+      playRef.current = requestAnimationFrame(step);
+    };
+    window.scrollTo(0, y);
+    playRef.current = requestAnimationFrame(step);
+  };
+  useEffect(() => {
+    if (!playing) return;
+    const stop = () => stopPlay();
+    window.addEventListener('wheel', stop, { passive: true });
+    window.addEventListener('touchstart', stop, { passive: true });
+    window.addEventListener('keydown', stop);
+    return () => {
+      window.removeEventListener('wheel', stop);
+      window.removeEventListener('touchstart', stop);
+      window.removeEventListener('keydown', stop);
+    };
+  }, [playing, stopPlay]);
+
+  const active = Math.round(c);
+  const heroFade = clamp(c * 1.6);
+  const chapter = CHAPTERS[active];
+  const fallbackPhoto = active >= 4 && active <= 5 ? '/renovation-funding-hero.png' : '/hero-house.jpg';
+
+  return (
+    <div
+      ref={wrapRef}
+      data-flip3d={ready ? 'on' : 'off'}
+      className="dark relative bg-night text-foreground"
+      style={{ height: `calc(var(--flip-hero, 100svh) + ${N - 1} * 100svh)` }}
+    >
+      {/* The hero scrolls over the opening shot. It comes first in the page so its H1 leads. */}
+      <div ref={heroRef} className="relative z-10">
+        {hero}
+      </div>
+      <span id="walk-the-flip" className="sr-only">
+        Walk the flip
+      </span>
+
+      {/* The stage: pinned for the whole walk, under the hero. */}
+      <div className="absolute inset-0 z-0">
+      <div
+        className="sticky top-0 h-[100svh] select-none overflow-hidden"
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerUp}
+        onPointerCancel={onPointerUp}
+      >
+        {/* Photos stand in until the 3D scene is running, or instead of it. */}
+        <div className={`absolute inset-0 transition-opacity duration-1000 ${ready ? 'opacity-0' : 'opacity-100'}`} aria-hidden="true">
+          <Image src={fallbackPhoto} alt="" fill sizes="100vw" className="object-cover object-[60%_45%]" />
+        </div>
+        <canvas ref={canvasRef} className={`absolute inset-0 h-full w-full transition-opacity duration-1000 ${ready ? 'opacity-100' : 'opacity-0'} ${ready ? 'cursor-grab active:cursor-grabbing' : ''}`} aria-hidden="true" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-night/80 via-transparent to-night/30" />
+
+        {/* Live counters. */}
+        <div className="pointer-events-none absolute left-4 right-4 top-20 transition-opacity duration-500 sm:left-6 sm:top-24" style={{ opacity: heroFade }}>
+          <Counters c={c} />
+        </div>
+
+        {/* Chapter rail. */}
+        <nav aria-label="Walk the flip chapters" className="absolute right-6 top-1/2 hidden -translate-y-1/2 transition-opacity duration-500 lg:block" style={{ opacity: heroFade }}>
+          <ol className="space-y-2.5 text-right">
+            {CHAPTERS.map((ch, i) => (
+              <li key={ch.nav}>
+                <button
+                  type="button"
+                  onClick={() => window.scrollTo({ top: scrollForChapter(i), behavior: 'smooth' })}
+                  className={`group inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.12em] transition-colors ${i === active ? 'text-white' : 'text-white/45 hover:text-white/80'}`}
+                >
+                  {ch.nav}
+                  <span className={`h-px transition-all ${i === active ? 'w-8 bg-primary' : 'w-4 bg-white/40'}`} aria-hidden="true" />
+                </button>
+              </li>
+            ))}
+          </ol>
+        </nav>
+
+        {/* The card pinned to the house. */}
+        {ready && chapter.card && (
+          <div
+            ref={cardRef}
+            className="pointer-events-none absolute left-0 top-0 z-10 hidden w-72 rounded-2xl border border-white/40 bg-white/85 p-4 text-[#111418] shadow-[0_20px_60px_rgba(0,0,0,0.35)] backdrop-blur-md transition-opacity duration-300 data-[offscreen=true]:opacity-0 sm:block"
+          >
+            <div className="flex items-baseline justify-between gap-3">
+              <p className="font-display text-base font-bold">The flip</p>
+              <p className="text-xs text-[#5b6270]">{chapter.card.status}</p>
+            </div>
+            <ul className="mt-3 space-y-2">
+              {chapter.card.lines.map((l) => (
+                <li key={l.text} className="flex items-start gap-2 text-[13px] leading-snug">
+                  <span className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${TONE[l.tone]}`} aria-hidden="true" />
+                  {l.text}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {/* Story cards, one per chapter. */}
+        <div className="pointer-events-none absolute bottom-20 left-4 right-4 sm:bottom-8 sm:left-6 sm:right-auto sm:w-[30rem]">
+          {CHAPTERS.map((ch, i) =>
+            ch.title ? (
+              <article
+                key={ch.nav}
+                aria-hidden={i !== active}
+                className={`absolute bottom-0 left-0 right-0 rounded-3xl border border-white/10 bg-night/70 p-5 shadow-[0_30px_80px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-all duration-500 sm:p-7 ${
+                  i === active ? 'pointer-events-auto translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
+                }`}
+              >
+                <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-white/85">
+                  <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
+                  {ch.tag}
+                </p>
+                <h2 className="mt-3 font-display text-[1.9rem] font-extrabold leading-[1.05] text-white sm:text-[2.6rem]">
+                  {ch.title} <span className="text-primary">{ch.accent}</span>
+                </h2>
+                <p className="mt-3 text-sm leading-relaxed text-white/75 sm:text-base">{ch.body}</p>
+                {i === N - 1 && (
+                  <div className="mt-5 flex flex-wrap gap-2.5">
+                    <Link href="/apply" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
+                      Get my loan options <ArrowRight className="h-4 w-4" />
+                    </Link>
+                    <Link href="/loans/fix-and-flip" className="inline-flex items-center rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-white hover:border-primary hover:text-primary">
+                      See the fix &amp; flip program
+                    </Link>
+                  </div>
+                )}
+              </article>
+            ) : null,
+          )}
+        </div>
+
+        {/* Play the walk, and the honest small print. */}
+        <div className="absolute bottom-6 right-4 flex items-center gap-3 transition-opacity duration-500 sm:right-6" style={{ opacity: active === 0 ? 1 : 0.95 }}>
+          <p className="hidden text-right text-[11px] leading-tight text-white/60 sm:block">
+            {ready ? 'Drag to look around' : 'Scroll to walk the flip'}
+            <br />
+            Sample house, not a real property
+          </p>
+          <button
+            type="button"
+            onClick={play}
+            className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-night/70 px-3.5 py-2 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:border-primary hover:text-primary"
+          >
+            {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}
+            {playing ? 'Pause' : 'Play the walk'}
+          </button>
+        </div>
+
+        {/* Progress along the walk. */}
+        <div className="absolute bottom-0 left-0 h-[3px] bg-primary transition-[width] duration-150" style={{ width: `${(c / (N - 1)) * 100}%` }} aria-hidden="true" />
+      </div>
+      </div>
+    </div>
+  );
+}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/inter-tight";
+import "@fontsource-variable/manrope";
 import "./globals.css";
 import Providers from "@/components/Providers";
 import Script from "next/script";

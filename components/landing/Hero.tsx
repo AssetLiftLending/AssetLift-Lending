@@ -166,8 +166,8 @@ export default function Hero() {
   };
 
   return (
-    <section className="dark relative flex min-h-[100svh] items-center overflow-hidden bg-night py-24 text-foreground sm:py-28">
-      <div className="absolute inset-0 z-0">
+    <section className="dark relative flex min-h-[100svh] items-center overflow-hidden py-24 text-foreground sm:py-28">
+      <div className="hero-photo absolute inset-0 z-0 transition-opacity duration-1000">
         <Image
           src="/hero-house.jpg"
           alt="Finished investment property exterior representing real estate investor financing"

@@ -8,8 +8,7 @@ import FAQ from "@/components/landing/FAQ";
 import CTA from "@/components/landing/CTA";
 import MarketsPreview from "@/components/landing/MarketsPreview";
 import StickyMobileCTA from "@/components/landing/StickyMobileCTA";
-import FlipWalk from "@/components/landing/FlipWalk";
-import FlipNumbers from "@/components/landing/FlipNumbers";
+import FlipExperience from "@/components/landing/FlipExperience";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = createMetadata({
@@ -159,9 +158,7 @@ export default function HomePage() {
       <JsonLd data={schema} />
       <JsonLd data={faqSchema} />
       <main>
-        <Hero />
-        <FlipWalk />
-        <FlipNumbers />
+        <FlipExperience hero={<Hero />} />
         <section className="border-y border-border bg-secondary/25 py-12">
           <div className="container grid gap-6 px-4 md:grid-cols-3 md:px-6">
             <div>
