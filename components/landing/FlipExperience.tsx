@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, Pause, Play } from 'lucide-react';
+import { ArrowRight, MapPin, Pause, Play } from 'lucide-react';
 import { PROGRAM_TERMS } from '@/lib/data/program-terms';
 import type { FlipSceneHandle } from '@/lib/flip3d/scene';
 
@@ -27,16 +27,16 @@ type Chapter = {
 };
 
 const CHAPTERS: Chapter[] = [
-  { nav: 'Arrival' },
+  { nav: 'Start' },
   {
-    nav: 'The street',
+    nav: 'Street',
     tag: 'Fix & flip, start to finish',
     title: 'Every flip starts on a street',
     accent: 'like this.',
     body: "Walk a fix-and-flip with us, from contract to closing table, and see where AssetLift's capital shows up at each stop.",
   },
   {
-    nav: 'The house',
+    nav: 'Contract',
     tag: 'Under contract',
     title: 'Send us',
     accent: 'the deal.',
@@ -51,7 +51,7 @@ const CHAPTERS: Chapter[] = [
     },
   },
   {
-    nav: 'The close',
+    nav: 'Closing',
     tag: 'Closing',
     title: 'Close on',
     accent: 'your timeline.',
@@ -66,7 +66,7 @@ const CHAPTERS: Chapter[] = [
     },
   },
   {
-    nav: 'The rehab',
+    nav: 'Rehab',
     tag: 'Rehab',
     title: 'Rehab money moves',
     accent: 'when the work does.',
@@ -81,7 +81,7 @@ const CHAPTERS: Chapter[] = [
     },
   },
   {
-    nav: 'The draws',
+    nav: 'Draws',
     tag: 'Draws',
     title: 'Paid as the work',
     accent: 'gets done.',
@@ -96,7 +96,7 @@ const CHAPTERS: Chapter[] = [
     },
   },
   {
-    nav: 'The sale',
+    nav: 'Exit',
     tag: 'Exit',
     title: 'Sell it,',
     accent: 'or keep it.',
@@ -110,7 +110,7 @@ const CHAPTERS: Chapter[] = [
     },
   },
   {
-    nav: 'The picture',
+    nav: 'Full deal',
     tag: 'The whole flip',
     title: 'The whole flip,',
     accent: 'financed.',
@@ -135,12 +135,14 @@ function Counters({ c }: { c: number }) {
     { dot: 'bg-violet-400', label: 'Draws released', value: `${draws} of 3` },
   ];
   return (
-    <ul className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap sm:gap-2" aria-label="Where the money is on this flip">
+    <ul className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3" aria-label="Where the money is on this flip">
       {chips.map((x) => (
-        <li key={x.label} className="flex min-w-0 items-center gap-1.5 rounded-full border border-white/10 bg-black/45 px-2.5 py-1 text-[10px] text-white/80 backdrop-blur-md sm:gap-2 sm:px-3 sm:py-1.5 sm:text-xs">
-          <span className={`h-2 w-2 rounded-full ${x.dot}`} aria-hidden="true" />
-          {x.label}
-          <span className="ml-auto whitespace-nowrap font-display text-xs font-bold tabular-nums text-white sm:ml-0 sm:text-sm">{x.value}</span>
+        <li key={x.label} className="min-w-0 rounded-2xl border border-white/10 bg-night/60 px-3 py-2 shadow-[0_10px_30px_rgba(0,0,0,0.3)] backdrop-blur-md sm:min-w-[9.5rem] sm:px-4 sm:py-2.5">
+          <span className="flex items-center gap-1.5 text-[10px] font-medium uppercase tracking-[0.08em] text-white/60 sm:text-[11px]">
+            <span className={`h-1.5 w-1.5 rounded-full ${x.dot}`} aria-hidden="true" />
+            {x.label}
+          </span>
+          <span className="mt-0.5 block whitespace-nowrap font-display text-lg font-extrabold tabular-nums leading-tight text-white sm:text-2xl">{x.value}</span>
         </li>
       ))}
     </ul>
@@ -256,7 +258,7 @@ export default function FlipExperience({ hero }: { hero: ReactNode }) {
       if (!el || !a) return;
       // Keep it clear of the counters and inside the screen.
       const x = Math.min(window.innerWidth - 160, Math.max(160, a.x));
-      const y = Math.max(window.innerWidth < 1024 ? 280 : 300, a.y);
+      const y = Math.max(window.innerWidth < 1024 ? 310 : 345, a.y);
       el.style.transform = `translate3d(${Math.round(x)}px, ${Math.round(y)}px, 0) translate(-50%, -100%)`;
       el.dataset.offscreen = a.visible ? 'false' : 'true';
     };
@@ -264,7 +266,7 @@ export default function FlipExperience({ hero }: { hero: ReactNode }) {
     return () => cancelAnimationFrame(raf);
   }, [ready]);
 
-  // Drag to look around (mouse only, so touch scrolling still works).
+  // Drag to explore (mouse only, so touch scrolling still works).
   const drag = useRef<{ x: number; y: number } | null>(null);
   const onPointerDown = (e: React.PointerEvent) => {
     if (e.pointerType !== 'mouse' || !sceneRef.current) return;
@@ -281,7 +283,7 @@ export default function FlipExperience({ hero }: { hero: ReactNode }) {
     sceneRef.current?.setLook(0, 0);
   };
 
-  // "Play the walk": scroll through the chapters on its own, until the visitor takes over.
+  // "Watch the flip": scroll through the chapters on its own, until the visitor takes over.
   const stopPlay = useCallback(() => {
     cancelAnimationFrame(playRef.current);
     playRef.current = 0;
@@ -332,6 +334,17 @@ export default function FlipExperience({ hero }: { hero: ReactNode }) {
       {/* The hero scrolls over the opening shot. It comes first in the page so its H1 leads. */}
       <div ref={heroRef} className="relative z-10">
         {hero}
+        {/* Scroll hint at the foot of the hero. */}
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: scrollForChapter(1), behavior: 'smooth' })}
+          className="absolute bottom-6 left-1/2 z-30 hidden -translate-x-1/2 flex-col items-center gap-2 text-[11px] font-medium text-white/65 transition-colors hover:text-white lg:flex"
+        >
+          <span className="flex h-8 w-5 justify-center rounded-full border border-white/50 pt-1.5" aria-hidden="true">
+            <span className="wheel-nudge h-1.5 w-0.5 rounded-full bg-white" />
+          </span>
+          Scroll to follow the flip
+        </button>
       </div>
       <span id="walk-the-flip" className="sr-only">
         Walk the flip
@@ -382,6 +395,7 @@ export default function FlipExperience({ hero }: { hero: ReactNode }) {
             ref={cardRef}
             className="pointer-events-none absolute left-0 top-0 z-10 hidden w-72 rounded-2xl border border-white/40 bg-white/85 p-4 text-[#111418] shadow-[0_20px_60px_rgba(0,0,0,0.35)] backdrop-blur-md transition-opacity duration-300 data-[offscreen=true]:opacity-0 sm:block"
           >
+            <MapPin className="absolute -top-4 left-4 h-7 w-7 fill-red-500 text-white drop-shadow-[0_4px_8px_rgba(0,0,0,0.35)]" aria-hidden="true" />
             <div className="flex items-baseline justify-between gap-3">
               <p className="font-display text-base font-bold">The flip</p>
               <p className="text-xs text-[#5b6270]">{chapter.card.status}</p>
@@ -431,20 +445,20 @@ export default function FlipExperience({ hero }: { hero: ReactNode }) {
           )}
         </div>
 
-        {/* Play the walk, and the honest small print. */}
-        <div className="absolute bottom-6 right-4 flex items-center gap-3 transition-opacity duration-500 sm:right-6" style={{ opacity: active === 0 ? 1 : 0.95 }}>
+        {/* Watch the flip, and the honest small print. */}
+        <div className="absolute bottom-6 right-4 flex items-center gap-3 transition-opacity duration-500 sm:right-28" style={{ opacity: active === 0 ? 1 : 0.95 }}>
           <p className="hidden text-right text-[11px] leading-tight text-white/60 sm:block">
-            {ready ? 'Drag to look around' : 'Scroll to walk the flip'}
+            {ready ? 'Drag to explore the scene' : 'Scroll to follow the flip'}
             <br />
-            Sample house, not a real property
+            Illustrative house, not a real property
           </p>
           <button
             type="button"
             onClick={play}
-            className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-night/70 px-3.5 py-2 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:border-primary hover:text-primary"
+            className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-[0_10px_30px_rgba(0,0,0,0.35)] transition-colors hover:bg-primary/90"
           >
-            {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}
-            {playing ? 'Pause' : 'Play the walk'}
+            {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4 fill-current" />}
+            {playing ? 'Pause' : 'Watch the flip'}
           </button>
         </div>
 

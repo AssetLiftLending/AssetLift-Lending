@@ -187,10 +187,11 @@ export default function Hero() {
             <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/45 bg-zinc-950/45 px-4 py-2 text-xs font-medium text-primary shadow-sm backdrop-blur-md sm:text-sm">
               Direct private lender for real estate investors
             </p>
-            <h1 className="mb-5 font-display text-[2.6rem] font-bold sm:mb-7 sm:text-6xl lg:text-7xl">
-              Private Money &amp; Hard Money Lender for Real Estate Investors
+            <h1 className="mb-5 font-display text-[2.6rem] font-extrabold text-white sm:mb-7 sm:text-6xl lg:text-7xl">
+              Private Money &amp; Hard Money Lender{' '}
+              <span className="block text-primary">for Real Estate Investors</span>
             </h1>
-            <p className="mb-4 max-w-2xl text-base text-white/85 sm:text-lg md:text-xl">
+            <p className="mb-4 max-w-2xl text-base text-white/70 sm:text-lg md:text-xl">
               Capital that keeps investor deals moving: fix &amp; flip, DSCR rental, bridge, and
               ground-up construction financing for business-purpose investment properties.
               Serving Camden County and South Jersey first, lending nationwide. Send the deal
