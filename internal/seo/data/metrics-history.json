@@ -1,25 +1,18 @@
 {
-  "generatedAt": "2026-12-09T12:53:22.262Z",
+  "generatedAt": "2026-12-10T13:54:24.717Z",
   "latestDay": {
-    "date": "2026-12-06",
-    "clicks": 0,
-    "impressions": 396,
-    "ctr": 0,
-    "position": 33.2
+    "date": "2026-12-07",
+    "clicks": 1,
+    "impressions": 341,
+    "ctr": 0.0029,
+    "position": 33.6
   },
   "dayOverDay": {
-    "clicks": -1,
-    "impressions": 118,
-    "positionChange": 2.8
+    "clicks": 1,
+    "impressions": -55,
+    "positionChange": -0.4
   },
   "days": [
-    {
-      "date": "2026-11-08",
-      "clicks": 1,
-      "impressions": 405,
-      "ctr": 0.0025,
-      "position": 49.4
-    },
     {
       "date": "2026-11-09",
       "clicks": 4,
@@ -215,6 +208,13 @@
       "impressions": 396,
       "ctr": 0,
       "position": 33.2
+    },
+    {
+      "date": "2026-12-07",
+      "clicks": 1,
+      "impressions": 341,
+      "ctr": 0.0029,
+      "position": 33.6
     }
   ]
 }
