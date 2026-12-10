@@ -18,7 +18,13 @@ export interface HouseState {
   scaffold: boolean;
   dumpster: boolean;
   lamp: boolean;
-  sign: null | 'contract' | 'rehab' | 'listed' | 'sold';
+  sign: null | 'contract' | 'rehab' | 'listed' | 'sold' | 'rent' | 'rented';
+  /** Rental walk: moving truck at the curb, boxes on the lawn, people carrying them in. */
+  truck?: boolean;
+  boxes?: boolean;
+  movers?: boolean;
+  /** Rental walk: chairs, people and string lights on the porch. */
+  porchLife?: boolean;
   /** Gold outline on the house. */
   highlight: boolean;
 }
@@ -39,7 +45,7 @@ export interface Chapter {
   card?: { status: string; lines: Array<{ text: string; tone: Tone }> };
   links?: Array<{ href: string; label: string; primary?: boolean }>;
   /** Counter values once this chapter is reached. */
-  counters: { purchase: number; days: number; rehab: number; draws: number };
+  counters: Record<string, number>;
   shot: Shot;
   house: HouseState;
 }
@@ -392,5 +398,106 @@ export const FULL_CHAPTERS: Chapter[] = [
   },
 ];
 
-export const WALKS = { home: HOME_CHAPTERS, full: FULL_CHAPTERS };
+// ---------------------------------------------------------------- DSCR rental
+
+/*
+ * The DSCR page walk: a finished rental, move-in day, life on the porch, then a
+ * cash-out refinance. Purchase 85%, cash-out 80% and zero origination are the
+ * owner's stated program terms; every other line is the existing DSCR program
+ * copy (lib/data/loan-products.ts, lib/data/program-terms.ts).
+ */
+const RENTAL: HouseState = { ...FINISHED, sign: 'rent', highlight: true };
+const NO_TERMS = { purchase: 0, cashout: 0, origination: 0, range: 0 };
+
+export const RENTAL_CHAPTERS: Chapter[] = [
+  { nav: 'Start', counters: NO_TERMS, shot: ARRIVAL_SHOT, house: { ...RENTAL, highlight: false } },
+  {
+    nav: 'For rent',
+    tag: 'Purchase',
+    title: 'Buy the rental,',
+    accent: 'up to 85% LTV.',
+    body: 'Up to 85% LTV on qualifying purchases, with qualification based on the property’s rent, not tax returns, W-2s or 1099s.',
+    card: {
+      status: 'For rent',
+      lines: [
+        { text: 'Up to 85% LTV on qualifying purchases', tone: 'gold' },
+        { text: 'Qualify on the rent, not tax returns', tone: 'blue' },
+        { text: 'Loan amounts $100K–$5M', tone: 'green' },
+      ],
+    },
+    counters: { purchase: 85, cashout: 0, origination: 0, range: 1 },
+    shot: { pos: [-4, 3.6, -48], look: [22, 3.5, -66] },
+    house: RENTAL,
+  },
+  {
+    nav: 'Move-in',
+    tag: 'Move-in day',
+    title: 'Keys handed over.',
+    accent: 'Move-in day.',
+    body: 'Close in your LLC or entity name, on a 30-year fixed or 5/6 ARM, with zero origination.',
+    card: {
+      status: 'Move-in day',
+      lines: [
+        { text: 'Zero origination', tone: 'green' },
+        { text: '30-year fixed or 5/6 ARM', tone: 'gold' },
+        { text: 'Close in your LLC or entity name', tone: 'blue' },
+      ],
+    },
+    counters: { purchase: 85, cashout: 0, origination: 1, range: 1 },
+    shot: { pos: [1, 4.2, -80], look: [22, 3, -62] },
+    house: { ...RENTAL, sign: 'rented', truck: true, boxes: true, movers: true },
+  },
+  {
+    nav: 'Home',
+    tag: 'Cash flow',
+    title: 'The rent',
+    accent: 'carries the loan.',
+    body: 'A DSCR lender compares the property’s rent to the full monthly housing payment. Minimum DSCR of 1.0, lower available with adjustments.',
+    card: {
+      status: 'Rented',
+      lines: [
+        { text: 'Minimum DSCR of 1.0 (lower available with adjustments)', tone: 'gold' },
+        { text: 'Interest-only option for the first 5 to 10 years', tone: 'blue' },
+        { text: '660 minimum credit score', tone: 'green' },
+      ],
+    },
+    counters: { purchase: 85, cashout: 0, origination: 1, range: 1 },
+    shot: { pos: [3, 5, -54], look: [23, 3.2, -64] },
+    house: { ...RENTAL, sign: 'rented', porchLife: true },
+  },
+  {
+    nav: 'Cash out',
+    tag: 'Cash-out refinance',
+    title: 'Cash out,',
+    accent: 'up to 80% LTV.',
+    body: 'Access the equity in your rentals through cash-out refinances at up to 80% LTV, and use the proceeds to fund the next acquisition.',
+    card: {
+      status: 'Rented',
+      lines: [
+        { text: 'Up to 80% LTV on qualifying cash-out refinances', tone: 'gold' },
+        { text: 'Purchases, rate-term refinances and cash-out refinances', tone: 'blue' },
+        { text: 'Single-family, 2-4 unit, condos, townhomes and eligible STRs', tone: 'green' },
+      ],
+    },
+    counters: { purchase: 85, cashout: 80, origination: 1, range: 1 },
+    shot: { pos: [-6, 4, -74], look: [20, 3, -62] },
+    house: { ...RENTAL, sign: 'rented', porchLife: true },
+  },
+  {
+    nav: 'Full program',
+    tag: 'The DSCR program',
+    title: 'One program,',
+    accent: 'the whole rental.',
+    body: `Maximum leverage is not available on every file and depends on credit, DSCR, property type, liquidity, rent support, value, seasoning, and program guidelines. ${PROGRAM_TERMS.dscr.disclosure}`,
+    links: [
+      { href: '/apply?loanPurpose=dscr&source=dscr-program-band', label: 'Request DSCR Terms', primary: true },
+      { href: '/tools/dscr-calculator', label: 'Calculate DSCR First' },
+    ],
+    counters: { purchase: 85, cashout: 80, origination: 1, range: 1 },
+    shot: PICTURE_SHOT,
+    house: { ...RENTAL, sign: 'rented', porchLife: true, highlight: false },
+  },
+];
+
+export const WALKS = { home: HOME_CHAPTERS, full: FULL_CHAPTERS, rental: RENTAL_CHAPTERS };
 export type WalkName = keyof typeof WALKS;
