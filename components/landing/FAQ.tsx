@@ -28,7 +28,7 @@ const FAQ = () => {
     },
     {
       question: "What states do you lend in?",
-      answer: "We lend in 46 states. If you are not sure whether your market fits our current footprint, reach out and we can confirm quickly.",
+      answer: "We lend in 40 states. If you are not sure whether your market fits our current footprint, reach out and we can confirm quickly.",
     },
   ];
 

@@ -5,13 +5,14 @@ import { createMetadata } from "@/lib/metadata";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import LendingCoverageMap from "@/components/seo/LendingCoverageMap";
-import { STATES } from "@/lib/data/states";
-import { CITIES } from "@/lib/data/cities";
+import { STATES as ALL_STATES } from "@/lib/data/states";
+import { CITIES as ALL_CITIES } from "@/lib/data/cities";
+import { isExcludedStateSlug } from "@/lib/data/footprint";
 
 export const metadata: Metadata = createMetadata({
   title: "Hard Money Lenders by State & City | AssetLift Lending",
   description:
-    "Private lending for real estate investors in 46 states. Find fix-and-flip, bridge, DSCR and construction loans by state and city. Call 929-639-2284.",
+    "Private lending for real estate investors in 40 states. Find fix-and-flip, bridge, DSCR and construction loans by state and city. Call 929-639-2284.",
   path: "/markets",
 });
 
@@ -51,6 +52,10 @@ const PRIORITY_CITY_SLUGS = [
   "bridgeport",
   "new-haven",
 ];
+
+// Only the states and cities inside the 40-state footprint get cards and list entries here.
+const STATES = ALL_STATES.filter((state) => !isExcludedStateSlug(state.slug));
+const CITIES = ALL_CITIES.filter((city) => !isExcludedStateSlug(city.stateSlug));
 
 export default function MarketsPage() {
   const featuredStates = STATES.filter((state) => PRIORITY_STATE_SLUGS.includes(state.slug));
@@ -119,7 +124,7 @@ export default function MarketsPage() {
             <div className="bg-card border border-border rounded-2xl p-6 md:p-8">
               <h2 className="text-2xl md:text-3xl font-bold mb-3">States We Serve</h2>
               <p className="text-muted-foreground mb-6">
-                We lend across 46 states for investment-property deals, including fix and flip,
+                We lend across 40 states for investment-property deals, including fix and flip,
                 bridge, DSCR rental, and ground-up construction scenarios.
               </p>
               <div className="grid md:grid-cols-2 gap-4">

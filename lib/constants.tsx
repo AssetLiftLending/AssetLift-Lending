@@ -74,7 +74,7 @@ export const LENDING_PROCESS: ProcessStep[] = [
 export const FAQ_ITEMS: FAQItem[] = [
   {
     question: "What states does AssetLift Lending operate in?",
-    answer: "We currently provide financing in 46 U.S. states and do not currently operate in Alaska, North Dakota, South Dakota, or Vermont. We are heavily focused on high-growth urban and suburban markets."
+    answer: "We currently provide financing in 40 U.S. states and do not currently operate in Alaska, Arizona, California, Minnesota, Nevada, North Dakota, Oregon, South Dakota, Utah, or Vermont. We are heavily focused on high-growth urban and suburban markets."
   },
   {
     question: "How long does it take to get a loan approved?",

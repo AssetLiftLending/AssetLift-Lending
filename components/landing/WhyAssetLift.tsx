@@ -13,7 +13,7 @@ const proofCards = [
   {
     title: "You Deal Directly With the Lender",
     content:
-      "Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners. No chain of middlemen between you and the answers on your file.",
+      "Private lending for real estate investors in 40 states. Fast closings, direct communication, funded with our capital partners. No chain of middlemen between you and the answers on your file.",
     icon: Handshake,
   },
   {

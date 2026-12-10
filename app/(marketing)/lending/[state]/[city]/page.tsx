@@ -4,6 +4,7 @@ import { createMetadata } from '@/lib/metadata';
 import JsonLd from '@/components/JsonLd';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { CITIES } from '@/lib/data/cities';
+import { isExcludedStateSlug } from '@/lib/data/footprint';
 import CityPage from '@/components/seo/CityPage';
 import {
   findTriStateProgramPage,
@@ -18,7 +19,7 @@ interface Props {
 
 export async function generateStaticParams() {
   return [
-    ...CITIES.map((c) => ({
+    ...CITIES.filter((c) => !isExcludedStateSlug(c.stateSlug)).map((c) => ({
       state: c.stateSlug,
       city: c.citySlug,
     })),
@@ -115,7 +116,7 @@ export default async function CityLendingPage({ params }: Props) {
     );
   }
 
-  if (!city) notFound();
+  if (!city || isExcludedStateSlug(city.stateSlug)) notFound();
 
   const schema = {
     '@context': 'https://schema.org',
