@@ -40,7 +40,7 @@ function Counters({ c, chapters, rental }: { c: number; chapters: Chapter[]; ren
     chips = [
       { dot: 'bg-[#e0ac3a]', label: 'Purchase LTV', value: purchase ? `up to ${purchase}%` : '—' },
       { dot: 'bg-sky-400', label: 'Cash-out refi LTV', value: cashout ? `up to ${cashout}%` : '—' },
-      { dot: 'bg-emerald-500', label: 'Origination', value: lerp('origination') > 0.5 ? 'zero' : '—' },
+      { dot: 'bg-emerald-500', label: 'Origination', value: lerp('origination') > 0.5 ? 'as low as 0%' : '—' },
       { dot: 'bg-violet-400', label: 'Loan amounts', value: lerp('range') > 0.5 ? '$100K–$5M' : '—' },
     ];
   } else {

@@ -434,11 +434,11 @@ export const RENTAL_CHAPTERS: Chapter[] = [
     tag: 'Move-in day',
     title: 'Keys handed over.',
     accent: 'Move-in day.',
-    body: 'Close in your LLC or entity name, on a 30-year fixed or 5/6 ARM, with zero origination.',
+    body: 'Close in your LLC or entity name, on a 30-year fixed or 5/6 ARM, with origination as low as 0%.',
     card: {
       status: 'Move-in day',
       lines: [
-        { text: 'Zero origination', tone: 'green' },
+        { text: 'Origination as low as 0%', tone: 'green' },
         { text: '30-year fixed or 5/6 ARM', tone: 'gold' },
         { text: 'Close in your LLC or entity name', tone: 'blue' },
       ],
