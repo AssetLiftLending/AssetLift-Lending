@@ -3,6 +3,7 @@ import { createMetadata } from "@/lib/metadata";
 import Hero from "@/components/landing/Hero";
 import WhyAssetLift from "@/components/landing/WhyAssetLift";
 import LoanPrograms from "@/components/landing/LoanPrograms";
+import RecentlyFunded from "@/components/landing/RecentlyFunded";
 import HowItWorks from "@/components/landing/HowItWorks";
 import FAQ from "@/components/landing/FAQ";
 import CTA from "@/components/landing/CTA";
@@ -177,6 +178,7 @@ export default function HomePage() {
           </div>
         </section>
         <LoanPrograms />
+        <RecentlyFunded />
         <WhyAssetLift />
         <HowItWorks />
         <MarketsPreview />

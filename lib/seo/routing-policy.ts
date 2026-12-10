@@ -185,6 +185,7 @@ export const INDEXABLE_STATIC_PATHS = new Set([
   '/resources/fix-and-flip-deal-checklist',
   '/resources/fix-and-flip-borrower-package',
   '/how-a-fix-and-flip-works',
+  '/recently-funded',
 ]);
 
 export const NOINDEX_STATIC_PATHS = new Set([
