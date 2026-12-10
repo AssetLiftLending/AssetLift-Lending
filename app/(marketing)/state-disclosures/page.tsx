@@ -3,6 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import { createMetadata } from '@/lib/metadata';
 import { STATES } from '@/lib/data/states';
+import { EXCLUDED_STATE_ABBREVIATIONS } from '@/lib/data/footprint';
 
 export const metadata: Metadata = createMetadata({
   title: 'State Disclosures | AssetLift Lending',
@@ -11,7 +12,9 @@ export const metadata: Metadata = createMetadata({
   path: '/state-disclosures',
 });
 
-const UNSERVED_STATES = new Set(['AK', 'ND', 'SD', 'VT']);
+// Outside the approved 40-state footprint: the four never listed in STATES plus the
+// six removed on Dec 7, 2026 (lib/data/footprint.ts).
+const UNSERVED_STATES = new Set<string>(['AK', 'ND', 'SD', 'VT', ...EXCLUDED_STATE_ABBREVIATIONS]);
 
 const EXCLUDED_STATE_ROWS = [
   { name: 'Alaska', abbreviation: 'AK', slug: 'alaska' },
@@ -98,9 +101,10 @@ export default function StateDisclosuresPage() {
           </div>
 
           <div className="overflow-hidden rounded-3xl border border-border bg-card">
-            <div className="overflow-x-auto">
-              <table className="min-w-full text-sm">
-                <thead className="bg-secondary/30">
+            <div className="md:overflow-x-auto">
+              {/* Below md each row stacks into a card with its own labels, so nothing runs off a phone screen. */}
+              <table className="block w-full text-sm md:table md:min-w-full">
+                <thead className="hidden bg-secondary/30 md:table-header-group">
                   <tr className="text-left">
                     <th className="px-4 py-4 font-semibold text-foreground">State</th>
                     <th className="px-4 py-4 font-semibold text-foreground">Website Status</th>
@@ -109,25 +113,29 @@ export default function StateDisclosuresPage() {
                     <th className="px-4 py-4 font-semibold text-foreground">Disclosure Note</th>
                   </tr>
                 </thead>
-                <tbody>
-                  {STATE_ROWS.map((state) => (
-                    <tr key={state.abbreviation} className="border-t border-border align-top">
-                      <td className="px-4 py-4 font-medium text-foreground">
+                <tbody className="block md:table-row-group">
+                  {STATE_ROWS.map((state, i) => (
+                    <tr key={state.abbreviation} className={`block px-4 py-3 align-top md:table-row md:p-0 ${i > 0 ? 'border-t border-border' : 'md:border-t md:border-border'}`}>
+                      <td className="block py-1 text-base font-medium text-foreground md:table-cell md:px-4 md:py-4 md:text-sm">
                         {state.name} ({state.abbreviation})
                       </td>
-                      <td className="px-4 py-4 text-muted-foreground">
+                      <td className="block py-1 text-muted-foreground md:table-cell md:px-4 md:py-4">
+                        <span className="block text-xs font-semibold uppercase tracking-wide text-foreground/70 md:hidden">Website Status</span>
                         {state.currentlyServed
                           ? 'Currently marketed as an active coverage state'
                           : 'Not currently marketed as an active coverage state'}
                       </td>
-                      <td className="px-4 py-4 text-muted-foreground">
+                      <td className="block py-1 text-muted-foreground md:table-cell md:px-4 md:py-4">
+                        <span className="block text-xs font-semibold uppercase tracking-wide text-foreground/70 md:hidden">Borrower Scope</span>
                         Business-purpose financing for non-owner-occupied investment properties
                         only.
                       </td>
-                      <td className="px-4 py-4 text-muted-foreground">
+                      <td className="block py-1 text-muted-foreground md:table-cell md:px-4 md:py-4">
+                        <span className="block text-xs font-semibold uppercase tracking-wide text-foreground/70 md:hidden">Execution Note</span>
                         Funding channel may vary by transaction, program, and borrower profile.
                       </td>
-                      <td className="px-4 py-4 text-muted-foreground">
+                      <td className="block py-1 text-muted-foreground md:table-cell md:px-4 md:py-4">
+                        <span className="block text-xs font-semibold uppercase tracking-wide text-foreground/70 md:hidden">Disclosure Note</span>
                         Confirm state-specific licensing, entity role, fee treatment, and required
                         disclosures before advertising or closing.
                       </td>
