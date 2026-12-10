@@ -260,7 +260,7 @@ const PRIORITY_CITY_GUIDANCE: Record<
   },
 };
 
-export default function CityPage({ city, nearby = [] }: CityPageProps) {
+export default function CityPage({ city, nearby = [], primaryLinks = [] }: CityPageProps) {
   const cityGuidance = PRIORITY_CITY_GUIDANCE[`${city.stateSlug}/${city.citySlug}`];
 
   return (
@@ -679,6 +679,32 @@ export default function CityPage({ city, nearby = [] }: CityPageProps) {
           </Accordion>
         </div>
       </section>
+
+      {primaryLinks.length > 0 && (
+        <section className="pt-12 md:pt-16">
+          <div className="container px-4 md:px-6">
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-2xl md:text-3xl font-bold mb-3">Related loan pages for {city.cityName} investors</h2>
+              <p className="text-muted-foreground mb-6">
+                Statewide program pages and nearby market pages that cover the loans investors often
+                compare alongside {city.cityName}.
+              </p>
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {primaryLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="flex items-center justify-between gap-3 rounded-xl border border-border bg-card px-4 py-3 text-sm font-medium hover:border-primary/50 hover:bg-secondary/30 transition-colors"
+                  >
+                    <span>{link.label}</span>
+                    <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {nearby.length > 0 && (
         <section className="py-12 md:py-16">
