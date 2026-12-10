@@ -499,7 +499,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     publishedAt: "2026-03-18T09:00:00Z",
     author: "AssetLift Team",
     authorRole: "Lending Specialists",
-    readTime: "7 min read",
+    readTime: "12 min read",
     category: "Fix & Flip",
     tags: [
       "fix and flip loan requirements",
@@ -536,6 +536,36 @@ const BASE_BLOG_POSTS: BlogPost[] = [
         content:
           "<strong>Thin comps or inflated ARV:</strong> If the lender or appraiser cannot find recent renovated sales to support your projected resale price, leverage gets cut. This is the most common reason a deal does not close as expected.\n\n<strong>Insufficient reserves:</strong> If you are bringing the bare minimum cash to close and have nothing left in the bank, lenders see a borrower who cannot handle a $5,000 surprise. Reserves are not optional.\n\n<strong>Unclear entity structure:</strong> Buying through a newly formed LLC with no operating agreement, or through an entity in a different state with no foreign registration, creates title and legal friction that delays closing.\n\n<strong>No contractor or vague scope:</strong> Telling a lender you will \"figure out the contractor after closing\" is a red flag. The lender needs to know the renovation will actually happen on budget and on time.\n\n<strong>Title issues:</strong> Outstanding liens, tax delinquencies, probate complications, or unresolved ownership disputes can delay or kill a deal regardless of how strong the borrower is. Order a title search early to catch problems before they derail your timeline.\n\nThe borrowers who close fastest treat the loan application like a business proposal. Clean documentation, realistic numbers, and a clear exit plan make the lender's job easier and get you to the closing table faster.",
       },
+      {
+        heading: "How Lenders Size a Fix and Flip Loan: Purchase Advance, LTC, and ARV Caps",
+        content:
+          "Meeting the requirements gets you approved. Loan sizing decides how much cash you bring. Most fix and flip lenders build the loan from three limits and lend the <strong>lowest</strong> of them:\n\n<strong>Purchase advance:</strong> a percentage of the purchase price (or of the appraised as-is value, if lower), funded at closing.\n\n<strong>Rehab funding:</strong> some or all of the approved renovation budget, released in draws as work is completed.\n\n<strong>Leverage caps:</strong> the total loan is then checked against a maximum loan-to-cost (loan divided by purchase price plus rehab budget) and a maximum loan-to-ARV (loan divided by after-repair value).\n\n<strong>Example only, with hypothetical terms</strong> of 90% of purchase, 100% of rehab, and a 70% loan-to-ARV cap: a $185,000 purchase with a $50,000 rehab and a $340,000 ARV produces a $166,500 purchase advance plus $50,000 of rehab funding, a $216,500 loan, or about 92% LTC. The ARV cap is 70% of $340,000, or $238,000, so it does not bind, and you bring the $18,500 balance of the purchase price plus closing costs.\n\nNow suppose the appraisal supports an ARV of only $300,000. The cap falls to $210,000, the loan is cut to $210,000, and you need $6,500 more cash at closing. That is why the ARV evidence described above carries so much weight.\n\nThe <strong>70% rule</strong> that many flippers use (maximum offer = ARV x 70% minus rehab) is an investor screening shortcut, not a lender requirement. In this example, $340,000 x 70% minus $50,000 is $188,000, so the $185,000 price passes the screen. To run your own numbers, use the <a href=\"/tools/fix-and-flip-calculator\">fix and flip calculator</a>.",
+      },
+      {
+        heading: "Loan Terms and Costs to Budget For",
+        content:
+          "Requirements are only half the picture. Before you apply, know the cost structure you are agreeing to, because it feeds straight into your profit and your reserve requirement.\n\n<strong>Term:</strong> fix and flip loans are short-term, usually measured in months rather than years, and sized to the renovation and resale timeline. Match the term to a realistic schedule that includes time on market and in escrow, not just construction.\n\n<strong>Interest-only payments:</strong> most rehab loans are interest-only, with the full balance due at sale or refinance. Ask whether interest is charged only on funds disbursed or on the full loan commitment from closing; the difference matters on a large rehab budget.\n\n<strong>Points and lender fees:</strong> origination points are typically charged at closing as a percentage of the loan, plus processing, underwriting, or document fees. Get every fee in writing on the term sheet.\n\n<strong>Draw and inspection fees:</strong> each rehab draw usually requires an inspection, and some lenders charge per draw.\n\n<strong>Extension fees:</strong> if the project runs past the maturity date, an extension usually costs a fee and requires the lender's approval. Ask what extension options exist before you close.\n\n<strong>Third-party costs:</strong> appraisal, title insurance, recording, and the renovation insurance policy are paid whether or not the deal is profitable.\n\nBuild all of these into your numbers. A deal that only works before points, draw fees, and two extra months of interest is not ready to submit.",
+      },
+      {
+        heading: "How the Rehab Draw Process Works",
+        content:
+          "Rehab money is rarely handed over at closing. It is held back and released in stages, and every lender's requirements around draws affect how much working cash you need.\n\n<strong>1. Approved budget:</strong> the line-item scope of work you submitted becomes the draw schedule.\n\n<strong>2. Work first, then request:</strong> you (or your contractor) complete a phase of work and submit a draw request tied to budget line items.\n\n<strong>3. Inspection:</strong> the lender sends an inspector, or reviews photos and video, to confirm the work is done.\n\n<strong>4. Release:</strong> funds for the completed, verified work are released, usually by wire, within a set number of days after inspection.\n\nBecause draws typically reimburse completed work, you need enough cash to fund at least the first phase before the first draw, and to keep subcontractors paid while each draw is processed. Lenders look at this when they review your liquidity. For a deeper walkthrough, read <a href=\"/blog/how-fix-and-flip-draws-work\">how fix and flip draws work</a>.",
+      },
+      {
+        heading: "Your Exit Strategy Is a Requirement, Not an Afterthought",
+        content:
+          "Every fix and flip lender underwrites how the loan gets repaid. Expect to state your exit at application and to support it with numbers:\n\n<strong>Sale:</strong> show renovated comparable sales that support your resale price and a realistic marketing period. Your profit should survive a lower sale price and a longer hold.\n\n<strong>Refinance into a rental loan:</strong> if you plan to keep the property, show market rent and estimate the ratio a rental lender will use. A <a href=\"/loans/dscr-rental\">DSCR loan</a> qualifies on the property's rent relative to its payment, so run the <a href=\"/tools/dscr-calculator\">DSCR calculator</a> before you buy, not after the rehab.\n\n<strong>Backup plan:</strong> know what happens if the sale stalls. Could the property rent? Would a refinance cover the payoff at the appraised value? Lenders are more comfortable when you have already thought this through.",
+      },
+      {
+        heading: "Requirements for First-Time Flippers",
+        content:
+          "No track record does not automatically mean no loan, but first-time borrowers should expect the file to be held to a higher standard elsewhere. What usually helps:\n\n<strong>A conservative deal:</strong> a cosmetic or moderate rehab with a clear ARV is easier to approve than a gut renovation, an addition, or a change in use.\n\n<strong>A credible contractor:</strong> a licensed, insured general contractor with a signed bid and relevant references reduces execution risk.\n\n<strong>More cash and reserves:</strong> expect lower leverage than an experienced borrower would get, and keep reserves beyond the minimum.\n\n<strong>Relevant experience that is not flipping:</strong> construction, property management, real estate brokerage, or owning rentals can all count in your favor. So can partnering with an experienced investor on the first project.\n\n<strong>A complete package on day one:</strong> a full document checklist, a line-item budget, and comps show the lender you are running the deal as a business.",
+      },
+      {
+        heading: "From Application to Closing: Step by Step",
+        content:
+          "<strong>1. Run the numbers:</strong> purchase, rehab, ARV, holding, and selling costs, plus a downside case.\n\n<strong>2. Submit the scenario:</strong> property address, purchase contract, scope of work and budget, comps, and your experience.\n\n<strong>3. Term sheet:</strong> the lender quotes the loan amount, leverage, rate, points, term, and conditions, subject to underwriting.\n\n<strong>4. Underwriting:</strong> credit, background, entity, and liquidity review, plus the appraisal (as-is and after-repair value) and title search.\n\n<strong>5. Insurance and closing:</strong> bind the renovation insurance policy, sign loan documents, and fund the purchase advance at closing.\n\n<strong>6. Draws and exit:</strong> complete the work, request draws as phases finish, then sell or refinance to repay the loan.\n\nTiming mostly depends on how quickly the appraisal, title, and your documents come together. If you have a deal under contract, you can <a href=\"/apply\">start an application</a> and the review begins with the documents listed above.",
+      },
     ],
     faqs: [
       {
@@ -557,6 +587,31 @@ const BASE_BLOG_POSTS: BlogPost[] = [
         question: "Why do lenders care so much about ARV?",
         answer:
           "Because ARV drives both leverage and the likely exit. If the after-repair value is weak or unsupported, the lender has less confidence in the borrowerÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s ability to sell or refinance the property profitably after rehab.",
+      },
+      {
+        question: "How is the loan amount on a fix and flip calculated?",
+        answer:
+          "Most lenders combine a percentage of the purchase price with some or all of the rehab budget, then cap the total by a maximum loan-to-cost and a maximum percentage of the after-repair value. The loan is the lowest of those limits, and the borrower brings the difference plus closing costs.",
+      },
+      {
+        question: "Is the 70% rule a fix and flip loan requirement?",
+        answer:
+          "No. The 70% rule (maximum offer equals 70% of ARV minus the rehab budget) is a screening shortcut investors use. Lenders size loans with their own loan-to-cost and loan-to-ARV limits, but a deal that clears the 70% rule usually has more room to absorb cost overruns.",
+      },
+      {
+        question: "Do fix and flip lenders check income or debt-to-income ratio?",
+        answer:
+          "Business-purpose fix and flip loans are underwritten mainly on the deal, credit, liquidity, and experience rather than on W-2 income or a personal debt-to-income ratio. Lenders still verify that you have the cash for the down payment, closing costs, reserves, and the work that must be done before each draw.",
+      },
+      {
+        question: "Do I need an LLC to get a fix and flip loan?",
+        answer:
+          "Many fix and flip lenders require or prefer that the borrower be an entity such as an LLC, with the owners signing personal guarantees. Have the articles of organization, operating agreement, EIN letter, and good-standing documentation ready, and make sure the entity is registered in the property's state if required.",
+      },
+      {
+        question: "How are rehab funds paid out on a fix and flip loan?",
+        answer:
+          "Rehab funds are usually held back at closing and released in draws. You complete a phase of work, request a draw, the lender inspects the work, and funds for the verified work are released. Plan for enough cash to pay for the first phase and to cover the time between each request and release.",
       },
     ],
   },

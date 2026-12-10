@@ -4,6 +4,56 @@ import { createMetadata } from '@/lib/metadata';
 import JsonLd from '@/components/JsonLd';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import FlipCalculator from './FlipCalculator';
+import FlipGuide from './FlipGuide';
+
+/*
+ * Visible FAQ content. The FAQPage JSON-LD is generated from this array. The
+ * first four entries mirror the original FAQ copy that is still rendered as
+ * JSX in the FAQ section below; keep them in sync. Entries from index 4
+ * onward are rendered from this array.
+ */
+const flipFaqs: Array<{ question: string; answer: string }> = [
+  {
+    question: 'What profit margin should a house flip target?',
+    answer:
+      'There is no universal profit target. The required cushion depends on property price, project size, local sale liquidity, renovation scope, leverage, hold time, and your reserves. Stress-test a larger rehab budget, longer hold, lower sale price, and higher costs; the calculator cannot decide whether the risk fits your situation.',
+  },
+  {
+    question: 'Should I use gross profit or cash-on-cash return to evaluate a flip?',
+    answer:
+      'Use both. Gross profit tells you the raw dollar spread -- what you actually take home. Cash-on-cash ROI tells you how efficiently your own capital is working. A $40,000 profit on $80,000 of your own cash (50% ROI) is a different decision than $40,000 profit on $200,000 of your own cash (20% ROI). If you can achieve similar gross profit with less cash out of pocket by using leverage, your capital goes further.',
+  },
+  {
+    question: 'What costs do new flippers usually miss?',
+    answer:
+      'Items omitted or understated often include taxes, insurance, utilities, permits, inspection fees, lender and draw charges, contingency, price reductions, concessions, and carrying costs after rehab while the property is listed. Check local quotes and project details; there is no one percentage that fits every scope or market.',
+  },
+  {
+    question: 'How much of my own cash do I need for a flip?',
+    answer:
+      "Cash required depends on the purchase advance, eligible rehab draws, closing and third-party costs, initial reserves, and whether you must pay for work before reimbursement. Use a written term sheet and settlement estimate for a real deal; this calculator's modeled ROI denominator is not a complete cash-to-close estimate.",
+  },
+  {
+    question: 'What is the 70% rule in house flipping?',
+    answer:
+      'The 70% rule says the most you should pay for a flip is 70% of the after-repair value minus the rehab budget. On a $330,000 ARV with a $60,000 rehab, that is $231,000 minus $60,000, or $171,000. It is a quick screening shortcut used by investors, not a lender requirement, and a full cost-by-cost calculation is more reliable.',
+  },
+  {
+    question: 'How do lenders calculate how much they will lend on a flip?',
+    answer:
+      'Most fix and flip lenders advance a percentage of the purchase price, fund some or all of the rehab budget in draws, and then cap the total by loan-to-cost and by a percentage of the after-repair value. The loan is the lowest of those limits, and the borrower brings the difference. Exact percentages vary by lender, program, experience, and the appraisal.',
+  },
+  {
+    question: 'How do you calculate holding costs on a flip?',
+    answer:
+      'Add up every monthly cost from closing until the sale funds: loan interest, property taxes, insurance, utilities, HOA dues, and any lawn, snow, or security costs. Multiply by the full expected hold, including time on market and in escrow after the rehab is done, then test one or two extra months.',
+  },
+  {
+    question: 'Is interest charged on rehab funds before they are drawn?',
+    answer:
+      'It depends on the lender. Some charge interest only on funds actually disbursed, so interest on the rehab portion grows as draws are released. Others charge interest on the full loan commitment from closing. Ask which method applies, because it changes your holding costs.',
+  },
+];
 
 export const metadata: Metadata = createMetadata({
   title: 'Fix and Flip Loan Calculator: Profit & Cash Needed',
@@ -56,32 +106,11 @@ export default function FixAndFlipCalculatorPage() {
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'What profit margin should a house flip target?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Most investors want enough projected spread to absorb rehab overruns, carry extensions, and sales friction. The right target depends on market speed, renovation risk, and experience level, but thin projected margins usually become thinner in real execution.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Should I use gross profit or cash-on-cash return to evaluate a flip?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Use both. Gross profit shows the raw dollar spread, while cash-on-cash ROI helps you compare how efficiently your own capital is being used.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What costs do new flippers usually miss?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'New investors often underwrite insurance, holding time, utilities, draw delays, price reductions, and selling costs too aggressively. A useful calculator should force those assumptions into the deal before you submit an offer.',
-        },
-      },
-    ],
+    mainEntity: flipFaqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
   };
 
   return (
@@ -218,6 +247,8 @@ export default function FixAndFlipCalculatorPage() {
             and get actual lender/title/contractor estimates before submitting an offer.
           </p>
 
+          <FlipGuide />
+
           <h2 className="text-3xl font-bold tracking-tight mt-12 mb-6">
             When to Use Fix and Flip Financing
           </h2>
@@ -295,6 +326,12 @@ export default function FixAndFlipCalculatorPage() {
                 modeled ROI denominator is not a complete cash-to-close estimate.
               </p>
             </div>
+            {flipFaqs.slice(4).map((faq) => (
+              <div key={faq.question}>
+                <h3 className="font-semibold text-lg">{faq.question}</h3>
+                <p className="text-muted-foreground mt-2">{faq.answer}</p>
+              </div>
+            ))}
           </div>
 
           <div className="mt-12 rounded-lg border bg-muted/50 p-6 not-prose">

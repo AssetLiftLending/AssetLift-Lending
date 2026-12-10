@@ -4,6 +4,63 @@ import { createMetadata } from '@/lib/metadata';
 import JsonLd from '@/components/JsonLd';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import DSCRCalculator from './DSCRCalculator';
+import DSCRGuide from './DSCRGuide';
+import { PROGRAM_TERMS } from '@/lib/data/program-terms';
+
+const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+
+/*
+ * Visible FAQ content. The FAQPage JSON-LD is generated from this array. The
+ * first four entries mirror, word for word, the original FAQ copy that is
+ * still rendered as JSX in the FAQ section below; keep them in sync. Entries
+ * from index 4 onward are rendered from this array.
+ */
+const dscrFaqs: Array<{ question: string; answer: string }> = [
+  {
+    question: 'What is a good DSCR for a rental property?',
+    answer:
+      'A DSCR of 1.25x or higher is considered strong by most lenders. At that level, the property generates 25% more income than the monthly debt service, providing a meaningful cushion for vacancies or unexpected expenses. Programs exist down to 1.0x and even below (no-ratio), but pricing adjusts upward and reserve requirements increase as the ratio drops.',
+  },
+  {
+    question: 'Does DSCR use gross rent or net rent?',
+    answer:
+      'Most lenders start with market rent (typically supported by an appraisal with a rent schedule or a 1007 rent survey) and compare it against the full PITIA payment. Some programs apply a vacancy factor on the income side, while others bake that assumption into their ratio threshold. The specific methodology depends on the capital partner and program tier.',
+  },
+  {
+    question: 'Can I qualify with a DSCR below 1.0x?',
+    answer:
+      'Yes, through no-ratio or reduced-ratio programs. These are designed for properties in appreciation markets or value-add plays where current rent has not yet caught up to the debt load. Expect tighter LTV caps (often 65-70%), higher rates, and larger reserve requirements -- typically 12-18 months of PITIA.',
+  },
+  {
+    question: 'How can I improve my DSCR before applying?',
+    answer:
+      'The ratio has two sides: income and debt. On the income side, you can raise rents to market, add units or rentable space, or switch to a short-term rental model if the location supports it. On the debt side, a larger down payment reduces the loan amount and monthly P&I. Buying down the rate or choosing an interest-only period (where available) also lowers the denominator.',
+  },
+  {
+    question: 'How do you calculate DSCR for a rental property?',
+    answer:
+      'Divide the qualifying monthly rent by the monthly PITIA payment (principal, interest, property taxes, insurance, and HOA dues). In the hypothetical example on this page, $2,400 of rent against $1,960 of PITIA is a 1.22x DSCR. Commercial lenders often use a different formula: annual net operating income divided by annual principal and interest.',
+  },
+  {
+    question: 'Does an interest-only payment raise my DSCR?',
+    answer:
+      'It can. An interest-only payment is lower than a fully amortizing payment on the same loan, so the ratio rises. In the hypothetical example on this page it moves from 1.22x to 1.35x. Some programs qualify interest-only loans on the amortizing payment instead, so confirm which payment the lender uses.',
+  },
+  {
+    question: 'Is a good DSCR the same as positive cash flow?',
+    answer:
+      'No. DSCR compares rent with the mortgage payment, taxes, insurance, and HOA dues only. It leaves out management, repairs, capital replacements, turnover, and owner-paid utilities. A property can show a DSCR above 1.00x and still lose money each month once those costs are counted.',
+  },
+  {
+    question: 'How much do I need to put down on a DSCR loan?',
+    answer: `It depends on the program, the ratio, credit, reserves, and the property. AssetLift's published DSCR program terms are ${lowerFirst(PROGRAM_TERMS.dscr.maxLtv)} and ${lowerFirst(PROGRAM_TERMS.dscr.cashOutLtv)}, subject to underwriting. ${PROGRAM_TERMS.dscr.disclosure}`,
+  },
+  {
+    question: 'Do DSCR loans require tax returns or W-2s?',
+    answer:
+      "DSCR loans qualify primarily on the property's rental cash flow rather than your personal income, so tax returns and W-2s are generally not used to calculate income. Lenders still review credit, liquidity and reserves, the property, the appraisal, and entity documents.",
+  },
+];
 
 export const metadata: Metadata = createMetadata({
   title: 'Free DSCR Calculator for Rental Property',
@@ -56,32 +113,11 @@ export default function DSCRCalculatorPage() {
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'What is a good DSCR for a rental property?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: "A higher ratio indicates more coverage under the selected formula, but there is no universal threshold that guarantees approval or pricing. Program rules, eligible rent, payment method, property, leverage, and reserves all matter.",
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Does DSCR use gross rent or net rent?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'A lender may accept a current lease, appraiser-supported market rent, or another program-approved source. The method and accepted rent depend on current program guidelines.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can a property qualify with a DSCR below 1.0x?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Some programs may consider a ratio below 1.00x, but availability and terms depend on current guidelines, property, transaction, leverage, borrower, and reserves. Ask for a written review.',
-        },
-      },
-    ],
+    mainEntity: dscrFaqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
   };
 
   return (
@@ -196,6 +232,8 @@ export default function DSCRCalculatorPage() {
             or a larger down payment to bring the ratio up.
           </p>
 
+          <DSCRGuide />
+
           <h2 className="text-3xl font-bold tracking-tight mt-12 mb-6">
             When to Use DSCR Financing
           </h2>
@@ -272,6 +310,12 @@ export default function DSCRCalculatorPage() {
                 available) also lowers the denominator.
               </p>
             </div>
+            {dscrFaqs.slice(4).map((faq) => (
+              <div key={faq.question}>
+                <h3 className="font-semibold text-lg">{faq.question}</h3>
+                <p className="text-muted-foreground mt-2">{faq.answer}</p>
+              </div>
+            ))}
           </div>
 
           <div className="mt-12 rounded-lg border bg-muted/50 p-6 not-prose">
