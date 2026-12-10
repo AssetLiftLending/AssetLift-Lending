@@ -964,7 +964,7 @@ export const COMPARISONS: Comparison[] = [
     publishedAt: "2026-03-22",
     heroTitle: "AssetLift Lending vs Kiavi",
     introText:
-      "AssetLift Lending offers 92.5% LTC, many files closing in as fast as 5 business days, and 100% rehab funding through its private lending platform, while Kiavi uses a technology-driven platform that has served over 17,000 investors. Both lenders target fix-and-flip and rental investors, but they differ sharply on leverage, closing speed, product breadth, and underwriting approach. AssetLift operates with private lending solutions across 46 states, while Kiavi has built its reputation on a streamlined tech experience and large-scale brand recognition. This comparison breaks down the specific numbers, programs, and trade-offs so you can decide which lender fits your next deal.",
+      "AssetLift Lending offers 92.5% LTC, many files closing in as fast as 5 business days, and 100% rehab funding through its private lending platform, while Kiavi uses a technology-driven platform that has served over 17,000 investors. Both lenders target fix-and-flip and rental investors, but they differ sharply on leverage, closing speed, product breadth, and underwriting approach. AssetLift operates with private lending solutions across 40 states, while Kiavi has built its reputation on a streamlined tech experience and large-scale brand recognition. This comparison breaks down the specific numbers, programs, and trade-offs so you can decide which lender fits your next deal.",
     comparisonTable: [
       {
         feature: "Max LTC (Fix & Flip)",
@@ -1075,7 +1075,7 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "How does AssetLift execute loans?",
         answer:
-          "AssetLift Lending is a direct private lender, not a broker. Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners.",
+          "AssetLift Lending is a direct private lender, not a broker. Private lending for real estate investors in 40 states. Fast closings, direct communication, funded with our capital partners.",
       },
       {
         question: "Which lender is better for first-time real estate investors?",
@@ -1102,7 +1102,7 @@ export const COMPARISONS: Comparison[] = [
     publishedAt: "2026-03-22",
     heroTitle: "AssetLift Lending vs Lima One Capital",
     introText:
-      "AssetLift Lending provides 92.5% LTC, closings in 5 days, and no income verification on DSCR loans with private capital solutions across 46 states. Lima One Capital is an established private lender with a broad product menu that includes fix-and-flip, rental, and construction loans. Both lenders serve real estate investors, but they differ on leverage, speed, underwriting simplicity, and how they structure their lending relationships. This comparison examines the specific numbers, programs, and borrower experiences so you can determine which lender is the better fit for your investment strategy.",
+      "AssetLift Lending provides 92.5% LTC, closings in 5 days, and no income verification on DSCR loans with private capital solutions across 40 states. Lima One Capital is an established private lender with a broad product menu that includes fix-and-flip, rental, and construction loans. Both lenders serve real estate investors, but they differ on leverage, speed, underwriting simplicity, and how they structure their lending relationships. This comparison examines the specific numbers, programs, and borrower experiences so you can determine which lender is the better fit for your investment strategy.",
     comparisonTable: [
       {
         feature: "Fix & Flip LTC",
@@ -1151,7 +1151,7 @@ export const COMPARISONS: Comparison[] = [
       },
       {
         feature: "States Covered",
-        optionA: "Lending active in 46 states, covering the vast majority of US real estate investment markets",
+        optionA: "Lending active in 40 states, covering the vast majority of US real estate investment markets",
         optionB: "Nationwide lending available across most US states with some geographic restrictions on select products",
       },
     ],
@@ -1223,7 +1223,7 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "How many states does AssetLift lend in compared to Lima One?",
         answer:
-          "AssetLift lends in 46 states. Lima One is available nationwide with some geographic restrictions on select products. Both provide broad market coverage.",
+          "AssetLift lends in 40 states. Lima One is available nationwide with some geographic restrictions on select products. Both provide broad market coverage.",
       },
     ],
   },
@@ -1235,7 +1235,7 @@ export const COMPARISONS: Comparison[] = [
     publishedAt: "2026-03-22",
     heroTitle: "AssetLift Lending vs RCN Capital",
     introText:
-      "AssetLift Lending delivers 92.5% LTC, many files closing in as fast as 5 business days, and a private lending platform across 46 states. RCN Capital has funded over $3 billion in loans and built a nationwide presence through both direct origination and a large broker network. Both lenders serve fix-and-flip investors, rental property buyers, and real estate professionals, but they differ significantly on leverage, closing speed, simplicity of process, and how they structure borrower relationships. This comparison lays out the specific differences so investors who want speed and high leverage can make a confident choice.",
+      "AssetLift Lending delivers 92.5% LTC, many files closing in as fast as 5 business days, and a private lending platform across 40 states. RCN Capital has funded over $3 billion in loans and built a nationwide presence through both direct origination and a large broker network. Both lenders serve fix-and-flip investors, rental property buyers, and real estate professionals, but they differ significantly on leverage, closing speed, simplicity of process, and how they structure borrower relationships. This comparison lays out the specific differences so investors who want speed and high leverage can make a confident choice.",
     comparisonTable: [
       {
         feature: "LTC (Fix & Flip)",
@@ -1346,7 +1346,7 @@ export const COMPARISONS: Comparison[] = [
       {
         question: "How much has RCN Capital funded in total?",
         answer:
-          "RCN Capital has funded over $3 billion in loans. AssetLift is a newer private lending platform focused on high leverage, fast closings, and a streamlined borrower experience across 46 states.",
+          "RCN Capital has funded over $3 billion in loans. AssetLift is a newer private lending platform focused on high leverage, fast closings, and a streamlined borrower experience across 40 states.",
       },
       {
         question: "Does AssetLift or RCN Capital charge prepayment penalties?",
@@ -1940,7 +1940,7 @@ export const COMPARISONS: Comparison[] = [
     },
     {
       "feature": "Geographic eligibility",
-      "optionA": "AssetLift describes coverage in 46 states; verify current eligibility for the property and product.",
+      "optionA": "AssetLift describes coverage in 40 states; verify current eligibility for the property and product.",
       "optionB": "Published coverage includes New Jersey"
     },
     {
@@ -2000,7 +2000,7 @@ export const COMPARISONS: Comparison[] = [
     },
     {
       "feature": "Geographic eligibility",
-      "optionA": "AssetLift describes coverage in 46 states; verify current eligibility for the property and product.",
+      "optionA": "AssetLift describes coverage in 40 states; verify current eligibility for the property and product.",
       "optionB": "New Jersey-specific page and coverage"
     },
     {
@@ -2060,7 +2060,7 @@ export const COMPARISONS: Comparison[] = [
     },
     {
       "feature": "Geographic eligibility",
-      "optionA": "AssetLift describes coverage in 46 states; verify current eligibility for the property and product.",
+      "optionA": "AssetLift describes coverage in 40 states; verify current eligibility for the property and product.",
       "optionB": "Verify New Jersey eligibility with RCN for the property and program"
     },
     {
@@ -2120,7 +2120,7 @@ export const COMPARISONS: Comparison[] = [
     },
     {
       "feature": "Geographic eligibility",
-      "optionA": "AssetLift describes coverage in 46 states; verify current eligibility for the property and product.",
+      "optionA": "AssetLift describes coverage in 40 states; verify current eligibility for the property and product.",
       "optionB": "Confirm New Jersey property and product eligibility directly"
     },
     {

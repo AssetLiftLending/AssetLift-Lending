@@ -4,6 +4,7 @@ import { createMetadata } from '@/lib/metadata';
 import JsonLd from '@/components/JsonLd';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { STATES } from '@/lib/data/states';
+import { isExcludedStateSlug } from '@/lib/data/footprint';
 import LocationPage from '@/components/seo/LocationPage';
 import { shouldIndexState } from '@/lib/seo/routing-policy';
 
@@ -12,7 +13,7 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  return STATES.map((s) => ({ state: s.slug }));
+  return STATES.filter((s) => !isExcludedStateSlug(s.slug)).map((s) => ({ state: s.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function StateLendingPage({ params }: Props) {
   const { state: slug } = await params;
   const state = STATES.find((s) => s.slug === slug);
-  if (!state) notFound();
+  if (!state || isExcludedStateSlug(state.slug)) notFound();
 
   const schema = {
     '@context': 'https://schema.org',

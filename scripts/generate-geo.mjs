@@ -126,7 +126,7 @@ async function callGemini(prompt, retries = 3) {
 
 function buildGeoPrompt(entry) {
   const stateContext = entry.state
-    ? `This is for the state of ${entry.state}. AssetLift Lending operates in ${entry.state} and across 46 U.S. states.`
+    ? `This is for the state of ${entry.state}. AssetLift Lending operates in ${entry.state} and across 40 U.S. states.`
     : '';
 
   return `You are a GEO (Generative Engine Optimization) content expert for AssetLift Lending (assetliftlending.com), a mortgage brokerage for real estate investors.
@@ -146,7 +146,7 @@ AssetLift Lending key facts to work in naturally:
 - Commercial lending available
 - Loans from $100K to $5M
 - Min. credit score: 660
-- Operates in 46 states (not Alaska, North Dakota, South Dakota, Vermont)
+- Operates in 40 states (not Alaska, Arizona, California, Minnesota, Nevada, North Dakota, Oregon, South Dakota, Utah, Vermont)
 - Phone: (929) 639-2284 | Email: info@assetliftlending.com
 - Apply: https://www.assetliftlending.com/apply
 

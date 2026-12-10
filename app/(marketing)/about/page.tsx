@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button';
 export const metadata: Metadata = createMetadata({
   title: 'About AssetLift Lending | Direct Private Real Estate Lender',
   description:
-    'AssetLift Lending is a direct private lender for real estate investors in 46 states: fix and flip, DSCR, bridge and construction loans. Call 929-639-2284.',
+    'AssetLift Lending is a direct private lender for real estate investors in 40 states: fix and flip, DSCR, bridge and construction loans. Call 929-639-2284.',
   path: '/about',
 });
 
@@ -18,7 +18,7 @@ export default function AboutPage() {
     '@context': 'https://schema.org',
     '@type': 'FinancialService',
     name: 'AssetLift Lending',
-    description: 'Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners.',
+    description: 'Private lending for real estate investors in 40 states. Fast closings, direct communication, funded with our capital partners.',
     url: 'https://www.assetliftlending.com',
     telephone: '+1-929-639-2284',
     email: 'info@assetliftlending.com',
@@ -62,7 +62,7 @@ export default function AboutPage() {
               About <span className="gradient-text">AssetLift Lending</span>
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              AssetLift Lending is a direct private lender built for real estate investors who need speed, certainty, and competitive terms. We are not a retail bank, and we are not a broker. Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners.
+              AssetLift Lending is a direct private lender built for real estate investors who need speed, certainty, and competitive terms. We are not a retail bank, and we are not a broker. Private lending for real estate investors in 40 states. Fast closings, direct communication, funded with our capital partners.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
               AssetLift was born out of a straightforward frustration: too many real estate investors were losing deals because their lender could not move fast enough, communicate clearly enough, or think creatively enough about the file. Our founders saw an opportunity to build a private lender that combined hands-on real estate knowledge with fast closings and direct communication, giving borrowers clearer answers and faster execution.
@@ -71,7 +71,7 @@ export default function AboutPage() {
               Our team combines real estate investing experience with institutional-style underwriting to deliver financing that actually works for investors in the field. Whether you are flipping your first house or scaling a portfolio of rental properties, we work to structure each loan around the strategy behind the deal.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              We finance deals nationwide across 46 states, with loan amounts from $50,000 to $5,000,000. Our loan programs cover the full spectrum of investment real estate: fix and flip, ground-up construction, DSCR rental, and bridge financing. Based in the New York metro area, we serve borrowers from coast to coast with the same level of responsiveness and attention to detail.
+              We finance deals nationwide across 40 states, with loan amounts from $50,000 to $5,000,000. Our loan programs cover the full spectrum of investment real estate: fix and flip, ground-up construction, DSCR rental, and bridge financing. Based in the New York metro area, we serve borrowers from coast to coast with the same level of responsiveness and attention to detail.
             </p>
           </div>
 
@@ -90,7 +90,7 @@ export default function AboutPage() {
                 <h3 className="text-xl font-semibold mb-3">Operations &amp; Underwriting</h3>
                 <p className="text-sm font-medium text-primary mb-3">Co-Founder</p>
                 <p className="text-muted-foreground leading-relaxed">
-                  Operations and underwriting workflow keep the borrower experience at AssetLift fast and transparent as the company scales: files moving through the pipeline without unnecessary delays, borrowers getting honest feedback early, and a team that maintains the responsiveness setting AssetLift apart from larger shops. That operational discipline keeps the lending operation running efficiently across 46 states.
+                  Operations and underwriting workflow keep the borrower experience at AssetLift fast and transparent as the company scales: files moving through the pipeline without unnecessary delays, borrowers getting honest feedback early, and a team that maintains the responsiveness setting AssetLift apart from larger shops. That operational discipline keeps the lending operation running efficiently across 40 states.
                 </p>
               </div>
             </div>
@@ -122,7 +122,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <p className="font-semibold mb-1">Coverage</p>
-                <p className="text-muted-foreground">46 U.S. states, loans from $50K to $5M</p>
+                <p className="text-muted-foreground">40 U.S. states, loans from $50K to $5M</p>
               </div>
               <div>
                 <p className="font-semibold mb-1">Structure</p>

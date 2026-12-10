@@ -7,6 +7,7 @@ import { geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
 import atlas from 'us-atlas/states-albers-10m.json';
 import { STATES } from '@/lib/data/states';
+import { isExcludedStateSlug } from '@/lib/data/footprint';
 
 type SupportedState = (typeof STATES)[number];
 
@@ -14,10 +15,8 @@ interface LendingCoverageMapProps {
   compact?: boolean;
 }
 
-// Outside the owner's approved 40-state footprint (Dec 7, 2026): not shown on the
-// coverage map or in its state list. Their standalone state pages are unchanged here.
-const EXCLUDED_FROM_FOOTPRINT = new Set(['AZ', 'CA', 'MN', 'NV', 'OR', 'UT']);
-const FOOTPRINT_STATES = STATES.filter((state) => !EXCLUDED_FROM_FOOTPRINT.has(state.abbreviation));
+// Only states inside the owner's approved 40-state footprint (see lib/data/footprint.ts).
+const FOOTPRINT_STATES = STATES.filter((state) => !isExcludedStateSlug(state.slug));
 
 const stateByName = new Map(FOOTPRINT_STATES.map((state) => [state.name, state]));
 const pathGenerator = geoPath();
