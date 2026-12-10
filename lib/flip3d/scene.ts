@@ -328,7 +328,77 @@ function buildFlipHouse(glowTex: THREE.Texture) {
     rehab: makeSign(['REHAB IN', 'PROGRESS'], '#e2a92f', '#141414'),
     listed: makeSign(['FOR', 'SALE'], '#1f3b4d', '#ffffff'),
     sold: makeSign(['SOLD'], '#d9a531', '#141414'),
+    rent: makeSign(['FOR', 'RENT'], '#1f3b4d', '#ffffff'),
+    rented: makeSign(['RENTED'], '#2f6b4a', '#ffffff'),
   };
+
+  // ---- rental walk: move-in day and life on the porch
+  /** A low-poly person: legs, body, head. Returns the group and its arms for carrying. */
+  const person = (parent: THREE.Object3D, shirt: string, skin: string, x: number, z: number, seated = false) => {
+    const g = new THREE.Group();
+    if (seated) {
+      add(g, box(0.5, 0.22, 0.75), std('#2c3440'), 0, 0.62, 0.2);
+      add(g, box(0.45, 0.6, 0.22), std('#2c3440'), 0, 0.3, 0.55);
+    } else {
+      add(g, box(0.22, 0.85, 0.22), std('#2c3440'), -0.14, 0.43, 0);
+      add(g, box(0.22, 0.85, 0.22), std('#2c3440'), 0.14, 0.43, 0);
+    }
+    add(g, box(0.6, 0.85, 0.36), std(shirt), 0, seated ? 1.05 : 1.28, 0);
+    add(g, new THREE.IcosahedronGeometry(0.24, 1), std(skin), 0, seated ? 1.75 : 1.98, 0);
+    g.position.set(x, 0, z);
+    parent.add(g);
+    return g;
+  };
+
+  // moving truck at the curb, parallel to the street
+  const truck = part();
+  add(truck, box(6.2, 3, 2.5), std('#f1eee8'), 0, 2.1, 0);
+  add(truck, box(6.22, 0.35, 2.52), std('#d9a531'), 0, 1.25, 0);
+  add(truck, box(2, 2.1, 2.4), std('#3b4b5e'), -4.1, 1.6, 0);
+  add(truck, box(0.1, 0.8, 2.0), glow('#9fc3e6', 1.1), -5.12, 2.1, 0);
+  for (const wx of [-4, -1.6, 2]) for (const wz of [-1.25, 1.25]) add(truck, new THREE.CylinderGeometry(0.45, 0.45, 0.3, 10), std('#1b1d22'), wx, 0.45, wz, Math.PI / 2);
+  add(truck, box(0.1, 2.4, 2.2), std('#9a948a'), 3.12, 2.0, 0); // open rear
+  add(truck, box(1.4, 0.08, 2.2), std('#7d776e'), 3.8, 0.55, 0, 0, 0, -0.35); // ramp
+  truck.position.set(3.5, 0, D / 2 + 11.5);
+
+  // boxes on the lawn and porch
+  const boxes = part();
+  const bx = rng(19);
+  const cardboard = ['#b98b55', '#a57a48', '#c49a63'];
+  for (let i = 0; i < 9; i++) {
+    const s = 0.55 + bx() * 0.35;
+    add(boxes, box(s, s * 0.8, s), std(cardboard[i % 3]), -2.8 + bx() * 1.6 + (i > 5 ? 4.5 : 0), (s * 0.8) / 2 + (i % 4 === 3 ? s * 0.8 : 0), D / 2 + 3 + bx() * 3, 0, bx() * 0.6, 0);
+  }
+  for (let i = 0; i < 3; i++) add(boxes, box(0.6, 0.5, 0.6), std(cardboard[i]), 2.2 + i * 0.7, 0.7, D / 2 + 1.2);
+
+  // two people carrying boxes from the truck to the door
+  const movers = part();
+  const carriers = [
+    { g: person(movers, '#4f7ea8', '#c99a78', -0.5, D / 2 + 8), phase: 0 },
+    { g: person(movers, '#c8543b', '#8a5a3c', 0.5, D / 2 + 4), phase: 0.5 },
+  ];
+  for (const c of carriers) add(c.g, box(0.7, 0.55, 0.55), std('#b98b55'), 0, 1.45, 0.42);
+
+  // life on the porch: two chairs, two people, a table, string lights, a planter
+  const porchLife = part();
+  for (const [x, shirt, skin] of [[-2.3, '#2f6b4a', '#e0b996'], [2.3, '#d9a531', '#6b4630']] as const) {
+    add(porchLife, box(0.95, 0.12, 0.9), std('#f4efe6'), x, 0.95, D / 2 + 1.0);
+    add(porchLife, box(0.95, 0.9, 0.12), std('#f4efe6'), x, 1.4, D / 2 + 0.6);
+    const p = person(porchLife, shirt, skin, x, D / 2 + 0.75, true);
+    p.position.y = 0.45;
+  }
+  add(porchLife, new THREE.CylinderGeometry(0.4, 0.4, 0.08, 12), std('#5b4636'), 0.9, 1.15, D / 2 + 1.1);
+  add(porchLife, new THREE.CylinderGeometry(0.06, 0.06, 0.7, 6), std('#5b4636'), 0.9, 0.8, D / 2 + 1.1);
+  add(porchLife, new THREE.CylinderGeometry(0.35, 0.28, 0.6, 8), std('#6b4f3a'), -W * 0.25, 0.75, D / 2 + 2.0);
+  add(porchLife, new THREE.IcosahedronGeometry(0.5, 0), std('#3f7a45'), -W * 0.25, 1.35, D / 2 + 2.0);
+  for (let i = 0; i < 9; i++) {
+    const bulb = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: '#ffd08a', blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
+    const t = i / 8;
+    bulb.scale.set(0.9, 0.9, 1);
+    bulb.position.set(-W * 0.29 + t * W * 0.58, 2.85 - Math.sin(t * Math.PI) * 0.35, D / 2 + 2.25);
+    porchLife.add(bulb);
+  }
+  let clock = 0;
 
   // the gold outline that marks the flip, like a highlighted listing
   const outline = new THREE.LineSegments(
@@ -354,7 +424,11 @@ function buildFlipHouse(glowTex: THREE.Texture) {
     { g: scaffold, on: (s: HouseState) => s.scaffold, k: 0 },
     { g: dumpster, on: (s: HouseState) => s.dumpster, k: 0 },
     { g: lamp, on: (s: HouseState) => s.lamp, k: 0 },
-    ...(['contract', 'rehab', 'listed', 'sold'] as const).map((v) => ({ g: signs[v], on: (s: HouseState) => s.sign === v, k: 0 })),
+    ...(['contract', 'rehab', 'listed', 'sold', 'rent', 'rented'] as const).map((v) => ({ g: signs[v], on: (s: HouseState) => s.sign === v, k: 0 })),
+    { g: truck, on: (s: HouseState) => !!s.truck, k: 0 },
+    { g: boxes, on: (s: HouseState) => !!s.boxes, k: 0 },
+    { g: movers, on: (s: HouseState) => !!s.movers, k: 0 },
+    { g: porchLife, on: (s: HouseState) => !!s.porchLife, k: 0 },
   ];
   for (const p of parts) p.g.visible = p.k > 0.02;
 
@@ -365,6 +439,21 @@ function buildFlipHouse(glowTex: THREE.Texture) {
       p.g.visible = p.k > 0.02;
       p.g.scale.set(1, 0.6 + p.k * 0.4, 1);
       p.g.position.y = (1 - p.k) * -1.5;
+    }
+    // the movers walk boxes from the truck to the front door and back
+    if (movers.visible) {
+      clock += dt;
+      for (const c of carriers) {
+        const t = (clock * 0.16 + c.phase) % 1;
+        const there = t < 0.5; // carrying in, then walking back
+        const u = there ? t * 2 : (t - 0.5) * 2;
+        const zFar = D / 2 + 10;
+        const zNear = D / 2 + 2.6;
+        c.g.position.z = there ? zFar + (zNear - zFar) * u : zNear + (zFar - zNear) * u;
+        c.g.rotation.y = there ? Math.PI : 0;
+        c.g.position.y = Math.abs(Math.sin(clock * 7 + c.phase * 3)) * 0.08;
+        (c.g.children[c.g.children.length - 1] as THREE.Object3D).visible = there;
+      }
     }
   }
 

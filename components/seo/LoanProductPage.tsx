@@ -1,5 +1,6 @@
 'use client';
 
+import type { ReactNode } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { ArrowRight, Check, ChevronRight } from 'lucide-react';
@@ -20,6 +21,8 @@ interface LoanProductPageProps {
   dscrMethodGuide?: boolean;
   constructionReadiness?: boolean;
   fixFlipReadiness?: boolean;
+  /** Optional section rendered right after the hero (added, nothing replaced). */
+  afterHero?: ReactNode;
 }
 
 const RELATED_GUIDES: Record<
@@ -263,7 +266,7 @@ const PRODUCT_INSIGHTS: Record<
   },
 };
 
-export default function LoanProductPage({ product, directAnswer, cta, checklist, dscrMethodGuide = false, constructionReadiness = false, fixFlipReadiness = false }: LoanProductPageProps) {
+export default function LoanProductPage({ product, directAnswer, cta, checklist, dscrMethodGuide = false, constructionReadiness = false, fixFlipReadiness = false, afterHero }: LoanProductPageProps) {
   const insights = PRODUCT_INSIGHTS[product.slug];
   const isFixAndFlip = product.slug === 'fix-and-flip';
   const isDscr = product.slug === 'dscr-rental';
@@ -381,6 +384,8 @@ export default function LoanProductPage({ product, directAnswer, cta, checklist,
           </motion.div>
         </div>
       </section>
+
+      {afterHero}
 
       {checklist && cta && (
         <section className="pb-16">

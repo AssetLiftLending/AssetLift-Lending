@@ -21,24 +21,42 @@ const TONE = { gold: 'bg-[#e0ac3a]', green: 'bg-emerald-500', red: 'bg-red-500',
 
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
+/** Words that differ between the flip walks and the DSCR rental walk. */
+const UI = {
+  flip: { scroll: 'Scroll to follow the flip', name: 'Walk the flip', play: 'Watch the flip', counters: 'Where the money is on this flip', card: 'The flip' },
+  rental: { scroll: 'Scroll to follow the rental', name: 'Walk the rental', play: 'Watch move-in day', counters: 'The DSCR program terms', card: 'The rental' },
+} as const;
+
 /** The counters glide from one chapter's values to the next as you scroll. */
-function Counters({ c, chapters }: { c: number; chapters: Chapter[] }) {
+function Counters({ c, chapters, rental }: { c: number; chapters: Chapter[]; rental: boolean }) {
   const i = Math.min(chapters.length - 1, Math.floor(c));
   const j = Math.min(chapters.length - 1, i + 1);
   const t = clamp(c - i);
-  const lerp = (k: 'purchase' | 'days' | 'rehab' | 'draws') => chapters[i].counters[k] + (chapters[j].counters[k] - chapters[i].counters[k]) * t;
-  const purchase = Math.round(lerp('purchase'));
-  const days = Math.round(lerp('days'));
-  const rehab = Math.round(lerp('rehab'));
-  const draws = Math.floor(lerp('draws') + 0.001);
-  const chips = [
-    { dot: 'bg-[#e0ac3a]', label: 'Purchase financed', value: purchase ? `up to ${purchase}%` : '0%' },
-    { dot: 'bg-sky-400', label: 'Days to close', value: days ? `as fast as ${days}` : '0' },
-    { dot: 'bg-emerald-500', label: 'Rehab funded', value: rehab ? `up to ${rehab}%` : '0%' },
-    { dot: 'bg-violet-400', label: 'Draws released', value: `${draws} of 3` },
-  ];
+  const lerp = (k: string) => (chapters[i].counters[k] ?? 0) + ((chapters[j].counters[k] ?? 0) - (chapters[i].counters[k] ?? 0)) * t;
+  let chips: Array<{ dot: string; label: string; value: string }>;
+  if (rental) {
+    const purchase = Math.round(lerp('purchase'));
+    const cashout = Math.round(lerp('cashout'));
+    chips = [
+      { dot: 'bg-[#e0ac3a]', label: 'Purchase LTV', value: purchase ? `up to ${purchase}%` : '—' },
+      { dot: 'bg-sky-400', label: 'Cash-out refi LTV', value: cashout ? `up to ${cashout}%` : '—' },
+      { dot: 'bg-emerald-500', label: 'Origination', value: lerp('origination') > 0.5 ? 'zero' : '—' },
+      { dot: 'bg-violet-400', label: 'Loan amounts', value: lerp('range') > 0.5 ? '$100K–$5M' : '—' },
+    ];
+  } else {
+    const purchase = Math.round(lerp('purchase'));
+    const days = Math.round(lerp('days'));
+    const rehab = Math.round(lerp('rehab'));
+    const draws = Math.floor(lerp('draws') + 0.001);
+    chips = [
+      { dot: 'bg-[#e0ac3a]', label: 'Purchase financed', value: purchase ? `up to ${purchase}%` : '0%' },
+      { dot: 'bg-sky-400', label: 'Days to close', value: days ? `as fast as ${days}` : '0' },
+      { dot: 'bg-emerald-500', label: 'Rehab funded', value: rehab ? `up to ${rehab}%` : '0%' },
+      { dot: 'bg-violet-400', label: 'Draws released', value: `${draws} of 3` },
+    ];
+  }
   return (
-    <ul className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3" aria-label="Where the money is on this flip">
+    <ul className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3" aria-label={rental ? UI.rental.counters : UI.flip.counters}>
       {chips.map((x) => (
         <li key={x.label} className="min-w-0 rounded-2xl border border-white/10 bg-night/60 px-3 py-2 shadow-[0_10px_30px_rgba(0,0,0,0.3)] backdrop-blur-md sm:min-w-[9.5rem] sm:px-4 sm:py-2.5">
           <span className="flex items-center gap-1.5 text-[10px] font-medium uppercase tracking-[0.08em] text-white/60 sm:text-[11px]">
@@ -55,6 +73,8 @@ function Counters({ c, chapters }: { c: number; chapters: Chapter[] }) {
 export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNode; walk?: WalkName }) {
   const CHAPTERS = WALKS[walk];
   const N = CHAPTERS.length;
+  const rental = walk === 'rental';
+  const ui = rental ? UI.rental : UI.flip;
   const wrapRef = useRef<HTMLDivElement>(null);
   const heroRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -186,7 +206,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
       if (!el || !a) return;
       // Keep it clear of the counters and inside the screen.
       const x = Math.min(window.innerWidth - 160, Math.max(160, a.x));
-      const y = Math.max(window.innerWidth < 1024 ? 310 : 345, a.y);
+      const y = Math.max(window.innerWidth < 1024 ? 310 : 345, 195 + el.offsetHeight, a.y);
       el.style.transform = `translate3d(${Math.round(x)}px, ${Math.round(y)}px, 0) translate(-50%, -100%)`;
       el.dataset.offscreen = a.visible ? 'false' : 'true';
     };
@@ -251,7 +271,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
   const heroFade = clamp(c * 1.6);
   const counterFade = narrow ? clamp((c - 0.9) * 10) : heroFade;
   const chapter = CHAPTERS[active];
-  const fallbackPhoto = active >= 4 && active <= 5 ? '/renovation-funding-hero.png' : '/hero-house.jpg';
+  const fallbackPhoto = !rental && active >= 4 && active <= 5 ? '/renovation-funding-hero.png' : '/hero-house.jpg';
 
   return (
     <div
@@ -272,11 +292,11 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
           <span className="flex h-8 w-5 justify-center rounded-full border border-white/50 pt-1.5" aria-hidden="true">
             <span className="wheel-nudge h-1.5 w-0.5 rounded-full bg-white" />
           </span>
-          Scroll to follow the flip
+          {ui.scroll}
         </button>
       </div>
-      <span id="walk-the-flip" className="sr-only">
-        Walk the flip
+      <span id={rental ? 'walk-the-rental' : 'walk-the-flip'} className="sr-only">
+        {ui.name}
       </span>
 
       {/* The stage: pinned for the whole walk, under the hero. */}
@@ -297,11 +317,11 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
 
         {/* Live counters. */}
         <div className="pointer-events-none absolute left-4 right-4 top-20 transition-opacity duration-500 sm:left-6 sm:top-24" style={{ opacity: counterFade }}>
-          <Counters c={c} chapters={CHAPTERS} />
+          <Counters c={c} chapters={CHAPTERS} rental={rental} />
         </div>
 
         {/* Chapter rail. */}
-        <nav aria-label="Walk the flip chapters" className="absolute right-6 top-1/2 hidden -translate-y-1/2 transition-opacity duration-500 lg:block" style={{ opacity: heroFade }}>
+        <nav aria-label={`${ui.name} chapters`} className="absolute right-6 top-1/2 hidden -translate-y-1/2 transition-opacity duration-500 lg:block" style={{ opacity: heroFade }}>
           <ol className="space-y-2.5 text-right">
             {CHAPTERS.map((ch, i) => (
               <li key={ch.nav}>
@@ -326,7 +346,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
           >
             <MapPin className="absolute -top-4 left-4 h-7 w-7 fill-red-500 text-white drop-shadow-[0_4px_8px_rgba(0,0,0,0.35)]" aria-hidden="true" />
             <div className="flex items-baseline justify-between gap-3">
-              <p className="font-display text-base font-bold">The flip</p>
+              <p className="font-display text-base font-bold">{ui.card}</p>
               <p className="text-xs text-[#5b6270]">{chapter.card.status}</p>
             </div>
             <ul className="mt-3 space-y-2">
@@ -382,7 +402,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
         {/* Watch the flip, and the honest small print. */}
         <div className="absolute bottom-6 right-4 flex items-center gap-3 transition-opacity duration-500 sm:right-28" style={{ opacity: active === 0 ? 1 : 0.95 }}>
           <p className="hidden text-right text-[11px] leading-tight text-white/60 sm:block">
-            {ready ? 'Drag to explore the scene' : 'Scroll to follow the flip'}
+            {ready ? 'Drag to explore the scene' : ui.scroll}
             <br />
             Illustrative house, not a real property
           </p>
@@ -392,7 +412,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
             className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-[0_10px_30px_rgba(0,0,0,0.35)] transition-colors hover:bg-primary/90"
           >
             {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4 fill-current" />}
-            {playing ? 'Pause' : 'Watch the flip'}
+            {playing ? 'Pause' : ui.play}
           </button>
         </div>
 
