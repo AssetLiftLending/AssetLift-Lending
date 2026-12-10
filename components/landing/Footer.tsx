@@ -93,6 +93,9 @@ const Footer = () => {
                 <Link href="/faq" className="hover:text-primary transition-colors">FAQ</Link>
               </li>
               <li>
+                <Link href="/recently-funded" className="hover:text-primary transition-colors">Recently Funded</Link>
+              </li>
+              <li>
                 <Link href="/resources/fix-and-flip-borrower-package" className="hover:text-primary transition-colors">Fix & Flip Borrower Package</Link>
               </li>
               <li>
