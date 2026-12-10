@@ -71,6 +71,7 @@ const RELATED_GUIDES: Record<
     { label: 'DSCR Loans in Austin, TX', href: '/lending/texas/austin' },
     { label: 'DSCR Loans in Atlanta, GA', href: '/lending/georgia/atlanta' },
     { label: 'DSCR Loans in Augusta, GA', href: '/lending/georgia/augusta-richmond-county' },
+    { label: 'DSCR Loans in Athens, GA', href: '/lending/georgia/athens-clarke-county' },
     { label: 'View all loan programs', href: '/loans' },
   ],
   bridge: [

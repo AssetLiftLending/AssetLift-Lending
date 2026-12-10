@@ -23,6 +23,7 @@ const RESOURCES = [
   { label: 'How Funding Works', href: '/how-funding-works' },
   { label: 'State Disclosures', href: '/state-disclosures' },
   { label: 'Fix & Flip Borrower Package', href: '/resources/fix-and-flip-borrower-package' },
+  { label: 'Fix & Flip, Start to Finish', href: '/how-a-fix-and-flip-works' },
   { label: 'Fix & Flip Calculator', href: '/tools/fix-and-flip-calculator' },
   { label: 'DSCR Calculator', href: '/tools/dscr-calculator' },
   { label: 'FAQ', href: '/faq' },
@@ -102,8 +103,8 @@ const Navbar = () => {
 
   return (
     <motion.header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "border-b border-border bg-background/80 backdrop-blur-xl" : "nav-transparent bg-transparent"
+      className={`nav-light fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        isScrolled ? "shadow-[0_8px_30px_rgba(5,8,25,0.18)]" : ""
       }`}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
@@ -113,17 +114,17 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href="/" className="flex items-center">
             <div className="flex flex-col items-start gap-0.5">
-              <Logo size={36} className="md:hidden" />
+              <Logo size={36} surface="light" className="md:hidden" />
               <div className="hidden md:flex flex-col items-start">
-                <Logo size={45} />
-                <span className="mt-1 text-xs font-semibold text-primary/85">
+                <Logo size={45} surface="light" />
+                <span className="nav-tagline mt-1 text-xs font-semibold text-primary/85">
                   Capital that lifts.
                 </span>
               </div>
             </div>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-5">
+          <nav className="hidden lg:flex items-center gap-5">
             <DropdownMenu
               label="Programs"
               items={PROGRAMS}
@@ -162,7 +163,7 @@ const Navbar = () => {
             >
               About
             </Link>
-            <div className="flex items-center gap-2 rounded-full border border-border bg-background/70 px-3 py-2">
+            <div className="nav-pill flex items-center gap-2 rounded-full border border-border bg-background/70 px-3 py-2">
             <a
               href="tel:+19296392284"
                 className="flex items-center gap-2 text-sm font-semibold text-foreground/90 hover:text-primary transition-colors"
@@ -182,7 +183,7 @@ const Navbar = () => {
             </Button>
           </nav>
 
-          <div className="md:hidden flex items-center gap-2">
+          <div className="lg:hidden flex items-center gap-2">
             <ThemeToggle />
             <button
               className="rounded-full border border-border bg-background/75 p-2.5 backdrop-blur-sm"
@@ -200,7 +201,7 @@ const Navbar = () => {
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
           <motion.div
-            className="md:hidden border-t border-border bg-background/95 py-4 backdrop-blur-xl max-h-[calc(100svh-4rem)] overflow-y-auto"
+            className="lg:hidden border-t border-border bg-background/95 py-4 backdrop-blur-xl max-h-[calc(100svh-4rem)] overflow-y-auto"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}

@@ -184,6 +184,7 @@ export const INDEXABLE_STATIC_PATHS = new Set([
   '/tools/dscr-calculator',
   '/resources/fix-and-flip-deal-checklist',
   '/resources/fix-and-flip-borrower-package',
+  '/how-a-fix-and-flip-works',
 ]);
 
 export const NOINDEX_STATIC_PATHS = new Set([
