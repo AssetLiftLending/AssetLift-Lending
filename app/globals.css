@@ -333,7 +333,7 @@
 .dark .nav-transparent nav > a,
 .dark .nav-transparent nav > div > button,
 .dark .nav-transparent nav a[aria-label="Call us"],
-.dark .nav-transparent .md\:hidden button {
+.dark .nav-transparent .lg\:hidden button {
   color: rgb(255 255 255 / 0.92);
 }
 
@@ -432,7 +432,7 @@
 .nav-light nav > a,
 .nav-light nav > div > button,
 .nav-light nav a[aria-label="Call us"],
-.nav-light .md\:hidden > button {
+.nav-light .lg\:hidden > button {
   color: #1b2035;
 }
 .nav-light nav > a:hover,
@@ -441,7 +441,7 @@
   color: hsl(var(--gold-dark));
 }
 .nav-light .nav-pill,
-.nav-light .md\:hidden > button {
+.nav-light .lg\:hidden > button {
   background: rgb(255 255 255 / 0.9);
   border-color: rgb(15 20 40 / 0.12);
   color: #1b2035;

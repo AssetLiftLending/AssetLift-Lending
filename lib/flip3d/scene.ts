@@ -25,6 +25,8 @@ export interface FlipSceneHandle {
   resize(): void;
   /** Where the floating card should sit, in CSS pixels. */
   anchor(): { x: number; y: number; visible: boolean };
+  /** Pause drawing while the walk is off screen; resume when it comes back. */
+  setActive(active: boolean): void;
   dispose(): void;
 }
 
@@ -521,6 +523,7 @@ export function createFlipScene(canvas: HTMLCanvasElement, opts: FlipSceneOption
   let w = 1;
   let h = 1;
   let raf = 0;
+  let active = true;
   let last = performance.now();
   let highlight = 0;
   const tmpPos = new THREE.Vector3();
@@ -622,6 +625,16 @@ export function createFlipScene(canvas: HTMLCanvasElement, opts: FlipSceneOption
     },
     resize,
     anchor: () => anchorScreen,
+    setActive(on) {
+      if (on === active) return;
+      active = on;
+      if (on) {
+        last = performance.now();
+        raf = requestAnimationFrame(frame);
+      } else {
+        cancelAnimationFrame(raf);
+      }
+    },
     dispose() {
       cancelAnimationFrame(raf);
       scene.traverse((o) => {
