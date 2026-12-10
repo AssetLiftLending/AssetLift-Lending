@@ -19,7 +19,7 @@ import { GLOBAL_PROGRAM_DISCLOSURE, PROGRAM_TERMS } from '@/lib/data/program-ter
 const STATS = [
   { value: 'Up to 85%', label: 'LTV on qualifying purchases', dot: 'bg-primary' },
   { value: 'Up to 80%', label: 'LTV on qualifying cash-out refinances', dot: 'bg-sky-400' },
-  { value: '0%', label: 'Zero origination', dot: 'bg-emerald-500' },
+  { value: '0%', label: 'Origination as low as', dot: 'bg-emerald-500' },
   { value: '$100K–$5M', label: 'Loan amounts', dot: 'bg-violet-400' },
 ];
 
