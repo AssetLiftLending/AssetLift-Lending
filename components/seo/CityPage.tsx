@@ -15,6 +15,8 @@ import type { CityData } from '@/lib/data/cities';
 interface CityPageProps {
   city: CityData;
   nearby?: Array<{ label: string; href: string }>;
+  /** Primary pages for search clusters this page competes in (lib/seo/cluster-primary-links.ts). */
+  primaryLinks?: Array<{ label: string; href: string }>;
 }
 
 const PRIORITY_CITY_GUIDANCE: Record<
