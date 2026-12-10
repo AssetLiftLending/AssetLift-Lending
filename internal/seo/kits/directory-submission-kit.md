@@ -19,7 +19,7 @@
 | Co-Founder & Head of Capital Markets | Yisroel Pentelnik |
 | Industry | Financial Services |
 | Sub-Category | Private Lending / Hard Money Lender |
-| Coverage | 46 U.S. states (all except AK, ND, SD, VT) |
+| Coverage | 40 U.S. states (all except AK, AZ, CA, MN, NV, ND, OR, SD, UT, VT) |
 | Max Loan | $5,000,000 |
 | Max LTC | 92.5% |
 | Closing Speed | As fast as 5 business days on many files |
@@ -34,22 +34,22 @@
 
 ### Short Description (~150 characters)
 ```
-Business-purpose financing for real estate investors. Fix & flip, DSCR rental, bridge, and construction programs across 46 states.
+Business-purpose financing for real estate investors. Fix & flip, DSCR rental, bridge, and construction programs across 40 states.
 ```
 
 ### Medium Description (~300 characters)
 ```
-AssetLift Lending provides business-purpose financing for real estate investors in 46 states. We work on fix & flip, DSCR rental, bridge, and ground-up construction scenarios. Depending on the transaction, financing may be provided directly or placed with a lending partner. Loans from $100K to $5M.
+AssetLift Lending provides business-purpose financing for real estate investors in 40 states. We work on fix & flip, DSCR rental, bridge, and ground-up construction scenarios. Depending on the transaction, financing may be provided directly or placed with a lending partner. Loans from $100K to $5M.
 ```
 
 ### Long Description (~500 characters)
 ```
-AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 46 U.S. states. Founded by Yaakov Pentelnik and Yisroel Pentelnik, AssetLift may handle financing through direct lending or capital-partner execution depending on the file. Products include fix & flip loans up to 92.5% LTC with 100% rehab financing, DSCR rental loans qualified on property cash flow, bridge loans, and ground-up construction financing. Loans range from $100,000 to $5,000,000, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity.
+AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 40 U.S. states. Founded by Yaakov Pentelnik and Yisroel Pentelnik, AssetLift may handle financing through direct lending or capital-partner execution depending on the file. Products include fix & flip loans up to 92.5% LTC with 100% rehab financing, DSCR rental loans qualified on property cash flow, bridge loans, and ground-up construction financing. Loans range from $100,000 to $5,000,000, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity.
 ```
 
 ### Extended Description (~750 characters, for platforms that allow more)
 ```
-AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, providing fast, reliable financing for real estate investors across 46 U.S. states. Founded in 2024 by Yaakov Pentelnik and Yisroel Pentelnik, AssetLift works with borrowers through direct lending or capital-partner execution depending on the file Ã¢â‚¬â€ helping borrowers navigate the most workable path to closing, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity.
+AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, providing fast, reliable financing for real estate investors across 40 U.S. states. Founded in 2024 by Yaakov Pentelnik and Yisroel Pentelnik, AssetLift works with borrowers through direct lending or capital-partner execution depending on the file Ã¢â‚¬â€ helping borrowers navigate the most workable path to closing, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity.
 
 Loan programs include fix & flip financing up to 92.5% LTC with 100% of rehab costs covered, DSCR rental loans qualified on property cash flow (no W-2s or tax returns), bridge loans for transitional assets, and ground-up construction loans up to 90% LTC. Loan amounts range from $100,000 to $5,000,000. First-time investors are welcome. 24-hour quote turnaround. No prepayment penalties on short-term loans.
 ```
@@ -81,7 +81,7 @@ Loan programs include fix & flip financing up to 92.5% LTC with 100% of rehab co
 
 **Business description (paste into "Description" field):**
 ```
-AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 46 U.S. states. We work on fix & flip loans, DSCR rental loans, bridge loans, and ground-up construction financing up to 90% LTC on qualifying scenarios. Loans from $100,000 to $5,000,000. Closings in 5 business days on many files. Founded by Yaakov Pentelnik and Yisroel Pentelnik, AssetLift works with borrowers through direct lending or capital-partner execution depending on the file. 24-hour quote turnaround. First-time investors welcome.
+AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 40 U.S. states. We work on fix & flip loans, DSCR rental loans, bridge loans, and ground-up construction financing up to 90% LTC on qualifying scenarios. Loans from $100,000 to $5,000,000. Closings in 5 business days on many files. Founded by Yaakov Pentelnik and Yisroel Pentelnik, AssetLift works with borrowers through direct lending or capital-partner execution depending on the file. 24-hour quote turnaround. First-time investors welcome.
 ```
 
 **Opening date:** 2024
@@ -141,7 +141,7 @@ Looking for fast real estate funding? AssetLift Lending closes fix & flip loans 
 
 **Business description:**
 ```
-AssetLift Lending is a business-purpose financing platform serving real estate investors in 46 U.S. states. Fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and ground-up construction financing. Loans from $100K to $5M. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity. Financing may be provided directly or through lending partners depending on the transaction. Queens, NY headquarters. Apply at assetliftlending.com.
+AssetLift Lending is a business-purpose financing platform serving real estate investors in 40 U.S. states. Fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and ground-up construction financing. Loans from $100K to $5M. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity. Financing may be provided directly or through lending partners depending on the transaction. Queens, NY headquarters. Apply at assetliftlending.com.
 ```
 
 **Verification:** Phone or postcard. Can sometimes auto-verify from GBP.
@@ -171,7 +171,7 @@ AssetLift Lending is a business-purpose financing platform serving real estate i
 
 **Description:**
 ```
-Business-purpose financing platform for real estate investors. Fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and construction financing. Loans from $100K to $5M across 46 states. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity.
+Business-purpose financing platform for real estate investors. Fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and construction financing. Loans from $100K to $5M across 40 states. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity.
 ```
 
 **Action links to add:**
@@ -199,7 +199,7 @@ Business-purpose financing platform for real estate investors. Fix & flip loans 
 | Organization Name | AssetLift Lending |
 | Organization Type | Company |
 | Website | https://www.assetliftlending.com |
-| Short Description | Business-purpose financing platform for real estate investors. Fix & flip, DSCR rental, bridge & construction loans up to $5M across 46 states. |
+| Short Description | Business-purpose financing platform for real estate investors. Fix & flip, DSCR rental, bridge & construction loans up to $5M across 40 states. |
 | Full Description | (use Long Description from above) |
 | Founded Date | 2024 |
 | Headquarters | Queens, New York, United States |
@@ -258,7 +258,7 @@ Person 2:
 
 **About section (paste after page is created):**
 ```
-AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, providing fast, reliable financing for real estate investors across 46 U.S. states.
+AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, providing fast, reliable financing for real estate investors across 40 U.S. states.
 
 Founded in 2024 by Yaakov Pentelnik and Yisroel Pentelnik, AssetLift works with borrowers through direct lending or capital-partner execution depending on the file.
 
@@ -287,7 +287,7 @@ Hard Money Loans, Fix and Flip Loans, DSCR Loans, Bridge Loans, Construction Loa
 **Locations:** Queens, New York, United States
 
 **Logo:** Upload logo-new.jpg
-**Banner:** Create a simple banner with tagline "Business-Purpose Investor Financing | 46 States | Fast Closings on Many Files"
+**Banner:** Create a simple banner with tagline "Business-Purpose Investor Financing | 40 States | Fast Closings on Many Files"
 
 ---
 
@@ -314,7 +314,7 @@ Hard Money Loans, Fix and Flip Loans, DSCR Loans, Bridge Loans, Construction Loa
 
 **Company description:**
 ```
-AssetLift Lending is a business-purpose financing platform for real estate investors. We provide fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and ground-up construction financing across 46 U.S. states. Loans from $100K to $5M, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity. Financing may be provided directly or through lending partners depending on the transaction.
+AssetLift Lending is a business-purpose financing platform for real estate investors. We provide fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and ground-up construction financing across 40 U.S. states. Loans from $100K to $5M, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity. Financing may be provided directly or through lending partners depending on the transaction.
 ```
 
 **Verification:** Trustpilot verifies via email domain or website code snippet.
@@ -351,7 +351,7 @@ AssetLift Lending is a business-purpose financing platform for real estate inves
 
 **Business description:**
 ```
-AssetLift Lending is a business-purpose financing platform providing hard money loans for real estate investors across 46 U.S. states. Products include fix & flip loans, DSCR rental loans, bridge loans, and ground-up construction financing. Loans range from $100,000 to $5,000,000, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity. Execution path depends on the transaction and applicable lending channel.
+AssetLift Lending is a business-purpose financing platform providing hard money loans for real estate investors across 40 U.S. states. Products include fix & flip loans, DSCR rental loans, bridge loans, and ground-up construction financing. Loans range from $100,000 to $5,000,000, with many files closing in as fast as 5 business days subject to underwriting, valuation, title, and file complexity. Execution path depends on the transaction and applicable lending channel.
 ```
 
 **Products/Services list:**
@@ -385,13 +385,13 @@ Hard Money Loans
 | Website | https://www.assetliftlending.com |
 | Phone | (929) 639-2284 |
 | Location | Queens, New York |
-| Lending Areas | Nationwide (46 states) |
+| Lending Areas | Nationwide (40 states) |
 | Loan Types | Fix & Flip, DSCR, Bridge, Construction |
 | Loan Range | $100,000 - $5,000,000 |
 
 **Profile bio / About section:**
 ```
-AssetLift Lending is a business-purpose financing platform funding fix & flip, DSCR rental, bridge, and ground-up construction loans for real estate investors across 46 states. Financing may be provided directly or through lending partners depending on the transaction. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity, with up to 92.5% LTC on fix & flip and 100% of rehab costs financed.
+AssetLift Lending is a business-purpose financing platform funding fix & flip, DSCR rental, bridge, and ground-up construction loans for real estate investors across 40 states. Financing may be provided directly or through lending partners depending on the transaction. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity, with up to 92.5% LTC on fix & flip and 100% of rehab costs financed.
 
 Why work with us:
 - Execution may involve direct lending or partner-capital structures
@@ -424,7 +424,7 @@ Apply: assetliftlending.com/apply | Call: (929) 639-2284
 |---|---|
 | Company Name | AssetLift Lending |
 | Loan Types | Hard Money, Fix & Flip, Bridge, DSCR, Construction |
-| States | 46 states (all except AK, ND, SD, VT) |
+| States | 40 states (all except AK, AZ, CA, MN, NV, ND, OR, SD, UT, VT) |
 | Loan Range | $100,000 - $5,000,000 |
 | Max LTV/LTC | 92.5% LTC |
 | Closing Speed | As fast as 5 business days on many files |
@@ -433,7 +433,7 @@ Apply: assetliftlending.com/apply | Call: (929) 639-2284
 
 **Profile description:**
 ```
-AssetLift Lending is a business-purpose financing platform providing hard money financing for real estate investors across 46 U.S. states. We fund fix & flip loans up to 92.5% LTC with 100% rehab financing, DSCR rental loans qualified on cash flow, bridge loans, and ground-up construction loans up to 90% LTC. Execution path depends on the transaction and applicable lending channel. 5 business day closings. Loans from $100K to $5M.
+AssetLift Lending is a business-purpose financing platform providing hard money financing for real estate investors across 40 U.S. states. We fund fix & flip loans up to 92.5% LTC with 100% rehab financing, DSCR rental loans qualified on cash flow, bridge loans, and ground-up construction loans up to 90% LTC. Execution path depends on the transaction and applicable lending channel. 5 business day closings. Loans from $100K to $5M.
 ```
 
 ---
@@ -462,13 +462,13 @@ AssetLift Lending is a business-purpose financing platform providing hard money 
 | Address | Queens, New York |
 | Company Type | Business-Purpose Financing Platform |
 | Loan Types | Fix & Flip, Bridge, DSCR Rental, Ground-Up Construction |
-| Lending Geography | 46 states |
+| Lending Geography | 40 states |
 | Loan Range | $100,000 - $5,000,000 |
 | Year Founded | 2024 |
 
 **Company description for member directory:**
 ```
-AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 46 states. We fund fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and ground-up construction financing up to 90% LTC. Execution path depends on the transaction and applicable lending channel. 5 business day closings. Loans from $100,000 to $5,000,000. 24-hour quote turnaround.
+AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 40 states. We fund fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and ground-up construction financing up to 90% LTC. Execution path depends on the transaction and applicable lending channel. 5 business day closings. Loans from $100,000 to $5,000,000. 24-hour quote turnaround.
 ```
 
 **Post-setup action:** Display the AAPL member badge on your website. Attend AAPL conferences for networking with capital partners and borrowers.
@@ -490,7 +490,7 @@ AssetLift Lending is a business-purpose financing platform headquartered in Quee
 | Phone | (929) 639-2284 |
 | Email | info@assetliftlending.com |
 | Location | Queens, New York |
-| Lending Areas | Nationwide Ã¢â‚¬â€ 46 states |
+| Lending Areas | Nationwide Ã¢â‚¬â€ 40 states |
 | Loan Types | Hard Money, Fix & Flip, Bridge, DSCR, Construction |
 | Loan Range | $100,000 - $5,000,000 |
 | Max LTV | 92.5% LTC |
@@ -499,7 +499,7 @@ AssetLift Lending is a business-purpose financing platform headquartered in Quee
 
 **Description:**
 ```
-AssetLift Lending is a business-purpose financing platform funding real estate investors across 46 U.S. states. Fix & flip loans up to 92.5% LTC with 100% rehab financing. DSCR rental loans Ã¢â‚¬â€ no tax returns needed. Bridge loans and ground-up construction. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity. Loans from $100K to $5M. Financing may be provided directly or through lending partners depending on the transaction.
+AssetLift Lending is a business-purpose financing platform funding real estate investors across 40 U.S. states. Fix & flip loans up to 92.5% LTC with 100% rehab financing. DSCR rental loans Ã¢â‚¬â€ no tax returns needed. Bridge loans and ground-up construction. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity. Loans from $100K to $5M. Financing may be provided directly or through lending partners depending on the transaction.
 ```
 
 ---
@@ -521,12 +521,12 @@ AssetLift Lending is a business-purpose financing platform funding real estate i
 | Headquarters | Queens, New York |
 | Lender Type | Business-Purpose Financing Platform |
 | Loan Types | Hard Money, Fix & Flip, Bridge, DSCR, Construction |
-| States | All 46 states you lend in |
+| States | All 40 states you lend in |
 | Loan Range | $100,000 - $5,000,000 |
 
 **Description:**
 ```
-Business-purpose financing platform for real estate investors. Fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and construction financing. Nationwide coverage across 46 states. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity. Loans from $100K to $5M.
+Business-purpose financing platform for real estate investors. Fix & flip loans up to 92.5% LTC, DSCR rental loans, bridge loans, and construction financing. Nationwide coverage across 40 states. Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity. Loans from $100K to $5M.
 ```
 
 **Note:** Submit the listing for every major state you lend in. Prioritize: New York, Florida, Texas, California, Georgia, North Carolina, Ohio, Pennsylvania, New Jersey, Illinois.
@@ -560,7 +560,7 @@ Business-purpose financing platform for real estate investors. Fix & flip loans 
 
 **Business description:**
 ```
-AssetLift Lending is a business-purpose financing platform for real estate investors. We work on fix & flip, DSCR rental, bridge, and ground-up construction financing across 46 states. Closings in 5 business days on many files. Loans from $100,000 to $5,000,000. Financing may be provided directly or through lending partners depending on the transaction. Founded in Queens, New York. Call (929) 639-2284 or visit assetliftlending.com.
+AssetLift Lending is a business-purpose financing platform for real estate investors. We work on fix & flip, DSCR rental, bridge, and ground-up construction financing across 40 states. Closings in 5 business days on many files. Loans from $100,000 to $5,000,000. Financing may be provided directly or through lending partners depending on the transaction. Founded in Queens, New York. Call (929) 639-2284 or visit assetliftlending.com.
 ```
 
 **Specialties:**
@@ -591,7 +591,7 @@ We started AssetLift Lending because real estate investors deserve a lender that
 | Page Name | AssetLift Lending |
 | Category | Financial Service |
 | Additional categories | Mortgage Lender, Loan Service |
-| Bio/Short description | Business-purpose financing platform for real estate investors. Fix & flip, DSCR, bridge & construction loans. 46 states. Fast closings on many files. |
+| Bio/Short description | Business-purpose financing platform for real estate investors. Fix & flip, DSCR, bridge & construction loans. 40 states. Fast closings on many files. |
 | Website | https://www.assetliftlending.com |
 | Phone | (929) 639-2284 |
 | Email | info@assetliftlending.com |
@@ -600,7 +600,7 @@ We started AssetLift Lending because real estate investors deserve a lender that
 
 **About section (long description):**
 ```
-AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 46 U.S. states.
+AssetLift Lending is a business-purpose financing platform headquartered in Queens, New York, serving real estate investors across 40 U.S. states.
 
 We help borrowers navigate the most workable path to closing.
 
@@ -621,7 +621,7 @@ Call: (929) 639-2284
 **CTA Button:** "Apply Now" -> https://www.assetliftlending.com/apply
 
 **Profile photo:** Upload logo-new.jpg
-**Cover photo:** Create a cover with tagline "Business-Purpose Investor Financing | Fast Closings on Many Files | 46 States"
+**Cover photo:** Create a cover with tagline "Business-Purpose Investor Financing | Fast Closings on Many Files | 40 States"
 
 ---
 
