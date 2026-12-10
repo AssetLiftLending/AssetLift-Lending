@@ -1,3 +1,5 @@
+import { NON_LENDING_STATE_SLUGS } from './non-lending-states';
+
 export interface CityFAQ {
   question: string;
   answer: string;
@@ -34,7 +36,7 @@ export interface CityData {
   localChecks?: { heading: string; intro: string; checklist: string[]; sources: Array<{ label: string; href: string }> };
 }
 
-export const CITIES: CityData[] = [
+const ALL_CITIES: CityData[] = [
   // California (3 cities)
   {
     cityName: "Los Angeles",
@@ -2640,11 +2642,7 @@ export const CITIES: CityData[] = [
       },
       {
         question: "What hard money loan options are available in Boise?",
-        answer: "Fix-and-flip, bridge, DSCR, and ground-up construction loans are all available in Boise. The market's growth has attracted multiple hard money and private lenders. Loan terms are generally competitive with the broader western U.S. market.",
-      },
-      {
-        question: "Are DSCR loans viable in Boise?",
-        answer: "Yes, particularly for investors who purchased before the 2021-2022 price peak. Current rents in Boise and the surrounding Treasure Valley support DSCR ratios above 1.0 on most well-priced acquisitions, though lenders will scrutinize appraisals carefully.",
+        answer: "Fix-and-flip, bridge, and ground-up construction loans are available in Boise. The market's growth has attracted multiple hard money and private lenders. Loan terms are generally competitive with the broader western U.S. market.",
       },
     ],
   },
@@ -6077,3 +6075,7 @@ export const CITIES: CityData[] = [
     faqs: [{"question": "Can I get a hard money loan in Athens, GA?", "answer": "AssetLift reviews qualifying business-purpose fix-and-flip, bridge, DSCR rental, and construction loans for non-owner-occupied Athens-Clarke County properties. Strong files include the contract or target price, zoning, line-item scope, nearby comps, borrower experience, reserves, and a credible exit."}, {"question": "How many unrelated tenants can live in an Athens rental?", "answer": "An Athens-Clarke County resident guide (2018) says no more than two unrelated people may live in a dwelling in a single-family residential (RS) zone, and in some agricultural-residential areas within single-family neighborhoods. Confirm the property's zoning and the current rule with the Planning Department before underwriting rent by the room."}, {"question": "Can I run a short-term rental in Athens?", "answer": "Short-term rentals of under 31 days need an Athens-Clarke County permit. The home-occupation permit requires the owner or the owner's long-term tenant to live there; other STRs go through commercial plan review. Both need a business occupation tax certificate and must collect the local hotel-motel tax."}, {"question": "Does Athens have rent control or a rental registry?", "answer": "No. Georgia law (O.C.G.A. 44-7-19) bars local rent control on private rental property, and O.C.G.A. 36-74-30 bars local governments from requiring registration of residential rental property."}, {"question": "Does AssetLift finance owner-occupied homes in Athens?", "answer": "No. The programs described here are business-purpose financing for non-owner-occupied investment properties only."}, {"question": "Can I get a DSCR loan on an Athens rental property?", "answer": "Yes. AssetLift reviews DSCR rental loans for qualifying non-owner-occupied Athens-Clarke County rentals, including single-family homes and 2-4 unit properties. A DSCR loan is underwritten mainly on whether the property's rent covers the full monthly payment of principal, interest, property taxes, insurance, and any association dues, rather than on personal tax returns. In Athens, base the rent on the number of unrelated occupants the property's zoning allows, not on a per-bedroom student lease the zoning wouldn't permit. Send the lease or rent support from comparable nearby units, the parcel's actual tax bill, a current insurance quote (including flood insurance if the property is in a special flood hazard area), proof of reserves, and your entity documents. A home that still needs work is usually financed with a fix-and-flip or bridge loan first. A review is not approval."}, {"question": "How do I appeal an Athens rental's property tax assessment?", "answer": "Appeals of an Athens-Clarke County assessment notice must be made within 45 days of the notice date. If a call to the appraiser doesn't resolve it, file the appeal in writing with the Board of Tax Assessors. When you file, you pick one route: the County Board of Equalization (value, uniformity, taxability, or a denied exemption), arbitration on value only, or, for non-homestead real property valued over $500,000, a hearing officer on value or uniformity. Georgia generally assesses real property at 40% of its fair market value (O.C.G.A. 48-5-7), and homestead exemptions are available only to an owner who occupies the home as their legal residence (O.C.G.A. 48-5-40), so a bill that reflects the seller's homestead exemption can understate what a rental owner will pay. Property taxes are part of the full payment a DSCR loan has to cover, so size the loan on the non-homestead figure."}, {"question": "What must an Athens landlord disclose about flooding?", "answer": "Under O.C.G.A. 44-7-20, before a residential lease is signed the landlord or agent must tell the tenant in writing if any part of the living space the tenant will use exclusively has been damaged by flooding at least three times in the five years before the lease. A landlord who doesn't disclose can be liable for flood damage to the tenant's personal property during the lease. Before you buy an Athens rental, ask the seller for flood history and insurance claims and look up the parcel on FEMA's flood maps."}, {"question": "Will I pay Georgia's intangible recording tax on a short-term loan?", "answer": "Since July 1, 2025, Georgia's intangible recording tax applies only to long-term notes, meaning any part of the principal is due more than 62 months after the note date. Most short-term bridge and fix-and-flip loans fall outside it. A long-term loan such as a 30-year DSCR loan pays $1.50 per $500 of the note, capped at $25,000. Confirm the amount with your closing attorney."}],
   },
 ];
+
+// Drop states we do not lend in (see lib/data/non-lending-states.ts).
+export const CITIES: CityData[] = ALL_CITIES.filter((entry) => !NON_LENDING_STATE_SLUGS.has(entry.stateSlug));
+

@@ -14,7 +14,7 @@ import JsonLd from "@/components/JsonLd";
 export const metadata: Metadata = createMetadata({
   title: "Hard Money & Private Real Estate Lender | AssetLift Lending",
   description:
-    "Direct private lender for investors in 46 states: fix & flip, DSCR, bridge and construction loans funded with our capital partners. Call 929-639-2284.",
+    "Direct private lender for investors in 40 states: fix & flip, DSCR, bridge and construction loans funded with our capital partners. Call 929-639-2284.",
   path: "/",
   keywords: [
     "hard money lender",
@@ -53,7 +53,7 @@ export default function HomePage() {
     {
       question: "What states do you lend in?",
       answer:
-        "We provide financing in 46 states for qualifying real estate investment deals.",
+        "We provide financing in 40 states for qualifying real estate investment deals.",
     },
   ];
 

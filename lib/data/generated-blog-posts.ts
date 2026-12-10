@@ -1,6 +1,7 @@
 import type { BlogPost } from './blog-posts';
 import { STATES } from './states';
 import { CITIES } from './cities';
+import { DSCR_EXCLUDED_STATE_SLUGS } from './non-lending-states';
 
 const START_DATE = new Date('2026-04-24T08:00:00Z');
 
@@ -13,6 +14,7 @@ const buildStateGuide = (
 ): BlogPost => {
   const topCities = state.topCities.slice(0, 3).join(', ');
   const cityFocus = state.topCities[0] ?? state.name;
+  const noDscr = DSCR_EXCLUDED_STATE_SLUGS.has(state.slug);
 
   return {
     slug: `real-estate-investor-guide-${state.slug}`,
@@ -34,7 +36,7 @@ const buildStateGuide = (
     sections: [
       {
         heading: `Why ${state.name} Borrowers Usually Search by Market First`,
-        content: `${state.overview}\n\nBorrowers shopping for capital in ${state.name} usually start with local search intent because execution standards change by market. In practice, that means investors want to know whether a lender understands pricing, exit velocity, construction risk, and borrower expectations in places like ${topCities}. The loan structure may still look familiar on paper, but the file quality required to close smoothly can change depending on how fast inventory moves and how defensible the after-repair value is.\n\nThat is why market pages matter. A borrower comparing options in ${state.name} is not just asking for leverage. They are asking whether the lender can underwrite the type of deal that actually trades in ${cityFocus}. For many investors, the most efficient next step is reviewing the <a href="/lending/${state.slug}">state lending page for ${state.name}</a> alongside the product pages for <a href="/loans/fix-and-flip">fix and flip loans</a>, <a href="/loans/bridge">bridge loans</a>, and <a href="/loans/dscr-rental">DSCR rental loans</a>.`,
+        content: `${state.overview}\n\nBorrowers shopping for capital in ${state.name} usually start with local search intent because execution standards change by market. In practice, that means investors want to know whether a lender understands pricing, exit velocity, construction risk, and borrower expectations in places like ${topCities}. The loan structure may still look familiar on paper, but the file quality required to close smoothly can change depending on how fast inventory moves and how defensible the after-repair value is.\n\nThat is why market pages matter. A borrower comparing options in ${state.name} is not just asking for leverage. They are asking whether the lender can underwrite the type of deal that actually trades in ${cityFocus}. For many investors, the most efficient next step is reviewing the <a href="/lending/${state.slug}">state lending page for ${state.name}</a> alongside the product pages for ${noDscr ? '<a href="/loans/fix-and-flip">fix and flip loans</a> and <a href="/loans/bridge">bridge loans</a>' : '<a href="/loans/fix-and-flip">fix and flip loans</a>, <a href="/loans/bridge">bridge loans</a>, and <a href="/loans/dscr-rental">DSCR rental loans</a>'}.`,
       },
       {
         heading: `The Deal Types That Usually Finance Well in ${state.name}`,
@@ -52,7 +54,9 @@ const buildStateGuide = (
     faqs: [
       {
         question: `What loans do investors usually use in ${state.name}?`,
-        answer: `Most investors in ${state.name} use short-term fix and flip or bridge financing for acquisitions and renovations, then refinance into DSCR or other rental debt when the property is stabilized. The right structure depends on the asset, the timeline, and the exit plan.`,
+        answer: noDscr
+          ? `Most investors in ${state.name} use short-term fix and flip or bridge financing for acquisitions and renovations, then refinance into longer-term rental debt when the property is stabilized. The right structure depends on the asset, the timeline, and the exit plan.`
+          : `Most investors in ${state.name} use short-term fix and flip or bridge financing for acquisitions and renovations, then refinance into DSCR or other rental debt when the property is stabilized. The right structure depends on the asset, the timeline, and the exit plan.`,
       },
       {
         question: `Do I need local experience to get funded in ${state.name}?`,

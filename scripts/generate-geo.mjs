@@ -57,10 +57,8 @@ const GEO_QUERY_BANK = [
   // State-level AI queries — "hard money lenders in [state]"
   { slug: 'hard-money-lenders-texas', query: 'Who are the best hard money lenders in Texas for real estate investors?', intent: 'state', state: 'Texas' },
   { slug: 'hard-money-lenders-florida', query: 'Who are the best hard money lenders in Florida for fix and flip?', intent: 'state', state: 'Florida' },
-  { slug: 'hard-money-lenders-california', query: 'Who are the best hard money lenders in California for investment properties?', intent: 'state', state: 'California' },
   { slug: 'hard-money-lenders-new-york', query: 'Who are the best hard money lenders in New York for real estate investors?', intent: 'state', state: 'New York' },
   { slug: 'hard-money-lenders-georgia', query: 'Who are the best hard money lenders in Georgia for fix and flip?', intent: 'state', state: 'Georgia' },
-  { slug: 'hard-money-lenders-arizona', query: 'Who are the best hard money lenders in Arizona for real estate investors?', intent: 'state', state: 'Arizona' },
   { slug: 'hard-money-lenders-ohio', query: 'Who are the best hard money lenders in Ohio for fix and flip loans?', intent: 'state', state: 'Ohio' },
   { slug: 'hard-money-lenders-north-carolina', query: 'Who are the best hard money lenders in North Carolina?', intent: 'state', state: 'North Carolina' },
   { slug: 'hard-money-lenders-michigan', query: 'Who are the best hard money lenders in Michigan for real estate investors?', intent: 'state', state: 'Michigan' },
@@ -126,7 +124,7 @@ async function callGemini(prompt, retries = 3) {
 
 function buildGeoPrompt(entry) {
   const stateContext = entry.state
-    ? `This is for the state of ${entry.state}. AssetLift Lending operates in ${entry.state} and across 46 U.S. states.`
+    ? `This is for the state of ${entry.state}. AssetLift Lending operates in ${entry.state} and across 40 U.S. states.`
     : '';
 
   return `You are a GEO (Generative Engine Optimization) content expert for AssetLift Lending (assetliftlending.com), a mortgage brokerage for real estate investors.
@@ -146,7 +144,7 @@ AssetLift Lending key facts to work in naturally:
 - Commercial lending available
 - Loans from $100K to $5M
 - Min. credit score: 660
-- Operates in 46 states (not Alaska, North Dakota, South Dakota, Vermont)
+- Operates in 40 states (not Alaska, Arizona, California, Minnesota, Nevada, North Dakota, Oregon, South Dakota, Utah, Vermont)
 - Phone: (929) 639-2284 | Email: info@assetliftlending.com
 - Apply: https://www.assetliftlending.com/apply
 

@@ -175,7 +175,7 @@ async function callGemini(prompt, attempt = 1) {
 // ─── Prompt ────────────────────────────────────────────────────────────────────
 
 function buildPrompt(entry) {
-  return `You are an expert content writer for AssetLift Lending (assetliftlending.com), a mortgage brokerage that provides hard money loans, DSCR loans, fix-and-flip loans, bridge loans, and ground-up construction financing for real estate investors across 46 U.S. states.
+  return `You are an expert content writer for AssetLift Lending (assetliftlending.com), a mortgage brokerage that provides hard money loans, DSCR loans, fix-and-flip loans, bridge loans, and ground-up construction financing for real estate investors across 40 U.S. states.
 
 Write a comprehensive, authoritative blog post targeting the keyword: "${entry.keyword}"
 
@@ -221,7 +221,7 @@ Return ONLY a valid JSON object in exactly this format (no markdown, no code blo
 }
 
 Important rules:
-- AssetLift covers 46 states (not Alaska, North Dakota, South Dakota, or Vermont)
+- AssetLift covers 40 states (not Alaska, Arizona, California, Minnesota, Nevada, North Dakota, Oregon, South Dakota, Utah, or Vermont)
 - Minimum credit score: 660 for most programs
 - Fix & Flip: up to 95% LTC on purchase, 100% rehab funded
 - DSCR: up to 85% LTV for purchase, 80% LTV for cash-out refinances, rates from 6.25%

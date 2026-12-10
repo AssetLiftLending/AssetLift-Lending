@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button';
 export const metadata: Metadata = createMetadata({
   title: 'AssetLift Lending Team | Private Lending Leadership',
   description:
-    'Meet the AssetLift Lending team behind our direct private lending for fix and flip, DSCR, bridge, and construction financing across 46 states.',
+    'Meet the AssetLift Lending team behind our direct private lending for fix and flip, DSCR, bridge, and construction financing across 40 states.',
   path: '/team',
   noIndex: true,
 });
@@ -30,7 +30,7 @@ const teamMembers = [
 ];
 
 const companyStats = [
-  { icon: MapPin, label: 'Lending in 46 states', detail: 'Nationwide coverage' },
+  { icon: MapPin, label: 'Lending in 40 states', detail: 'Nationwide coverage' },
   { icon: DollarSign, label: 'Loans up to $5MM', detail: 'Flexible capital' },
   { icon: Clock, label: 'Fast closings on many files', detail: '5 business days for many straightforward files' },
   { icon: Building2, label: 'Response within 24 hours', detail: 'Usually within a few hours' },
@@ -43,7 +43,7 @@ export default function TeamPage() {
     name: 'AssetLift Lending',
     url: 'https://www.assetliftlending.com',
     description:
-      'Direct private lending for investors nationwide — fix and flip, DSCR, bridge, and construction loans in 46 states.',
+      'Direct private lending for investors nationwide — fix and flip, DSCR, bridge, and construction loans in 40 states.',
     telephone: '+1-929-639-2284',
     email: 'info@assetliftlending.com',
     address: {
@@ -129,7 +129,7 @@ export default function TeamPage() {
             <div className="bg-secondary/20 border border-border rounded-2xl p-6 md:p-8">
               <h2 className="text-3xl font-bold mb-5">Our Approach to Lending</h2>
               <p className="text-muted-foreground leading-relaxed mb-6 max-w-3xl">
-                Private lending for real estate investors in 46 states. Fast closings, direct communication, funded with our capital partners. What
+                Private lending for real estate investors in 40 states. Fast closings, direct communication, funded with our capital partners. What
                 matters to borrowers is clear communication, realistic terms, and a team that stays
                 accountable from inquiry through closing.
               </p>

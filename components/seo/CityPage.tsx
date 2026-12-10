@@ -11,6 +11,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import type { CityData } from '@/lib/data/cities';
+import { DSCR_EXCLUDED_STATE_SLUGS } from '@/lib/data/non-lending-states';
 
 interface CityPageProps {
   city: CityData;
@@ -288,7 +289,10 @@ export default function CityPage({ city, nearby = [] }: CityPageProps) {
               <p className="text-lg text-foreground max-w-2xl mb-4">{city.answerFirst}</p>
             )}
             <p className="text-lg text-muted-foreground max-w-2xl mb-8">
-              {city.heroDescription ?? `Fast, flexible real estate investment financing for ${city.cityName} investors. Fix & flip, bridge, DSCR rental, and construction loans with responses within 24 hours and closings in as fast as 5 days.`}
+              {city.heroDescription ??
+                (DSCR_EXCLUDED_STATE_SLUGS.has(city.stateSlug)
+                  ? `Fast, flexible real estate investment financing for ${city.cityName} investors. Fix & flip, bridge, and construction loans with responses within 24 hours and closings in as fast as 5 days.`
+                  : `Fast, flexible real estate investment financing for ${city.cityName} investors. Fix & flip, bridge, DSCR rental, and construction loans with responses within 24 hours and closings in as fast as 5 days.`)}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-6 glow-primary">
@@ -431,7 +435,9 @@ export default function CityPage({ city, nearby = [] }: CityPageProps) {
                 '$50K+ loan requests',
                 '660+ credit preferred',
                 'Non-owner-occupied property',
-                'Fix and flip, bridge, DSCR, or construction exit',
+                DSCR_EXCLUDED_STATE_SLUGS.has(city.stateSlug)
+                  ? 'Fix and flip, bridge, or construction exit'
+                  : 'Fix and flip, bridge, DSCR, or construction exit',
               ].map((item) => (
                 <div key={item} className="rounded-xl border border-border bg-card p-5">
                   <p className="font-semibold">{item}</p>
@@ -502,7 +508,9 @@ export default function CityPage({ city, nearby = [] }: CityPageProps) {
                   { label: 'Experienced Flipper Loan File Checklist', href: '/blog/how-experienced-flippers-package-deals-for-fast-approval' },
                   { label: 'How to Compare Hard Money Term Sheets', href: '/blog/how-to-compare-hard-money-term-sheets' },
                   { label: 'What Lenders Look For in Scope of Work', href: '/blog/what-lenders-look-for-in-scope-of-work' },
-                ].map((resource) => (
+                ]
+                  .filter((resource) => !(DSCR_EXCLUDED_STATE_SLUGS.has(city.stateSlug) && resource.href === '/loans/dscr-rental'))
+                  .map((resource) => (
                   <Link
                     key={resource.href}
                     href={resource.href}
@@ -638,7 +646,9 @@ export default function CityPage({ city, nearby = [] }: CityPageProps) {
               { title: 'Ground-Up Construction', desc: 'Project-specific terms; confirm eligible costs, leverage, equity, draw procedures, rate, and term in writing.', href: '/loans/ground-up-construction' },
               { title: 'DSCR Rental Loans', desc: 'Up to 85% LTV. 30-year fixed rate. No income verification.', href: '/loans/dscr-rental' },
               { title: 'Bridge Loans', desc: 'Up to 80% LTV. Close in as fast as 5 days. Flexible exit strategies.', href: '/loans/bridge' },
-            ]).map((program, i) => (
+            ])
+              .filter((program) => !(DSCR_EXCLUDED_STATE_SLUGS.has(city.stateSlug) && program.href === '/loans/dscr-rental'))
+              .map((program, i) => (
               <Link
                 key={i}
                 href={program.href}

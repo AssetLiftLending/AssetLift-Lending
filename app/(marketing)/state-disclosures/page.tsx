@@ -3,6 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import { createMetadata } from '@/lib/metadata';
 import { STATES } from '@/lib/data/states';
+import { NON_LENDING_STATES } from '@/lib/data/non-lending-states';
 
 export const metadata: Metadata = createMetadata({
   title: 'State Disclosures | AssetLift Lending',
@@ -11,14 +12,16 @@ export const metadata: Metadata = createMetadata({
   path: '/state-disclosures',
 });
 
-const UNSERVED_STATES = new Set(['AK', 'ND', 'SD', 'VT']);
+const UNSERVED_STATES = new Set(NON_LENDING_STATES.map((state) => state.abbreviation));
 
-const EXCLUDED_STATE_ROWS = [
-  { name: 'Alaska', abbreviation: 'AK', slug: 'alaska' },
-  { name: 'North Dakota', abbreviation: 'ND', slug: 'north-dakota' },
-  { name: 'South Dakota', abbreviation: 'SD', slug: 'south-dakota' },
-  { name: 'Vermont', abbreviation: 'VT', slug: 'vermont' },
-];
+const EXCLUDED_STATE_ROWS = NON_LENDING_STATES;
+
+// Program limits for a marketed state, shown in place of the general borrower-scope note.
+// Idaho stays a marketed state with these program limits: fix-and-flip lending to
+// LLC borrowers; DSCR loans on 1-4 family rentals are not offered.
+const STATE_SCOPE_NOTES: Record<string, string> = {
+  ID: 'Business-purpose fix-and-flip financing for non-owner-occupied investment properties, to borrowers that are limited liability companies (LLCs) only. DSCR rental loans on 1-4 family properties are not offered in Idaho.',
+};
 
 const STATE_ROWS = [
   ...STATES,
@@ -121,8 +124,12 @@ export default function StateDisclosuresPage() {
                           : 'Not currently marketed as an active coverage state'}
                       </td>
                       <td className="px-4 py-4 text-muted-foreground">
-                        Business-purpose financing for non-owner-occupied investment properties
-                        only.
+                        {STATE_SCOPE_NOTES[state.abbreviation] ?? (
+                          <>
+                            Business-purpose financing for non-owner-occupied investment properties
+                            only.
+                          </>
+                        )}
                       </td>
                       <td className="px-4 py-4 text-muted-foreground">
                         Funding channel may vary by transaction, program, and borrower profile.
