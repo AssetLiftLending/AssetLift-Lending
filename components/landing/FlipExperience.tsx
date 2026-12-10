@@ -109,6 +109,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
       if (!wrap) return;
       const s = -wrap.getBoundingClientRect().top;
       const next = chapterFor(Math.max(0, s));
+      if (Math.abs(next - cRef.current) < 0.0005 && next !== 0 && next !== N - 1) return;
       cRef.current = next;
       setC(next);
       sceneRef.current?.setProgress(next / (N - 1));
@@ -161,9 +162,22 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
     };
   }, []);
 
+  // While the walk is off screen, stop drawing the scene and pinning the card.
+  const [onScreen, setOnScreen] = useState(true);
+  useEffect(() => {
+    const wrap = wrapRef.current;
+    if (!wrap || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(([e]) => setOnScreen(e.isIntersecting), { rootMargin: '200px 0px' });
+    io.observe(wrap);
+    return () => io.disconnect();
+  }, []);
+  useEffect(() => {
+    sceneRef.current?.setActive(onScreen);
+  }, [onScreen, ready]);
+
   // Keep the floating card pinned to the house.
   useEffect(() => {
-    if (!ready) return;
+    if (!ready || !onScreen) return;
     let raf = 0;
     const tick = () => {
       raf = requestAnimationFrame(tick);
@@ -178,7 +192,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [ready]);
+  }, [ready, onScreen]);
 
   // Drag to explore (mouse only, so touch scrolling still works).
   const drag = useRef<{ x: number; y: number } | null>(null);

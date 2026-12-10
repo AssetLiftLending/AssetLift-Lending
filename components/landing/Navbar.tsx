@@ -124,7 +124,7 @@ const Navbar = () => {
             </div>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-5">
+          <nav className="hidden lg:flex items-center gap-5">
             <DropdownMenu
               label="Programs"
               items={PROGRAMS}
@@ -183,7 +183,7 @@ const Navbar = () => {
             </Button>
           </nav>
 
-          <div className="md:hidden flex items-center gap-2">
+          <div className="lg:hidden flex items-center gap-2">
             <ThemeToggle />
             <button
               className="rounded-full border border-border bg-background/75 p-2.5 backdrop-blur-sm"
@@ -201,7 +201,7 @@ const Navbar = () => {
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
           <motion.div
-            className="md:hidden border-t border-border bg-background/95 py-4 backdrop-blur-xl max-h-[calc(100svh-4rem)] overflow-y-auto"
+            className="lg:hidden border-t border-border bg-background/95 py-4 backdrop-blur-xl max-h-[calc(100svh-4rem)] overflow-y-auto"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}

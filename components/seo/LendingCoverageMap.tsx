@@ -14,14 +14,19 @@ interface LendingCoverageMapProps {
   compact?: boolean;
 }
 
-const stateByName = new Map(STATES.map((state) => [state.name, state]));
+// Outside the owner's approved 40-state footprint (Dec 7, 2026): not shown on the
+// coverage map or in its state list. Their standalone state pages are unchanged here.
+const EXCLUDED_FROM_FOOTPRINT = new Set(['AZ', 'CA', 'MN', 'NV', 'OR', 'UT']);
+const FOOTPRINT_STATES = STATES.filter((state) => !EXCLUDED_FROM_FOOTPRINT.has(state.abbreviation));
+
+const stateByName = new Map(FOOTPRINT_STATES.map((state) => [state.name, state]));
 const pathGenerator = geoPath();
 
 export default function LendingCoverageMap({ compact = false }: LendingCoverageMapProps) {
   const router = useRouter();
   const [hoveredSlug, setHoveredSlug] = useState<string | null>(null);
 
-  const supportedStates = useMemo(() => [...STATES].sort((a, b) => a.abbreviation.localeCompare(b.abbreviation)), []);
+  const supportedStates = useMemo(() => [...FOOTPRINT_STATES].sort((a, b) => a.abbreviation.localeCompare(b.abbreviation)), []);
 
   const mapFeatures = useMemo(() => {
     const collection = feature(atlas as never, (atlas as any).objects.states) as any;
@@ -88,7 +93,7 @@ export default function LendingCoverageMap({ compact = false }: LendingCoverageM
         <div className="flex flex-col justify-between bg-card p-6 md:p-8">
           <div>
             <h3 className="text-2xl md:text-3xl font-bold tracking-tight mb-3">
-              Lending Across 46 States
+              Lending Across {supportedStates.length} States
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Hover over a state to preview coverage, then click through for local lending
