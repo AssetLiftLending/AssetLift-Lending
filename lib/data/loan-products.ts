@@ -777,6 +777,36 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
         answer:
           "Yes. Partner buyouts are a common use case for bridge loans. If you co-own a property and need to purchase your partner's equity share, a bridge loan can provide the capital to complete the buyout immediately. You then refinance the property into a long-term loan under your sole ownership (or your entity's ownership) and repay the bridge. This is often faster and simpler than trying to arrange a conventional cash-out refinance to fund the buyout.",
       },
+      {
+        question: "How do bridge loans for real estate investors work?",
+        answer:
+          "A bridge loan is short-term, interest-only financing secured by an investment property. The lender sizes the loan mainly on the property's current value and your exit plan, you pay interest monthly while you hold it, and the full balance is repaid in one payment when you sell the property or refinance into long-term financing. Investors use it when a deal has to close before permanent financing can be arranged, or when a property does not yet qualify for a long-term loan because it is vacant, being leased up, or in transition.",
+      },
+      {
+        question: "What is the difference between a bridge loan, a hard money loan, and a fix and flip loan?",
+        answer:
+          "The terms overlap. Hard money describes asset-based, short-term lending in general. A bridge loan usually finances a property in roughly its current condition and is sized on as-is value, with little or no renovation budget. A fix and flip loan adds a rehab budget released in draws and is sized partly on after-repair value. If the plan involves meaningful renovation, a fix and flip or construction loan is usually the better fit; if the property is close to usable and the issue is timing, a bridge loan is.",
+      },
+      {
+        question: "What does a bridge loan cost beyond the interest rate?",
+        answer:
+          "Budget for origination points, lender fees, an appraisal or valuation, title insurance, recording costs, and any extension fee if the loan runs past maturity. Example only, with hypothetical terms that are not an AssetLift quote: a $400,000 interest-only loan at 11% costs about $3,667 per month, or $22,000 over six months; two origination points add $8,000, for roughly $30,000 in financing cost before third-party fees. Weigh that against what the deal earns or saves by closing on time.",
+      },
+      {
+        question: "How do I refinance out of a bridge loan into a DSCR loan?",
+        answer:
+          "Once the property is leased and stabilized, a DSCR rental loan can pay off the bridge if the rent covers the new monthly payment (principal, interest, taxes, insurance, and HOA dues) at the ratio the DSCR lender requires and the appraisal supports the new loan amount. Some long-term lenders also have seasoning requirements before they will refinance based on a new appraised value. Run the DSCR math before you take the bridge loan so the exit is realistic from day one.",
+      },
+      {
+        question: "When should a real estate investor avoid a bridge loan?",
+        answer:
+          "A bridge loan is the wrong tool when there is no realistic way to repay it within the term, when the property has thin equity, when cheaper long-term financing can close in time to meet the deadline, or when the property needs a heavy renovation that a rehab loan with draws would fund better. Because the full balance comes due at maturity, the exit plan matters more than the rate.",
+      },
+      {
+        question: "What are the alternatives to a bridge loan for investors?",
+        answer:
+          "Depending on the situation, alternatives include a cash-out refinance or DSCR loan on a property you already own, a fix and flip loan for a renovation project, a construction loan for ground-up work, a line of credit secured by other assets, seller financing, or bringing in a partner's equity. Each trades speed, cost, and qualification requirements differently, so compare them against your timeline and exit.",
+      },
     ],
   },
 ];
