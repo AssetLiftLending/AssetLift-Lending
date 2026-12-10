@@ -55,6 +55,7 @@ const RELATED_GUIDES: Record<
     { label: 'Fix & Flip Loans in Dallas, TX', href: '/lending/texas/dallas' },
     { label: 'Fix & Flip Loans in Savannah, GA', href: '/lending/georgia/savannah' },
     { label: 'Fix & Flip Loans in Augusta, GA', href: '/lending/georgia/augusta-richmond-county' },
+    { label: 'Fix & Flip Loans in Macon-Bibb County, GA', href: '/lending/georgia/macon-bibb-county' },
     { label: 'View all loan programs', href: '/loans' },
   ],
   'dscr-rental': [
