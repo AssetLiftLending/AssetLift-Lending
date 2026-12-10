@@ -12,6 +12,7 @@ import {
 } from '@/lib/data/tri-state-program-pages';
 import TriStateProgramPage from '@/components/seo/TriStateProgramPage';
 import { shouldIndexCity } from '@/lib/seo/routing-policy';
+import { getPrimaryLinksForCityPage } from '@/lib/seo/cluster-primary-links';
 
 interface Props {
   params: Promise<{ state: string; city: string }>;
@@ -166,6 +167,7 @@ export default async function CityLendingPage({ params }: Props) {
       </div>
       <CityPage
         city={city}
+        primaryLinks={getPrimaryLinksForCityPage(city.stateSlug, city.citySlug)}
         nearby={CITIES.filter(
           (c) =>
             c.stateSlug === city.stateSlug &&
