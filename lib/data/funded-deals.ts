@@ -21,7 +21,8 @@ export type FundedLoanType =
   | 'DSCR Cash-Out Refinance'
   | 'Hard Money'
   | 'Bridge'
-  | 'Ground-Up Construction';
+  | 'Ground-Up Construction'
+  | 'Investment Property Loan';
 
 export type FundedPurpose = 'Purchase' | 'Cash-Out Refinance' | 'Rate & Term Refinance';
 
@@ -142,6 +143,39 @@ export const FUNDED_DEALS: FundedDeal[] = [
     amount: 318500,
     fundedMonth: '2026-08',
     alt: 'Single-family home in Piscataway, New Jersey financed with a fix and flip purchase loan',
+  },
+  {
+    id: 'oklahoma-city-ok-purchase',
+    city: 'Oklahoma City',
+    stateAbbr: 'OK',
+    stateSlug: 'oklahoma',
+    loanType: 'Investment Property Loan',
+    purpose: 'Purchase',
+    propertyType: 'Single-family',
+    amount: 107000,
+    alt: 'Single-family investment property in Oklahoma City, Oklahoma financed with a purchase loan',
+  },
+  {
+    id: 'st-marys-ga-dscr-cash-out',
+    city: 'St. Marys',
+    stateAbbr: 'GA',
+    stateSlug: 'georgia',
+    loanType: 'DSCR Cash-Out Refinance',
+    purpose: 'Cash-Out Refinance',
+    propertyType: 'Duplex',
+    amount: 285000,
+    alt: 'Duplex rental in St. Marys, Georgia financed with a DSCR cash-out refinance',
+  },
+  {
+    id: 'kingsland-ga-dscr',
+    city: 'Kingsland',
+    stateAbbr: 'GA',
+    stateSlug: 'georgia',
+    loanType: 'DSCR Rental',
+    purpose: 'Purchase',
+    propertyType: 'Single-family',
+    amount: 240000,
+    alt: 'Single-family rental in Kingsland, Georgia financed with a DSCR rental loan',
   },
 ];
 
