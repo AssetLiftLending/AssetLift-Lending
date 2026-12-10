@@ -14,6 +14,7 @@ import {
 import { CITIES } from '@/lib/data/cities';
 import { shouldIndexCity } from '@/lib/seo/routing-policy';
 import { STATES, type StateData } from '@/lib/data/states';
+import { isExcludedStateSlug } from '@/lib/data/footprint';
 
 interface LocationPageProps {
   state: StateData;
@@ -111,7 +112,8 @@ export default function LocationPage({ state }: LocationPageProps) {
     (a, b) =>
       Number(shouldIndexCity(b.stateSlug, b.citySlug)) - Number(shouldIndexCity(a.stateSlug, a.citySlug)),
   );
-  const nearbyStates = STATES.filter((entry) => entry.slug !== state.slug).slice(0, 8);
+  // Only states inside the 40-state footprint are offered as other markets.
+  const nearbyStates = STATES.filter((entry) => entry.slug !== state.slug && !isExcludedStateSlug(entry.slug)).slice(0, 8);
   const stateGuidance = PRIORITY_STATE_GUIDANCE[state.slug];
 
   const hub = TRI_STATE_HUB_CONTENT[state.slug];

@@ -12,7 +12,7 @@
 - [ ] Sign in with your Google account
 - [ ] Business name: **AssetLift Lending**
 - [ ] Category: **Hard Money Lender** (also add: Financial Planner, Loan Agency, Mortgage Lender)
-- [ ] Address: Queens, NY (or set as service-area business covering 46 states)
+- [ ] Address: Queens, NY (or set as service-area business covering 40 states)
 - [ ] Phone: (929) 639-2284
 - [ ] Website: https://www.assetliftlending.com
 - [ ] Hours: Mon-Fri 9:00 AM - 6:00 PM
@@ -132,7 +132,7 @@
   - Bankrate.com
   - Investopedia.com
   - FortuneBuilders.com
-- [ ] **Template:** "Hi [Editor], I'm reaching out from AssetLift Lending. We're a direct private lender offering fix & flip loans up to 92.5% LTC with 7-day closings across 46 states. We'd love to be considered for your [article name]. Happy to provide any details needed."
+- [ ] **Template:** "Hi [Editor], I'm reaching out from AssetLift Lending. We're a direct private lender offering fix & flip loans up to 92.5% LTC with 7-day closings across 40 states. We'd love to be considered for your [article name]. Happy to provide any details needed."
 - [ ] **WHY:** These listicles dominate page 1 of Google for every hard money keyword
 
 ### 19. Monitor AI Search Results
@@ -146,7 +146,7 @@
 
 These are being built right now and will be deployed to your site:
 
-- [x] Homepage hero stats upgraded (4 stats: $5M+, 92.5%, 7-Day, 46 States)
+- [x] Homepage hero stats upgraded (4 stats: $5M+, 92.5%, 7-Day, 40 States)
 - [x] llms.txt rewritten for AI search optimization
 - [x] llms-full.txt — 3,000-word AI-citation-optimized reference
 - [ ] Comparison pages: AssetLift vs Kiavi, vs Lima One, vs RCN Capital
