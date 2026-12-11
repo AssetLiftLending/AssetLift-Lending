@@ -99,6 +99,7 @@ const RELATED_GUIDES: Record<
     { label: 'Bridge Loans in Dallas, TX', href: '/lending/texas/dallas' },
     { label: 'Bridge Loans in Austin, TX', href: '/lending/texas/austin' },
     { label: 'Bridge Loans in Atlanta, GA', href: '/lending/georgia/atlanta' },
+    { label: 'Bridge Loans in Augusta, GA', href: '/lending/georgia/augusta-richmond-county' },
     { label: 'View all loan programs', href: '/loans' },
   ],
   'ground-up-construction': [
