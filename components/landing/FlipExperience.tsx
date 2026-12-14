@@ -323,9 +323,12 @@ export default function FlipExperience({ hero, walk = 'home', afterHero }: { her
           {ui.scroll}
         </button>
       </div>
-      {/* Optional page section between the hero and the walk, on the page's own theme and background. */}
+      {/* Optional page section between the hero and the walk, on the page's own theme and background.
+          The background is 99% opaque on purpose: a fully opaque layer over most of the canvas lets
+          Chrome treat the canvas as hidden and skip presenting it, which left the stage blank as this
+          section scrolled away. At 99% the difference is invisible. */}
       {afterHero && (
-        <div ref={introRef} className="relative z-10 bg-background text-foreground">
+        <div ref={introRef} className="relative z-10 text-foreground" style={{ backgroundColor: 'hsl(var(--background) / 0.99)' }}>
           {afterHero}
         </div>
       )}
