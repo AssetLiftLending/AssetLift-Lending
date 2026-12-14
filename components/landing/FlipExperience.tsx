@@ -70,13 +70,20 @@ function Counters({ c, chapters, rental }: { c: number; chapters: Chapter[]; ren
   );
 }
 
-export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNode; walk?: WalkName }) {
+/**
+ * `afterHero` (optional) is a regular page section shown right after the hero
+ * and before the walk starts. It scrolls over the pinned stage on its own
+ * background; the opening shot holds still behind it and the fly-in plays as
+ * it scrolls away. Without it, the walk behaves exactly as before.
+ */
+export default function FlipExperience({ hero, walk = 'home', afterHero }: { hero: ReactNode; walk?: WalkName; afterHero?: ReactNode }) {
   const CHAPTERS = WALKS[walk];
   const N = CHAPTERS.length;
   const rental = walk === 'rental';
   const ui = rental ? UI.rental : UI.flip;
   const wrapRef = useRef<HTMLDivElement>(null);
   const heroRef = useRef<HTMLDivElement>(null);
+  const introRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
   const sceneRef = useRef<FlipSceneHandle | null>(null);
@@ -98,8 +105,18 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
   /** Chapter position for a scroll offset: the hero scrolls away as 0..1, then one screen per chapter. */
   const chapterFor = useCallback((s: number) => {
     const heroH = heroRef.current?.offsetHeight ?? window.innerHeight;
-    if (s < heroH) return s / heroH;
-    return clamp(1 + (s - heroH) / window.innerHeight, 0, N - 1);
+    const introH = introRef.current?.offsetHeight ?? 0;
+    if (!introH) {
+      if (s < heroH) return s / heroH;
+      return clamp(1 + (s - heroH) / window.innerHeight, 0, N - 1);
+    }
+    // With a section after the hero: hold the opening shot until that section
+    // starts to scroll away, then fly in while it uncovers the stage.
+    const end = heroH + introH;
+    const start = Math.max(0, end - window.innerHeight);
+    if (s < start) return 0;
+    if (s < end) return (s - start) / (end - start);
+    return clamp(1 + (s - end) / window.innerHeight, 0, N - 1);
   }, [N]);
 
   const scrollForChapter = useCallback((k: number) => {
@@ -107,6 +124,8 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
     if (!wrap) return 0;
     const top = wrap.getBoundingClientRect().top + window.scrollY;
     const heroH = heroRef.current?.offsetHeight ?? window.innerHeight;
+    const introH = introRef.current?.offsetHeight ?? 0;
+    if (introH) return top + (k <= 0 ? 0 : heroH + introH + (k - 1) * window.innerHeight);
     return top + (k <= 1 ? k * heroH : heroH + (k - 1) * window.innerHeight);
   }, []);
 
@@ -120,6 +139,10 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
     return () => ro.disconnect();
   }, []);
 
+  // True while the section after the hero fills the whole screen, so the
+  // stage underneath can stop drawing.
+  const [covered, setCovered] = useState(false);
+
   // Scroll drives the chapter.
   useEffect(() => {
     let frame = 0;
@@ -127,6 +150,11 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
       frame = 0;
       const wrap = wrapRef.current;
       if (!wrap) return;
+      const intro = introRef.current;
+      if (intro) {
+        const r = intro.getBoundingClientRect();
+        setCovered(r.height > 0 && r.top <= 0 && r.bottom >= window.innerHeight);
+      }
       const s = -wrap.getBoundingClientRect().top;
       const next = chapterFor(Math.max(0, s));
       if (Math.abs(next - cRef.current) < 0.0005 && next !== 0 && next !== N - 1) return;
@@ -192,12 +220,12 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
     return () => io.disconnect();
   }, []);
   useEffect(() => {
-    sceneRef.current?.setActive(onScreen);
-  }, [onScreen, ready]);
+    sceneRef.current?.setActive(onScreen && !covered);
+  }, [onScreen, covered, ready]);
 
   // Keep the floating card pinned to the house.
   useEffect(() => {
-    if (!ready || !onScreen) return;
+    if (!ready || !onScreen || covered) return;
     let raf = 0;
     const tick = () => {
       raf = requestAnimationFrame(tick);
@@ -212,7 +240,7 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [ready, onScreen]);
+  }, [ready, onScreen, covered]);
 
   // Drag to explore (mouse only, so touch scrolling still works).
   const drag = useRef<{ x: number; y: number } | null>(null);
@@ -277,11 +305,11 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
     <div
       ref={wrapRef}
       data-flip3d={ready ? 'on' : 'off'}
-      className="dark relative bg-night text-foreground"
-      style={{ height: `calc(var(--flip-hero, 100svh) + ${N - 1} * 100svh)` }}
+      className={afterHero ? 'relative bg-night' : 'dark relative bg-night text-foreground'}
+      style={afterHero ? undefined : { height: `calc(var(--flip-hero, 100svh) + ${N - 1} * 100svh)` }}
     >
       {/* The hero scrolls over the opening shot. It comes first in the page so its H1 leads. */}
-      <div ref={heroRef} className="relative z-10">
+      <div ref={heroRef} className={afterHero ? 'dark relative z-10 text-foreground' : 'relative z-10'}>
         {hero}
         {/* Scroll hint at the foot of the hero. */}
         <button
@@ -295,12 +323,20 @@ export default function FlipExperience({ hero, walk = 'home' }: { hero: ReactNod
           {ui.scroll}
         </button>
       </div>
+      {/* Optional page section between the hero and the walk, on the page's own theme and background. */}
+      {afterHero && (
+        <div ref={introRef} className="relative z-10 bg-background text-foreground">
+          {afterHero}
+        </div>
+      )}
       <span id={rental ? 'walk-the-rental' : 'walk-the-flip'} className="sr-only">
         {ui.name}
       </span>
+      {/* With a section after the hero, the walk's length is a plain spacer, so the page height is right before any script runs. */}
+      {afterHero && <div aria-hidden="true" style={{ height: `calc(${N - 1} * 100svh)` }} />}
 
       {/* The stage: pinned for the whole walk, under the hero. */}
-      <div className="absolute inset-0 z-0">
+      <div className={afterHero ? 'dark absolute inset-0 z-0 text-foreground' : 'absolute inset-0 z-0'}>
       <div
         className="sticky top-0 h-[100svh] select-none overflow-hidden"
         onPointerDown={onPointerDown}

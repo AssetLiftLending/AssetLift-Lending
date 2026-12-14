@@ -159,7 +159,7 @@ export default function HomePage() {
       <JsonLd data={schema} />
       <JsonLd data={faqSchema} />
       <main>
-        <FlipExperience hero={<Hero />} />
+        <FlipExperience hero={<Hero />} afterHero={<LoanPrograms />} />
         <section className="border-y border-border bg-secondary/25 py-12">
           <div className="container grid gap-6 px-4 md:grid-cols-3 md:px-6">
             <div>
@@ -177,7 +177,6 @@ export default function HomePage() {
             </p>
           </div>
         </section>
-        <LoanPrograms />
         <RecentlyFunded />
         <WhyAssetLift />
         <HowItWorks />
