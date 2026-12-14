@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
+import { ArrowDown, ArrowRight, X } from 'lucide-react';
 import { BUILD_CHAPTERS } from '@/lib/construct3d/script';
 import { EXTERIOR_WALLS, FOOTPRINT, INTERIOR_WALLS } from '@/lib/construct3d/geometry';
 import type { BuildSceneHandle } from '@/lib/construct3d/scene';
@@ -43,6 +43,64 @@ function PlanDrawing() {
         <rect key={`i${i}`} x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill="#f0c25a" fillOpacity="0.7" />
       ))}
     </svg>
+  );
+}
+
+/** A tiny drawing of the first scene (the lot at dusk): inline SVG, so it costs no request and is never the page's LCP. */
+function FirstSceneVignette() {
+  return (
+    <svg viewBox="0 0 88 56" className="h-14 w-[5.5rem] shrink-0" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="gu-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#141128" />
+          <stop offset="0.55" stopColor="#43305c" />
+          <stop offset="1" stopColor="#ee8c54" />
+        </linearGradient>
+      </defs>
+      <rect width="88" height="56" fill="url(#gu-sky)" />
+      <polygon points="0,30 88,26 88,56 0,56" fill="#1d2a22" />
+      <polygon points="8,36 22,31 30,33 16,38" fill="#9b6f5c" />
+      <polygon points="62,30 78,28 84,32 68,34" fill="#7f9497" />
+      <rect x="11" y="33" width="2" height="2" fill="#ffc56e" />
+      <rect x="70" y="30" width="2" height="2" fill="#ffc56e" />
+      <polygon points="24,48 46,38 70,42 48,53" fill="#5a4636" />
+      <ellipse cx="47" cy="45.5" rx="25" ry="8" fill="none" stroke="#f0c25a" strokeWidth="1.2" />
+      <polygon points="0,52 88,40 88,44 0,56" fill="#24262b" />
+    </svg>
+  );
+}
+
+/**
+ * Phones only: on a phone the page's financing hero fills the first two or
+ * so screens, so the walkthrough would otherwise start well out of sight.
+ * This small strip floats at the foot of the opening view with the first
+ * scene, and one tap glides straight to step 1. It never scrolls or advances
+ * on its own, hides for good once the walkthrough is reached or the visitor
+ * closes it, and sits over the page (fixed), so nothing in the page moves.
+ */
+function BuildPeek({ onStart, hidden, onClose }: { onStart: (e: React.MouseEvent) => void; hidden: boolean; onClose: () => void }) {
+  return (
+    <div
+      className={`fixed bottom-[calc(env(safe-area-inset-bottom)+0.75rem)] left-3 right-[4.75rem] z-40 transition-opacity duration-300 motion-reduce:transition-none sm:hidden ${hidden ? 'pointer-events-none invisible opacity-0' : 'opacity-100'}`}
+    >
+      <div className="dark relative flex items-center gap-3 overflow-hidden rounded-2xl border border-white/15 bg-night/90 py-1.5 pl-1.5 pr-9 text-white shadow-[0_16px_40px_rgba(0,0,0,0.45)] backdrop-blur-md">
+        <a href="#watch-the-build" onClick={onStart} className="flex min-w-0 flex-1 items-center gap-3">
+          <span className="overflow-hidden rounded-xl">
+            <FirstSceneVignette />
+          </span>
+          <span className="min-w-0">
+            <span className="block font-display text-sm font-extrabold leading-tight">Watch the build</span>
+            <span className="mt-0.5 flex items-center gap-1 text-xs font-semibold text-primary">
+              Tap to start <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
+            </span>
+            <span className="mt-0.5 block text-[10px] leading-tight text-white/55">Illustrative concept</span>
+          </span>
+        </a>
+        <button type="button" onClick={onClose} aria-label="Hide the walkthrough shortcut" className="absolute right-1.5 top-1.5 rounded-full p-1.5 text-white/60 hover:text-white">
+          <X className="h-4 w-4" aria-hidden="true" />
+        </button>
+      </div>
+    </div>
   );
 }
 
@@ -178,6 +236,26 @@ export default function GroundUpWalkthrough() {
     sceneRef.current?.setLook(0, 0);
   };
 
+  // The phone shortcut: shown until the walkthrough comes on screen or the visitor closes it.
+  const sectionRef = useRef<HTMLElement>(null);
+  const [peekGone, setPeekGone] = useState(false);
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || peekGone || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting || e.boundingClientRect.top < 0) setPeekGone(true);
+    }, { rootMargin: '0px 0px -15% 0px' });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [peekGone]);
+  const startWalk = (e: React.MouseEvent) => {
+    e.preventDefault();
+    setNear(true); // start fetching the scene now; the glide gives it time to load
+    setPeekGone(true);
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: scrollForChapter(0) + 2, behavior: reduce ? 'auto' : 'smooth' });
+  };
+
   const active = Math.round(c);
 
   // One card at a time: when the chapter changes, the current card fades out
@@ -200,7 +278,8 @@ export default function GroundUpWalkthrough() {
   }, [active, shown]);
 
   return (
-    <section aria-labelledby="ground-up-walkthrough-heading" className="dark bg-night text-foreground">
+    <section ref={sectionRef} aria-labelledby="ground-up-walkthrough-heading" className="dark bg-night text-foreground">
+      <BuildPeek onStart={startWalk} hidden={peekGone} onClose={() => setPeekGone(true)} />
       <div className="container px-4 pb-10 pt-16 md:px-6 md:pt-20">
         <div className="max-w-3xl">
           <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-white/85">
@@ -219,7 +298,7 @@ export default function GroundUpWalkthrough() {
         </div>
       </div>
 
-      <div ref={wrapRef} data-build3d={ready ? 'on' : 'off'} className="relative" style={{ height: `calc(100svh + ${(N - 1) * STEP} * 100svh)` }}>
+      <div ref={wrapRef} id="watch-the-build" data-build3d={ready ? 'on' : 'off'} className="relative" style={{ height: `calc(100svh + ${(N - 1) * STEP} * 100svh)` }}>
         <div
           className="sticky top-0 h-[100svh] select-none overflow-hidden"
           onPointerDown={onPointerDown}
