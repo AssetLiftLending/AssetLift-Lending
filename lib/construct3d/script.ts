@@ -90,6 +90,3 @@ export const BUILD_CHAPTERS: BuildChapter[] = [
     shot: { pos: [-9, 4, 22], look: [1, 2.2, 0] },
   },
 ];
-
-/** The site's existing video, shown only when the visitor presses play. */
-export const BUILD_VIDEO_ID = 'I1qN6ggQcno';

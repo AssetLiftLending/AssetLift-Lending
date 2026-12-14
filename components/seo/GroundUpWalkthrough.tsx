@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Play } from 'lucide-react';
-import { BUILD_CHAPTERS, BUILD_VIDEO_ID } from '@/lib/construct3d/script';
+import { ArrowRight } from 'lucide-react';
+import { BUILD_CHAPTERS } from '@/lib/construct3d/script';
 import { EXTERIOR_WALLS, FOOTPRINT, INTERIOR_WALLS } from '@/lib/construct3d/geometry';
 import type { BuildSceneHandle } from '@/lib/construct3d/scene';
 
@@ -17,12 +17,15 @@ import type { BuildSceneHandle } from '@/lib/construct3d/scene';
  * only fetched when the section nears the screen, never under
  * prefers-reduced-motion or without WebGL, and stops drawing when the section
  * is off screen. Until then, or instead, a plan drawing of the same concept
- * stands in. The video loads only when the visitor presses play.
+ * stands in. Only one story card is ever readable: the outgoing card fades
+ * out completely before the next one appears.
  */
 
 const N = BUILD_CHAPTERS.length;
 /** Scroll per chapter, as a share of the screen height. */
 const STEP = 0.8;
+/** How long a story card takes to fade out before the next one shows. */
+const CARD_FADE_MS = 150;
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
 /** The concept plan as a drawing: the stand-in before 3D loads, and instead of it. */
@@ -40,36 +43,6 @@ function PlanDrawing() {
         <rect key={`i${i}`} x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill="#f0c25a" fillOpacity="0.7" />
       ))}
     </svg>
-  );
-}
-
-/** Click-to-play video: nothing from YouTube loads until the visitor asks for it. */
-function BuildVideo() {
-  const [on, setOn] = useState(false);
-  return (
-    <div className="relative aspect-video w-full overflow-hidden rounded-3xl border border-white/10 bg-night shadow-[0_30px_80px_rgba(0,0,0,0.45)]">
-      {on ? (
-        <iframe
-          className="absolute inset-0 h-full w-full"
-          src={`https://www.youtube-nocookie.com/embed/${BUILD_VIDEO_ID}?autoplay=1&rel=0`}
-          title="AssetLift Lending video"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        />
-      ) : (
-        <button
-          type="button"
-          onClick={() => setOn(true)}
-          className="group absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[radial-gradient(ellipse_at_50%_120%,rgba(238,140,84,0.35),transparent_60%),linear-gradient(to_bottom,#12101f,#241a36)] text-white"
-        >
-          <span className="flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[0_10px_30px_rgba(0,0,0,0.35)] transition-transform group-hover:scale-105 motion-reduce:transition-none">
-            <Play className="h-7 w-7 translate-x-0.5 fill-current" aria-hidden="true" />
-          </span>
-          <span className="text-sm font-semibold">Play the video</span>
-          <span className="text-xs text-white/55">Loads a YouTube player when you press play</span>
-        </button>
-      )}
-    </div>
   );
 }
 
@@ -207,6 +180,25 @@ export default function GroundUpWalkthrough() {
 
   const active = Math.round(c);
 
+  // One card at a time: when the chapter changes, the current card fades out
+  // fully, and only then does the next one appear. A quick scroll across
+  // several chapters shows only the chapter it settles on.
+  const [shown, setShown] = useState(0);
+  const [leaving, setLeaving] = useState(false);
+  useEffect(() => {
+    if (active === shown) {
+      setLeaving(false);
+      return;
+    }
+    setLeaving(true);
+    const instant = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const t = window.setTimeout(() => {
+      setShown(active);
+      setLeaving(false);
+    }, instant ? 0 : CARD_FADE_MS + 20);
+    return () => window.clearTimeout(t);
+  }, [active, shown]);
+
   return (
     <section aria-labelledby="ground-up-walkthrough-heading" className="dark bg-night text-foreground">
       <div className="container px-4 pb-10 pt-16 md:px-6 md:pt-20">
@@ -267,13 +259,15 @@ export default function GroundUpWalkthrough() {
             </ol>
           </nav>
 
-          {/* Story cards: every step is in the page as text; the current one shows. */}
+          {/* Story cards: every step is in the page as text; exactly one is readable at a time. */}
           <ol className="pointer-events-none absolute bottom-16 left-4 right-4 top-0 sm:bottom-8 sm:left-6 sm:right-auto sm:w-[30rem]">
             {BUILD_CHAPTERS.map((ch, i) => (
               <li
                 key={ch.nav}
-                className={`absolute bottom-0 left-0 right-0 rounded-3xl border border-white/10 bg-night/75 p-5 shadow-[0_30px_80px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-all duration-500 motion-reduce:transition-none sm:p-7 ${
-                  i === active ? 'pointer-events-auto translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
+                data-card-state={i !== shown ? 'hidden' : leaving ? 'leaving' : 'shown'}
+                style={{ transitionDuration: `${CARD_FADE_MS}ms` }}
+                className={`absolute bottom-0 left-0 right-0 rounded-3xl border border-white/10 bg-night/75 p-5 shadow-[0_30px_80px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-opacity motion-reduce:transition-none sm:p-7 ${
+                  i !== shown ? 'invisible opacity-0' : leaving ? 'visible opacity-0' : 'pointer-events-auto visible opacity-100'
                 }`}
               >
                 <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-white/85">
@@ -290,7 +284,6 @@ export default function GroundUpWalkthrough() {
                       <Link
                         key={l.href}
                         href={l.href}
-                        tabIndex={i === active ? undefined : -1}
                         className={
                           l.primary
                             ? 'inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90'
@@ -314,12 +307,6 @@ export default function GroundUpWalkthrough() {
 
           {/* Progress along the build. */}
           <div className="absolute bottom-0 left-0 h-[3px] bg-primary transition-[width] duration-150" style={{ width: `${(c / (N - 1)) * 100}%` }} aria-hidden="true" />
-        </div>
-      </div>
-
-      <div className="container px-4 pb-20 pt-14 md:px-6 md:pb-24">
-        <div className="mx-auto max-w-4xl">
-          <BuildVideo />
         </div>
       </div>
     </section>
