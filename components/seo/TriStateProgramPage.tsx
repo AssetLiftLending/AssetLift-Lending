@@ -8,12 +8,36 @@ interface Props {
 }
 
 function siblingHref(page: TriStateProgramPageData) {
+  // Refinance pages live in states without a sibling program page.
+  if (page.programSlug === 'dscr-refinance') return null;
   const siblingSlug = page.programSlug === 'fix-and-flip-loans' ? 'dscr-loans' : 'fix-and-flip-loans';
   return `/lending/${page.stateSlug}/${siblingSlug}`;
 }
 
 function programHubHref(page: TriStateProgramPageData) {
   return page.programSlug === 'fix-and-flip-loans' ? '/loans/fix-and-flip' : '/loans/dscr-rental';
+}
+
+const DEFAULT_HIGHLIGHTS = [
+  { label: 'Loan Size', value: '$50K-$5MM' },
+  { label: 'Borrower', value: 'Experienced Investors' },
+  { label: 'Property', value: 'Non-Owner Occupied' },
+];
+
+function applyHref(page: TriStateProgramPageData) {
+  if (page.programSlug === 'dscr-loans') {
+    return `/apply?loanPurpose=dscr&state=${page.stateAbbreviation}&source=${page.stateSlug}-dscr`;
+  }
+  if (page.programSlug === 'dscr-refinance') {
+    return `/apply?loanPurpose=dscr&state=${page.stateAbbreviation}&source=${page.stateSlug}-dscr-refinance`;
+  }
+  return '/apply';
+}
+
+function applyLabel(page: TriStateProgramPageData) {
+  if (page.programSlug === 'dscr-loans') return `Request ${page.stateName} DSCR Terms`;
+  if (page.programSlug === 'dscr-refinance') return `Request ${page.stateName} Refinance Terms`;
+  return 'Upload Your Scenario Now';
 }
 
 function calculatorHref(page: TriStateProgramPageData) {
@@ -51,6 +75,20 @@ const PROGRAM_GUIDES = {
       href: '/blog/what-reserves-do-lenders-want',
     },
   ],
+  'dscr-refinance': [
+    {
+      label: 'BRRRR: Refinancing Into a DSCR Loan',
+      href: '/blog/brrrr-refinance-into-dscr-loan',
+    },
+    {
+      label: 'How to Qualify for a DSCR Loan',
+      href: '/blog/how-to-qualify-for-dscr-loan',
+    },
+    {
+      label: 'DSCR Loan Reserves Explained',
+      href: '/blog/dscr-loan-reserves-explained',
+    },
+  ],
 } satisfies Record<TriStateProgramPageData['programSlug'], Array<{ label: string; href: string }>>;
 
 function priorityMarketLinks(page: TriStateProgramPageData) {
@@ -77,25 +115,19 @@ export default function TriStateProgramPage({ page }: Props) {
                 {page.intro}
               </p>
               <div className="grid gap-3 sm:grid-cols-3 mb-8">
-                <div className="rounded-xl border border-border bg-card px-4 py-3">
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Loan Size</p>
-                  <p className="mt-1 font-bold">$50K-$5MM</p>
-                </div>
-                <div className="rounded-xl border border-border bg-card px-4 py-3">
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Borrower</p>
-                  <p className="mt-1 font-bold">Experienced Investors</p>
-                </div>
-                <div className="rounded-xl border border-border bg-card px-4 py-3">
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Property</p>
-                  <p className="mt-1 font-bold">Non-Owner Occupied</p>
-                </div>
+                {(page.highlights ?? DEFAULT_HIGHLIGHTS).map((item) => (
+                  <div key={item.label} className="rounded-xl border border-border bg-card px-4 py-3">
+                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">{item.label}</p>
+                    <p className="mt-1 font-bold">{item.value}</p>
+                  </div>
+                ))}
               </div>
               <div className="flex flex-col sm:flex-row gap-3">
                 <Link
-                  href={page.programSlug === 'dscr-loans' ? `/apply?loanPurpose=dscr&state=${page.stateAbbreviation}&source=${page.stateSlug}-dscr` : '/apply'}
+                  href={applyHref(page)}
                   className="inline-flex items-center justify-center rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
                 >
-                  {page.programSlug === 'dscr-loans' ? `Request ${page.stateName} DSCR Terms` : 'Upload Your Scenario Now'}
+                  {applyLabel(page)}
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
                 <a
@@ -106,6 +138,9 @@ export default function TriStateProgramPage({ page }: Props) {
                   Call Now
                 </a>
               </div>
+              {page.disclaimer && (
+                <p className="mt-4 text-xs text-muted-foreground leading-relaxed">{page.disclaimer}</p>
+              )}
             </div>
 
             <div className="rounded-2xl border border-border bg-card p-6 md:p-8">
@@ -216,9 +251,11 @@ export default function TriStateProgramPage({ page }: Props) {
                 <Link className="rounded-xl bg-card border border-border px-4 py-3 text-sm font-medium hover:border-primary/50 transition-colors" href={calculatorHref(page)}>
                   Run the matching calculator
                 </Link>
-                <Link className="rounded-xl bg-card border border-border px-4 py-3 text-sm font-medium hover:border-primary/50 transition-colors" href={siblingHref(page)}>
-                  See the other {page.stateAbbreviation} investor loan page
-                </Link>
+                {siblingHref(page) && (
+                  <Link className="rounded-xl bg-card border border-border px-4 py-3 text-sm font-medium hover:border-primary/50 transition-colors" href={siblingHref(page)!}>
+                    See the other {page.stateAbbreviation} investor loan page
+                  </Link>
+                )}
                 {marketLinks.slice(0, 4).map((market) => (
                   <Link
                     key={`${market.stateSlug}-${market.citySlug}`}

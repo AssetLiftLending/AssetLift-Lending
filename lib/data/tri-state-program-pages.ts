@@ -1,7 +1,7 @@
-export type TriStateProgramSlug = 'fix-and-flip-loans' | 'dscr-loans';
+export type TriStateProgramSlug = 'fix-and-flip-loans' | 'dscr-loans' | 'dscr-refinance';
 
 export interface TriStateProgramPage {
-  stateSlug: 'new-york' | 'new-jersey' | 'connecticut';
+  stateSlug: 'new-york' | 'new-jersey' | 'connecticut' | 'georgia' | 'texas';
   stateName: string;
   stateAbbreviation: string;
   programSlug: TriStateProgramSlug;
@@ -15,7 +15,29 @@ export interface TriStateProgramPage {
   localNotes: string[];
   whatToPrepare: string[];
   faqs: Array<{ question: string; answer: string }>;
+  /** Optional hero stat chips; the page falls back to the standard three when omitted. */
+  highlights?: Array<{ label: string; value: string }>;
+  /** Optional fine print shown under the hero buttons. */
+  disclaimer?: string;
 }
+
+// Owner-confirmed offer (Dec 15, 2026): 0% origination on refinances with a loan amount over $300K in GA and TX.
+const ZERO_ORIGINATION_REFI_DISCLAIMER =
+  '0% origination applies to DSCR rate-term and cash-out refinances with a loan amount over $300,000 on non-owner-occupied investment properties in Georgia and Texas. Third-party costs (appraisal, title, attorney or escrow, insurance, recording, and taxes) still apply. Subject to underwriting, approval, and program availability; terms can change. Not a commitment to lend.';
+
+const zeroOriginationRefiFit = [
+  'DSCR rate-term and cash-out refinances with a loan amount over $300,000',
+  'Business-purpose loans on non-owner-occupied investment properties only',
+  'Up to 80% LTV on cash-out, $100K-$5M loan range, 660+ credit',
+  'Minimum DSCR 1.0, 30-year fixed or 5/6 ARM, LLC vesting available',
+  'Rentals that are leased or have supported market rent',
+];
+
+const zeroOriginationRefiHighlights = [
+  { label: 'Origination', value: '0% over $300K' },
+  { label: 'Cash-Out', value: 'Up to 80% LTV' },
+  { label: 'Property', value: 'Non-Owner Occupied' },
+];
 
 const sharedQualification = [
   'Business-purpose loans for non-owner-occupied investment properties only',
@@ -347,6 +369,106 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
         question: 'Can I refinance a Connecticut rental into a DSCR loan?',
         answer:
           'A rate-term or cash-out refinance may be considered, but it is a separate application. Qualification depends on value, rent, completed condition, ownership and seasoning rules, borrower eligibility, payoff, reserves, and the takeout program’s current guidelines; refinancing is not guaranteed.',
+      },
+    ],
+  },
+  {
+    stateSlug: 'georgia',
+    stateName: 'Georgia',
+    stateAbbreviation: 'GA',
+    programSlug: 'dscr-refinance',
+    programName: 'DSCR Refinance',
+    title: 'Georgia DSCR Refi: 0% Origination $300K+',
+    description:
+      'Georgia DSCR cash-out and rate-term refinance with 0% origination on loans over $300K. Investment properties only. Call 929-639-2284.',
+    h1: 'Georgia DSCR Refinance With 0% Origination on Loans Over $300K',
+    intro:
+      'Refinancing a Georgia rental? On DSCR rate-term and cash-out refinances with a loan amount over $300,000, AssetLift Lending charges 0% origination. You qualify on the property’s rent rather than your tax returns, and you can close in your LLC. On a $400,000 cash-out refinance, a 2-point origination fee would be $8,000; at 0%, that money stays in the deal.',
+    markets: ['Atlanta', 'Savannah', 'Augusta', 'Columbus', 'Macon', 'Athens'],
+    fit: zeroOriginationRefiFit,
+    highlights: zeroOriginationRefiHighlights,
+    disclaimer: ZERO_ORIGINATION_REFI_DISCLAIMER,
+    localNotes: [
+      'Georgia closings are handled by a closing attorney. Ask for the attorney fee early so it is in your cash-to-close math.',
+      'Georgia charges an intangible recording tax on long-term notes secured by Georgia real estate ($1.50 per $500 of loan amount, capped at $25,000). On a refinance, how much applies depends on how the existing debt is handled; your closing attorney confirms it.',
+      'Georgia landlords must disclose flood history on residential leases, and insurance in flood-prone areas can move your DSCR. Price the flood and hazard policy before you size the loan.',
+    ],
+    whatToPrepare: [
+      'Property address, current loan payoff, and estimated value',
+      'Current leases or market rent support',
+      'Property taxes, insurance, and HOA amounts',
+      'Requested loan amount (over $300K for 0% origination) and LLC details',
+    ],
+    faqs: [
+      {
+        question: 'Is there really no origination fee on a Georgia DSCR refinance?',
+        answer:
+          'On DSCR rate-term and cash-out refinances with a loan amount over $300,000 on Georgia investment properties, AssetLift charges 0% origination. Third-party costs such as appraisal, title, closing attorney, insurance, recording, and the Georgia intangible recording tax still apply, and every loan is subject to underwriting and approval.',
+      },
+      {
+        question: 'How much cash can I take out of a Georgia rental?',
+        answer:
+          'DSCR cash-out refinances go up to 80% loan-to-value. For example, on a rental appraised at $500,000 with a $200,000 payoff, 80% LTV is $400,000, which could leave roughly $200,000 before closing costs. The final amount depends on the appraisal, rent coverage, credit, and seasoning.',
+      },
+      {
+        question: 'Do I need tax returns to refinance a rental in Georgia?',
+        answer:
+          'DSCR loans qualify mainly on the property’s rent compared with its full monthly payment (principal, interest, taxes, insurance, and HOA). Minimum DSCR is 1.0 and 660+ credit is required. Credit, reserves, entity documents, and property condition are still reviewed.',
+      },
+      {
+        question: 'What if my loan amount is under $300,000?',
+        answer:
+          'Loans from $100,000 are still available, but the 0% origination offer applies to refinances over $300,000. Call (929) 639-2284 and we will quote the scenario.',
+      },
+    ],
+  },
+  {
+    stateSlug: 'texas',
+    stateName: 'Texas',
+    stateAbbreviation: 'TX',
+    programSlug: 'dscr-refinance',
+    programName: 'DSCR Refinance',
+    title: 'Texas DSCR Refi: 0% Origination $300K+',
+    description:
+      'Texas DSCR cash-out and rate-term refinance with 0% origination on loans over $300K. Investment properties only. Call 929-639-2284.',
+    h1: 'Texas DSCR Refinance With 0% Origination on Loans Over $300K',
+    intro:
+      'Refinancing a Texas rental? On DSCR rate-term and cash-out refinances with a loan amount over $300,000, AssetLift Lending charges 0% origination. You qualify on the property’s rent rather than your tax returns, and you can close in your LLC. On a $400,000 cash-out refinance, a 2-point origination fee would be $8,000; at 0%, that money stays in the deal.',
+    markets: ['Dallas', 'Houston', 'San Antonio', 'Austin', 'Fort Worth', 'El Paso', 'Arlington', 'Plano'],
+    fit: zeroOriginationRefiFit,
+    highlights: zeroOriginationRefiHighlights,
+    disclaimer: ZERO_ORIGINATION_REFI_DISCLAIMER,
+    localNotes: [
+      'Texas property taxes are often a large part of the monthly payment. Use the current tax bill, not last year’s, when you check DSCR coverage.',
+      'Texas home-equity (Section 50(a)(6)) rules are written for homesteads. Business-purpose loans are for non-owner-occupied investment properties, so the property cannot be your homestead.',
+      'Texas title insurance rates are set by the Texas Department of Insurance, so title premiums are predictable. Hail and wind insurance on the Gulf Coast and in North Texas can still change your DSCR.',
+    ],
+    whatToPrepare: [
+      'Property address, current loan payoff, and estimated value',
+      'Current leases or market rent support',
+      'Current Texas property tax bill, insurance, and HOA amounts',
+      'Requested loan amount (over $300K for 0% origination) and LLC details',
+    ],
+    faqs: [
+      {
+        question: 'Is there really no origination fee on a Texas DSCR refinance?',
+        answer:
+          'On DSCR rate-term and cash-out refinances with a loan amount over $300,000 on Texas investment properties, AssetLift charges 0% origination. Third-party costs such as appraisal, title, escrow, insurance, and recording still apply, and every loan is subject to underwriting and approval.',
+      },
+      {
+        question: 'How much cash can I take out of a Texas rental?',
+        answer:
+          'DSCR cash-out refinances go up to 80% loan-to-value. For example, on a rental appraised at $500,000 with a $200,000 payoff, 80% LTV is $400,000, which could leave roughly $200,000 before closing costs. The final amount depends on the appraisal, rent coverage, credit, and seasoning.',
+      },
+      {
+        question: 'Can I do a cash-out refinance on a Texas rental held in an LLC?',
+        answer:
+          'Yes. DSCR loans are commonly closed in an LLC on non-owner-occupied investment properties, usually with a personal guarantee. The property cannot be your homestead.',
+      },
+      {
+        question: 'What if my loan amount is under $300,000?',
+        answer:
+          'Loans from $100,000 are still available, but the 0% origination offer applies to refinances over $300,000. Call (929) 639-2284 and we will quote the scenario.',
       },
     ],
   },
