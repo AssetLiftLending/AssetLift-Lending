@@ -55,7 +55,8 @@ export default function FlipCalculator() {
   const [sellingCostPercent, setSellingCostPercent] = useState('6');
   const [purchaseFinancingPercent, setPurchaseFinancingPercent] = useState('95');
   const trackedUse = useRef(false);
-  const trackedBand = useRef('');
+  const trackedCompleted = useRef(false);
+  const [interactions, setInteractions] = useState(0);
 
   const purchase = Math.max(0, Number.parseFloat(purchasePrice) || 0);
   const rehab = Math.max(0, Number.parseFloat(rehabCost) || 0);
@@ -77,18 +78,24 @@ export default function FlipCalculator() {
   const hasValues = purchase > 0 && afterRepair > 0;
   const marginBand = roi >= 20 ? '20% plus' : roi >= 10 ? '10% to 19.9%' : roi >= 0 ? '0% to 9.9%' : 'negative';
 
+  // Count use only after the visitor changes an input. The calculator loads
+  // with example numbers, so firing on hasValues alone counted every page view
+  // as a calculator use. started fires on the first change; completed fires
+  // once, after the visitor pauses with a valid result on screen.
   useEffect(() => {
-    if (!hasValues) return;
+    if (interactions === 0) return;
     if (!trackedUse.current) {
       trackedUse.current = true;
       gtagEvent('calculator_started', { calculator: 'fix_and_flip', query: 'fix and flip loan calculator' });
     }
-    gtagEvent('calculator_completed', { calculator: 'fix_and_flip', margin_band: marginBand });
-    if (trackedBand.current !== marginBand) {
-      trackedBand.current = marginBand;
-      gtagEvent('calculator_margin_band', { calculator: 'fix_and_flip', margin_band: marginBand });
-    }
-  }, [hasValues, marginBand]);
+    if (trackedCompleted.current || !hasValues) return;
+    const timer = window.setTimeout(() => {
+      if (trackedCompleted.current) return;
+      trackedCompleted.current = true;
+      gtagEvent('calculator_completed', { calculator: 'fix_and_flip', margin_band: marginBand });
+    }, 1500);
+    return () => window.clearTimeout(timer);
+  }, [interactions, hasValues, marginBand]);
 
   const applyParams = new URLSearchParams({
     loanPurpose: 'purchase', source: 'fix-and-flip-calculator', strategy: 'fix-flip',
@@ -109,8 +116,10 @@ export default function FlipCalculator() {
   ];
   const scaleValue = Math.max(0, Math.min(100, grossMargin / 30 * 100));
 
+  const noteInteraction = () => setInteractions((n) => n + 1);
+
   return (
-    <div className="min-h-screen bg-[#0b1321] text-white">
+    <div className="min-h-screen bg-[#0b1321] text-white" onInput={noteInteraction} onChange={noteInteraction}>
       <section className="mx-auto max-w-3xl px-4 pb-10 pt-6 md:px-6 md:pt-10">
         <div className="mb-4 text-[10px] font-medium text-white/45">Tools / Property renovation</div>
         <header className="mb-6">

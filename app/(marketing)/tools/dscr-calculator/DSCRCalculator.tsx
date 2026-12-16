@@ -59,7 +59,8 @@ export default function DSCRCalculator() {
   const [monthlyHoa, setMonthlyHoa] = useState('100');
   const [vacancy, setVacancy] = useState('5');
   const trackedUse = useRef(false);
-  const trackedBand = useRef('');
+  const trackedCompleted = useRef(false);
+  const [interactions, setInteractions] = useState(0);
 
   const purchase = Math.max(0, Number.parseFloat(purchasePrice) || 0);
   const parsedLeverage = Math.max(0, Number.parseFloat(leverage) || 0);
@@ -83,18 +84,24 @@ export default function DSCRCalculator() {
   const hasValues = rent > 0 && monthlyPayment > 0;
   const resultBand = dscr >= 1.25 ? '1.25x or higher' : dscr >= 1 ? '1.00x to 1.24x' : 'Below 1.00x';
 
+  // Count use only after the visitor changes an input. The calculator loads
+  // with example numbers, so firing on hasValues alone counted every page view
+  // as a calculator use. started fires on the first change; completed fires
+  // once, after the visitor pauses with a valid result on screen.
   useEffect(() => {
-    if (!hasValues) return;
+    if (interactions === 0) return;
     if (!trackedUse.current) {
       trackedUse.current = true;
       gtagEvent('calculator_started', { calculator: 'dscr', query: 'dscr loan calculator' });
     }
-    gtagEvent('calculator_completed', { calculator: 'dscr', result_band: resultBand });
-    if (trackedBand.current !== resultBand) {
-      trackedBand.current = resultBand;
-      gtagEvent('calculator_result_band', { calculator: 'dscr', result_band: resultBand });
-    }
-  }, [hasValues, resultBand]);
+    if (trackedCompleted.current || !hasValues) return;
+    const timer = window.setTimeout(() => {
+      if (trackedCompleted.current) return;
+      trackedCompleted.current = true;
+      gtagEvent('calculator_completed', { calculator: 'dscr', result_band: resultBand });
+    }, 1500);
+    return () => window.clearTimeout(timer);
+  }, [interactions, hasValues, resultBand]);
 
   const applyParams = new URLSearchParams({
     loanPurpose: loanPurpose === 'purchase' ? 'purchase' : 'refinance', source: 'dscr-calculator', strategy: 'rental', purchasePrice,
@@ -118,8 +125,10 @@ export default function DSCRCalculator() {
     { id: 'closing-costs', label: loanPurpose === 'purchase' ? 'Purchase closing costs' : 'Refinance closing costs', value: closingPct, onChange: setClosingPct, min: 0, max: 10, step: 0.1, display: (n: number) => `${n}%`, helper: 'Editable assumption applied to price or value; excludes costs not entered here.' },
   ];
 
+  const noteInteraction = () => setInteractions((n) => n + 1);
+
   return (
-    <div className="min-h-screen bg-[#0b1321] text-white">
+    <div className="min-h-screen bg-[#0b1321] text-white" onInput={noteInteraction} onChange={noteInteraction}>
       <section className="mx-auto max-w-3xl px-4 pb-10 pt-6 md:px-6 md:pt-10">
         <div className="mb-4 text-[10px] font-medium text-white/45">Tools / Rental property</div>
         <header className="mb-6">
@@ -151,7 +160,7 @@ export default function DSCRCalculator() {
         <section className="mt-6" aria-labelledby="dscr-scenario-heading">
           <div className="mb-3 flex items-center justify-between"><h2 id="dscr-scenario-heading" className="text-sm font-bold">Set your scenario</h2><span className="rounded-full border border-white/15 px-2 py-1 text-[8px] font-bold tracking-wide text-white/50">EDITABLE EXAMPLES</span></div>
           <div className="flex rounded-xl bg-[#1c2b42] p-1" role="group" aria-label="Loan purpose">
-            {(['purchase', 'refinance'] as const).map((purpose) => <button key={purpose} type="button" onClick={() => { setLoanPurpose(purpose); setLeverage((v) => String(Math.min(Number.parseFloat(v) || 0, purpose === 'purchase' ? 85 : 80))); }} aria-pressed={loanPurpose === purpose} className={`flex-1 rounded-lg px-3 py-2.5 text-xs font-bold capitalize transition-colors ${loanPurpose === purpose ? 'bg-gold text-[#152137]' : 'text-white/60 hover:text-white'}`}>{purpose === 'purchase' ? 'Purchase' : 'Refinance'}</button>)}
+            {(['purchase', 'refinance'] as const).map((purpose) => <button key={purpose} type="button" onClick={() => { noteInteraction(); setLoanPurpose(purpose); setLeverage((v) => String(Math.min(Number.parseFloat(v) || 0, purpose === 'purchase' ? 85 : 80))); }} aria-pressed={loanPurpose === purpose} className={`flex-1 rounded-lg px-3 py-2.5 text-xs font-bold capitalize transition-colors ${loanPurpose === purpose ? 'bg-gold text-[#152137]' : 'text-white/60 hover:text-white'}`}>{purpose === 'purchase' ? 'Purchase' : 'Refinance'}</button>)}
           </div>
           <p className="mt-2 text-[10px] text-white/45">Maximum leverage shown: 85% purchase · 80% refinance. Actual eligibility and terms depend on underwriting.</p>
           <div className="mt-2">
