@@ -234,6 +234,9 @@ const ApplyForm = () => {
 
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    // A second Enter press while the first request is in flight must not send
+    // (and count) the same application twice.
+    if (isSubmitting) return;
 
     if (!validate()) {
       toast({
@@ -293,6 +296,7 @@ const ApplyForm = () => {
         gtagReportConversion();
         gtagEvent('quote_submitted', { source: queryRef.current?.get('source') || 'apply', query_intent: queryRef.current?.get('loanPurpose') || formData.strategy });
         gtagEvent('generate_lead', {
+          form_name: 'apply',
           currency: 'USD',
           value: Number(formData.purchasePrice.replace(/\D/g, '')),
         });

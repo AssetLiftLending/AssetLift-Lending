@@ -9,6 +9,7 @@ import Script from "next/script";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import MetaPixel from "@/components/MetaPixel";
 import AnalyticsPageTracker from "@/components/AnalyticsPageTracker";
+import PhoneClickTracker from "@/components/PhoneClickTracker";
 import ChatBot from "@/components/ChatBot";
 
 export const metadata: Metadata = {
@@ -134,6 +135,7 @@ export default function RootLayout({
           <Suspense fallback={null}>
             <AnalyticsPageTracker />
           </Suspense>
+          <PhoneClickTracker />
           {/* 3D Grid Background */}
           <div className="perspective-container" aria-hidden="true">
             <div className="grid-plane" />

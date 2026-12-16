@@ -34,9 +34,26 @@ export function gtagReportConversion(url?: string) {
  * Fire a custom gtag event (for GA4 or Google Ads).
  */
 export function gtagEvent(action: string, params?: Record<string, unknown>) {
-  if (typeof window === 'undefined' || !window.gtag) return;
-  window.gtag('event', action, params);
+  if (typeof window === 'undefined') return;
+  if (window.gtag) {
+    window.gtag('event', action, params);
+    return;
+  }
+  // The tag loads afterInteractive, so events from effects that run on page
+  // load (quote_started on /apply) used to be dropped. Hold them until the
+  // tag is ready, then send them in order, each exactly once.
+  pendingEvents.push([action, params]);
+  if (!flushListenerAdded) {
+    flushListenerAdded = true;
+    window.addEventListener('gtag-ready', () => {
+      const queued = pendingEvents.splice(0);
+      queued.forEach(([queuedAction, queuedParams]) => window.gtag?.('event', queuedAction, queuedParams));
+    }, { once: true });
+  }
 }
+
+const pendingEvents: Array<[string, Record<string, unknown> | undefined]> = [];
+let flushListenerAdded = false;
 
 /**
  * Track a page view explicitly for Next.js App Router navigations.

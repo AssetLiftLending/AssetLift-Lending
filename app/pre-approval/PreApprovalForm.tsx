@@ -147,7 +147,7 @@ export default function PreApprovalForm() {
         const value = Number(form.purchasePrice.replace(/\D/g, ""));
         gtagReportConversion();
         gtagEvent("pre_approval_requested", { loan_type: form.loanType });
-        gtagEvent("generate_lead", { currency: "USD", value });
+        gtagEvent("generate_lead", { form_name: "pre_approval", currency: "USD", value });
         metaTrackLead({ currency: "USD", value });
         setSubmitted(true);
       } else {

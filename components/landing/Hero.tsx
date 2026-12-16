@@ -156,7 +156,7 @@ export default function Hero() {
 
       gtagReportConversion();
       gtagEvent('form_submitted', { form_name: 'homepage_hero', loan_type: form.loanType });
-      gtagEvent('generate_lead', { currency: 'USD', value });
+      gtagEvent('generate_lead', { form_name: 'homepage_hero', currency: 'USD', value });
       metaTrackLead({ currency: 'USD', value });
 
       setSubmitted(true);
@@ -213,7 +213,7 @@ export default function Hero() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="w-full border-white/40 bg-black/25 px-7 py-6 text-base text-white hover:bg-white/12 hover:text-white sm:w-auto">
-                <a href="tel:+19296392284" onClick={() => gtagEvent('phone_click', { location: 'hero' })}>
+                <a href="tel:+19296392284" data-cta-location="hero">
                   <Phone className="mr-2 h-5 w-5" />
                   Call or Text (929) 639-2284
                 </a>

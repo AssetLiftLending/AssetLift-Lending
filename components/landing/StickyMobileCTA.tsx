@@ -16,7 +16,7 @@ const StickyMobileCTA = () => {
     <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden border-t border-primary/20 bg-background/95 backdrop-blur-md px-3 py-3 flex gap-2">
       <a
         href="tel:+19296392284"
-        onClick={() => gtagEvent("phone_click", { location: "mobile_sticky" })}
+        data-cta-location="mobile_sticky"
         className="flex flex-1 items-center justify-center gap-1.5 rounded-full border border-primary/50 py-3 text-xs font-semibold text-primary"
       >
         <Phone className="w-4 h-4" />
