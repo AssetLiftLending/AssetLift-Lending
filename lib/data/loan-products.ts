@@ -479,7 +479,7 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
       {
         question: "Do I need seasoning for a DSCR cash-out refinance?",
         answer:
-          "Not always. Up to 80% LTV cash-out requires at least 6 months of ownership and 720+ credit. If you have owned the property less than 6 months and completed a real renovation, a cash-out refinance can go up to 75% LTV of the new appraised value with no seasoning, as long as you document the work (before and after photos, renovation budget, and contractor invoices) and the property is leased, not vacant. With only light work, value is the lower of the appraisal or the purchase price plus documented improvements until 6 months pass. In Georgia and Texas, DSCR refinances also carry 0% origination; see our Georgia and Texas DSCR refinance pages.",
+          "Not after a heavy rehab. With AssetLift you do not have to wait 6 months: once the renovation is documented (before and after photos, renovation budget, and contractor invoices), a DSCR cash-out refinance can go up to 80% LTV of the new appraised value. With only light cosmetic work, value may be limited to the purchase price plus documented improvements. DSCR refinances also carry 0% origination; see our DSCR cash-out refinance page.",
       },
       {
         question: "Is there a maximum number of DSCR loans I can have?",

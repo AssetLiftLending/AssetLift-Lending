@@ -8,7 +8,7 @@ import { DSCR_CASH_OUT_REFINANCE as product } from '@/lib/data/dscr-cash-out-ref
 const URL = 'https://www.assetliftlending.com/loans/dscr-cash-out-refinance';
 
 const DIRECT_ANSWER =
-  'A DSCR cash-out refinance replaces the loan on a rental with a new 30-year loan sized on the property’s value and rent, and pays you the equity in cash. With AssetLift, cash-out goes up to 80% LTV after 6 months of ownership with 720+ credit. Owned less than 6 months? You can cash out up to 75% of the new appraised value with no seasoning when the renovation is documented (before and after photos, budget, and invoices) and the property is leased.';
+  'A DSCR cash-out refinance replaces the loan on a rental with a new 30-year loan sized on the property’s value and rent, and pays you the equity in cash. With AssetLift, cash-out goes up to 80% LTV with no seasoning after a heavy rehab: you do not have to wait 6 months. Once the renovation is documented (before and after photos, budget, and invoices), the loan is sized on the new appraised value. 0% origination on DSCR refinances.';
 
 export const metadata: Metadata = createMetadata({
   title: 'DSCR Cash-Out Refinance: 80% LTV, No Seasoning After Rehab',
@@ -64,7 +64,7 @@ export default function DscrCashOutRefinancePage() {
         directAnswer={DIRECT_ANSWER}
         cta={{
           heading: 'Price your cash-out refinance',
-          copy: 'Send the property address, purchase date and price, rehab spent, current payoff, monthly rent, taxes, insurance, and how much cash you want out. We will price the no-seasoning path against waiting for 6 months so you can compare.',
+          copy: 'Send the property address, purchase date and price, rehab spent, current payoff, monthly rent, taxes, insurance, and how much cash you want out. We will size it at up to 80% of the new appraised value and show your cash-out.',
           primaryLabel: 'Request Cash-Out Terms',
           primaryHref: '/apply?loanPurpose=dscr&purpose=refinance&source=dscr-cash-out-refinance',
           secondaryLabel: 'Run the Refinance Numbers',

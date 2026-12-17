@@ -271,30 +271,29 @@ export default function DSCRCalculatorPage() {
             DSCR Cash-Out Refinance: How Much Can You Pull, and When?
           </h2>
           <p className="text-muted-foreground leading-relaxed">
-            Switch the calculator to refinance to see your payment and estimated net at close. The
-            maximum loan depends mostly on how long you have owned the property:
+            Switch the calculator to refinance to see your payment and estimated net at close. With
+            AssetLift:
           </p>
           <ul className="text-muted-foreground space-y-2 ml-4 list-disc">
             <li>
-              <strong className="text-foreground">Owned 6 months or more:</strong> cash-out up to 80%
-              LTV of the appraised value with a 720+ credit score.
+              <strong className="text-foreground">Cash-out up to 80% LTV</strong> of the appraised
+              value.
             </li>
             <li>
-              <strong className="text-foreground">Owned under 6 months, after a real rehab:</strong>{' '}
-              cash-out up to 75% of the new appraised value with no seasoning, when you document the
-              renovation (before and after photos, budget, and contractor invoices) and the property
-              is leased.
+              <strong className="text-foreground">No seasoning after a heavy rehab:</strong> you do
+              not have to wait 6 months. Once the renovation is documented (before and after photos,
+              budget, and contractor invoices), the loan is sized on the new appraised value.
             </li>
             <li>
-              <strong className="text-foreground">Owned under 6 months, light work only:</strong> the
-              value used is the lower of the appraisal or what you paid plus documented improvements.
+              <strong className="text-foreground">Light or cosmetic work only:</strong> the value
+              used may be limited to what you paid plus documented improvements.
             </li>
           </ul>
           <p className="text-muted-foreground leading-relaxed">
-            Example: a rental appraised at $300,000, owned 3 months after a documented $60,000 rehab,
-            supports up to $225,000 (75%). After 6 months with 720+ credit, up to $240,000 (80%). In
-            either case the rent must cover the new payment at a DSCR of at least 1.0. In Georgia and
-            Texas, DSCR rate-term and cash-out refinances carry 0% origination: see the{' '}
+            Example: a rental appraised at $300,000, 3 months after a documented $60,000 rehab,
+            supports up to $240,000 (80%), with no 6-month wait. The rent must cover the new payment
+            at a DSCR of at least 1.0. DSCR rate-term and cash-out refinances carry 0% origination:
+            see the{' '}
             <Link href="/lending/georgia/dscr-refinance" className="text-primary hover:underline">
               Georgia DSCR cash-out refinance
             </Link>{' '}
