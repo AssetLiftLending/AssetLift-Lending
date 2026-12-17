@@ -198,6 +198,7 @@ export async function POST(req: NextRequest) {
         <p><strong>Phone:</strong> ${payload.phone || 'Not Provided'}</p>
         <p><strong>Program:</strong> ${payload.program || 'General Inquiry'}</p>
         <p><strong>Loan Purpose:</strong> ${payload.loanPurpose || 'N/A'}</p>
+        <p><strong>Lead Source:</strong> ${String(payload.leadSource || 'N/A').replace(/[^a-z0-9-]/gi, '')}</p>
         <p><strong>Preferred Contact:</strong> ${payload.contactMethod || 'N/A'}</p>
         <p><strong>Text message consent:</strong> ${
           payload.smsConsent

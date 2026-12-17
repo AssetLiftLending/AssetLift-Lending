@@ -29,7 +29,7 @@ function applyHref(page: TriStateProgramPageData) {
     return `/apply?loanPurpose=dscr&state=${page.stateAbbreviation}&source=${page.stateSlug}-dscr`;
   }
   if (page.programSlug === 'dscr-refinance') {
-    return `/apply?loanPurpose=dscr&state=${page.stateAbbreviation}&source=${page.stateSlug}-dscr-refinance`;
+    return `/apply?loanPurpose=dscr&purpose=refinance&state=${page.stateAbbreviation}&source=${page.stateSlug}-dscr-refinance`;
   }
   return '/apply';
 }
