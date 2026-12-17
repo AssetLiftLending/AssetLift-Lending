@@ -58,7 +58,15 @@ const RELATED_GUIDES: Record<
     { label: 'Fix & Flip Loans in Macon-Bibb County, GA', href: '/lending/georgia/macon-bibb-county' },
     { label: 'View all loan programs', href: '/loans' },
   ],
+  'dscr-cash-out-refinance': [
+    { label: 'Georgia DSCR Cash-Out Refinance (0% Origination)', href: '/lending/georgia/dscr-refinance' },
+    { label: 'Texas DSCR Cash-Out Refinance (0% Origination)', href: '/lending/texas/dscr-refinance' },
+    { label: 'BRRRR to DSCR Refinance Guide', href: '/blog/brrrr-refinance-into-dscr-loan' },
+    { label: 'DSCR Calculator (Refinance Mode)', href: '/tools/dscr-calculator' },
+    { label: 'DSCR Rental Loans', href: '/loans/dscr-rental' },
+  ],
   'dscr-rental': [
+    { label: 'DSCR Cash-Out Refinance (No Seasoning After Rehab)', href: '/loans/dscr-cash-out-refinance' },
     { label: 'DSCR Loans Explained', href: '/blog/dscr-loans-explained' },
     { label: 'How to Qualify for a DSCR Loan', href: '/blog/how-to-qualify-for-dscr-loan' },
     { label: 'DSCR Loans for Rental Property', href: '/blog/dscr-loan-for-rental-property' },

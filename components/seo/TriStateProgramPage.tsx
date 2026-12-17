@@ -77,6 +77,10 @@ const PROGRAM_GUIDES = {
   ],
   'dscr-refinance': [
     {
+      label: 'DSCR Cash-Out Refinance: Seasoning Rules and Examples',
+      href: '/loans/dscr-cash-out-refinance',
+    },
+    {
       label: 'BRRRR: Refinancing Into a DSCR Loan',
       href: '/blog/brrrr-refinance-into-dscr-loan',
     },
