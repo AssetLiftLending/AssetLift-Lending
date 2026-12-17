@@ -1437,7 +1437,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     publishedAt: "2026-03-19T16:00:00Z",
     author: "AssetLift Team",
     authorRole: "Lending Specialists",
-    readTime: "8 min read",
+    readTime: "9 min read",
     category: "DSCR Rental",
     tags: [
       "brrrr strategy",
@@ -1463,6 +1463,11 @@ const BASE_BLOG_POSTS: BlogPost[] = [
         heading: "Seasoning Requirements: The Timing Trap",
         content:
           "Seasoning is the minimum time you must own a property before a DSCR lender will refinance it. This trips up more BRRRR investors than almost any other rule.\n\nCommon seasoning requirements by lender type:\n\nNo seasoning: A few DSCR lenders will refinance immediately after rehab is complete. The trade-off is that they may cap your LTV at 70% or use the lower of purchase price or appraised value for the first 3-6 months.\n\n3-month seasoning: The lender requires you to have owned the property for at least 90 days. They'll use the current appraised value (not your purchase price), which is what makes the BRRRR equity capture work.\n\n6-month seasoning: More conservative lenders want 6 months of ownership. During months 0-6, they may only lend based on the purchase price, not the after-repair value. This means you can't capture the forced equity from your renovation until month 7.\n\n12-month seasoning: Rare for DSCR, but some programs require it for cash-out refinances specifically.\n\nWhy this matters for your timeline: If you buy a property in January, finish rehab in March, and find a tenant in April, a no-seasoning lender can start the DSCR refi in April. A 6-month seasoning lender can't start until July. That's 3 extra months of hard money interest at $1,500/month = $4,500 in additional carry cost.\n\nWhen choosing your initial hard money loan term, add the seasoning period to your rehab timeline plus 45 days for the DSCR closing process. A 4-month rehab + 3-month seasoning + 45-day close = 8.5 months. Take a 12-month hard money term to have buffer.",
+      },
+      {
+        heading: "AssetLift No-Seasoning Cash-Out: 75% of the New Appraised Value",
+        content:
+          "If you finished a real renovation and have a tenant in place, you do not have to wait 6 months, and you do not have to accept a cost-basis cap. On AssetLift DSCR cash-out refinances, a property owned less than 6 months can borrow up to 75% of the new appraised value, with no seasoning, when the renovation is documented.\n\nWhat you need: before and after photos, the renovation budget or scope of work, contractor invoices and receipts, your purchase settlement statement, a signed lease (the property cannot be vacant), and the payoff letter from your rehab lender.\n\nWorked example: you buy for 50,000, document a 0,000 rehab, sign a lease, and the property appraises at 00,000 three months after purchase. 75% of 00,000 is 25,000. That pays off a 80,000 hard money balance and leaves about 5,000 before closing costs. With only light cosmetic work, the value used is the lower of the appraisal or what you paid plus documented improvements (10,000 in this example), so 75% would be 57,500 until you pass 6 months of ownership.\n\nWhen to wait for 80%: once you have owned the property 6 months and have a 720+ credit score, cash-out can go up to 80% LTV. On the same 00,000 appraisal that is 40,000, 5,000 more than the early refinance. Compare that with 3 more months of hard money interest before you decide; we can price both. 80% and no-seasoning never apply to the same loan.\n\nIn Georgia and Texas, DSCR rate-term and cash-out refinances also carry 0% origination. See our <a href=\"/lending/georgia/dscr-refinance\">Georgia DSCR cash-out refinance</a> and <a href=\"/lending/texas/dscr-refinance\">Texas DSCR cash-out refinance</a> pages.",
       },
       {
         heading: "What the DSCR Lender Needs From You at Refinance",
@@ -1495,6 +1500,11 @@ const BASE_BLOG_POSTS: BlogPost[] = [
         question: "How long do I have to own the property before refinancing into DSCR?",
         answer:
           "Seasoning requirements range from 0 to 6 months depending on the lender. No-seasoning programs exist but may cap LTV at 70% or use purchase price instead of appraised value. Most 3-month seasoning programs use current appraised value, which is ideal for BRRRR investors capturing forced equity.",
+      },
+      {
+        question: "Can I cash out on appraised value without waiting 6 months?",
+        answer:
+          "Yes, after a documented renovation. AssetLift DSCR cash-out refinances can go up to 75% of the new appraised value with no seasoning when you provide before and after photos, the renovation budget, and contractor invoices and the property is leased. Up to 80% LTV requires 6 months of ownership and 720+ credit.",
       },
     ],
   },
