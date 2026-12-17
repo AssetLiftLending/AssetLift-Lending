@@ -144,11 +144,10 @@ export default function PreApprovalForm() {
       });
 
       if (emailOk || sync.success) {
-        const value = Number(form.purchasePrice.replace(/\D/g, ""));
         gtagReportConversion();
         gtagEvent("pre_approval_requested", { loan_type: form.loanType });
-        gtagEvent("generate_lead", { form_name: "pre_approval", currency: "USD", value });
-        metaTrackLead({ currency: "USD", value });
+        gtagEvent("generate_lead", { form_name: "pre_approval", currency: "USD" });
+        metaTrackLead({ currency: "USD" });
         setSubmitted(true);
       } else {
         toast({ title: "Something went wrong", description: "Please try again or email info@assetliftlending.com.", variant: "destructive" });
