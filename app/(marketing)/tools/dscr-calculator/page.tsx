@@ -268,6 +268,44 @@ export default function DSCRCalculatorPage() {
           </ul>
 
           <h2 className="text-3xl font-bold tracking-tight mt-12 mb-6">
+            DSCR Cash-Out Refinance: How Much Can You Pull, and When?
+          </h2>
+          <p className="text-muted-foreground leading-relaxed">
+            Switch the calculator to refinance to see your payment and estimated net at close. The
+            maximum loan depends mostly on how long you have owned the property:
+          </p>
+          <ul className="text-muted-foreground space-y-2 ml-4 list-disc">
+            <li>
+              <strong className="text-foreground">Owned 6 months or more:</strong> cash-out up to 80%
+              LTV of the appraised value with a 720+ credit score.
+            </li>
+            <li>
+              <strong className="text-foreground">Owned under 6 months, after a real rehab:</strong>{' '}
+              cash-out up to 75% of the new appraised value with no seasoning, when you document the
+              renovation (before and after photos, budget, and contractor invoices) and the property
+              is leased.
+            </li>
+            <li>
+              <strong className="text-foreground">Owned under 6 months, light work only:</strong> the
+              value used is the lower of the appraisal or what you paid plus documented improvements.
+            </li>
+          </ul>
+          <p className="text-muted-foreground leading-relaxed">
+            Example: a rental appraised at $300,000, owned 3 months after a documented $60,000 rehab,
+            supports up to $225,000 (75%). After 6 months with 720+ credit, up to $240,000 (80%). In
+            either case the rent must cover the new payment at a DSCR of at least 1.0. In Georgia and
+            Texas, DSCR rate-term and cash-out refinances carry 0% origination: see the{' '}
+            <Link href="/lending/georgia/dscr-refinance" className="text-primary hover:underline">
+              Georgia DSCR cash-out refinance
+            </Link>{' '}
+            and{' '}
+            <Link href="/lending/texas/dscr-refinance" className="text-primary hover:underline">
+              Texas DSCR cash-out refinance
+            </Link>{' '}
+            pages.
+          </p>
+
+          <h2 className="text-3xl font-bold tracking-tight mt-12 mb-6">
             Frequently Asked Questions
           </h2>
           <div className="space-y-6 not-prose">
