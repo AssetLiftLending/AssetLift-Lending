@@ -520,7 +520,7 @@ const ApplyForm = () => {
                   <Label htmlFor="strategy">Investment Strategy *</Label>
                   <Select
                     value={formData.strategy}
-                    onValueChange={(value) => handleChange("strategy", value)}
+                    onValueChange={(value) => { if (value) handleChange("strategy", value); }}
                   >
                     <SelectTrigger className={`h-11 rounded-xl bg-background ${errors.strategy ? "border-destructive" : ""}`}>
                       <SelectValue placeholder="Select strategy" />
@@ -541,7 +541,7 @@ const ApplyForm = () => {
                   <Label htmlFor="loanPurpose">Loan Purpose *</Label>
                   <Select
                     value={formData.loanPurpose}
-                    onValueChange={(value) => handleChange("loanPurpose", value)}
+                    onValueChange={(value) => { if (value) handleChange("loanPurpose", value); }}
                   >
                     <SelectTrigger className={`h-11 rounded-xl bg-background ${errors.loanPurpose ? "border-destructive" : ""}`}>
                       <SelectValue placeholder="Purchase or Refinance?" />
@@ -558,7 +558,7 @@ const ApplyForm = () => {
                   <Label htmlFor="contactMethod">Preferred Contact Method *</Label>
                   <Select
                     value={formData.contactMethod}
-                    onValueChange={(value) => handleChange("contactMethod", value)}
+                    onValueChange={(value) => { if (value) handleChange("contactMethod", value); }}
                   >
                     <SelectTrigger className={`h-11 rounded-xl bg-background ${errors.contactMethod ? "border-destructive" : ""}`}>
                       <SelectValue placeholder="How should we reach you?" />
@@ -630,7 +630,7 @@ const ApplyForm = () => {
                   <Label htmlFor="creditScore">Estimated Credit Score</Label>
                   <Select
                     value={formData.creditScore}
-                    onValueChange={(value) => handleChange("creditScore", value)}
+                    onValueChange={(value) => { if (value) handleChange("creditScore", value); }}
                   >
                     <SelectTrigger className="h-11 rounded-xl bg-background">
                       <SelectValue placeholder="Select range" />
