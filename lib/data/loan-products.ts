@@ -477,6 +477,11 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
           "Qualifying DSCR purchase loans may reach up to 85% LTV, and qualifying DSCR cash-out refinances may reach up to 80% LTV. Maximum leverage depends on credit score, DSCR ratio, property type, value, rent support, reserves, seasoning, and current program guidelines.",
       },
       {
+        question: "Do I need seasoning for a DSCR cash-out refinance?",
+        answer:
+          "Not always. Up to 80% LTV cash-out requires at least 6 months of ownership and 720+ credit. If you have owned the property less than 6 months and completed a real renovation, a cash-out refinance can go up to 75% LTV of the new appraised value with no seasoning, as long as you document the work (before and after photos, renovation budget, and contractor invoices) and the property is leased, not vacant. With only light work, value is the lower of the appraisal or the purchase price plus documented improvements until 6 months pass. In Georgia and Texas, DSCR refinances also carry 0% origination; see our Georgia and Texas DSCR refinance pages.",
+      },
+      {
         question: "Is there a maximum number of DSCR loans I can have?",
         answer:
           "No. Unlike conventional mortgages, which are subject to the Fannie Mae 10-property limit, our DSCR program has no cap on the number of loans per borrower. You can finance 5, 25, or 100 properties with AssetLift Lending, and each is underwritten independently based on its own cash flow. This makes DSCR lending the only realistic option for investors building large rental portfolios.",

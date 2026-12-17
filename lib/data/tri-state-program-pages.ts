@@ -25,18 +25,58 @@ export interface TriStateProgramPage {
 const ZERO_ORIGINATION_REFI_DISCLAIMER =
   '0% origination applies to DSCR rate-term and cash-out refinances on non-owner-occupied investment properties in Georgia and Texas. Third-party costs (appraisal, title, attorney or escrow, insurance, recording, and taxes) still apply. Subject to underwriting, approval, and program availability; terms can change. Not a commitment to lend.';
 
+// Cash-out leverage and seasoning, checked Dec 16, 2026 against the capital partner's current DSCR
+// refinance program (program emails Dec 2 and Dec 16, 2026; a Dec 3 decision shows the light-rehab rule):
+// - Owned 6+ months: up to 80% LTV cash-out, 720+ credit.
+// - Owned under 6 months: up to 75% LTV cash-out on the appraised value, no seasoning, when the
+//   renovation is documented (before/after photos, budget, invoices) and the property is not vacant.
+// - Under 6 months with limited renovation: value is the lesser of the appraisal or purchase price
+//   plus documented improvements.
+// 80% and no-seasoning never combine on one file. Keep every page saying exactly this.
+const SEASONING_RULES_DISCLAIMER =
+  ' Up to 80% LTV cash-out requires at least 6 months of ownership and 720+ credit. Owned less than 6 months: cash-out up to 75% LTV of the appraised value with a documented renovation (before and after photos, budget, and invoices) and an occupied property; with limited renovation, value is the lower of the appraisal or purchase price plus documented improvements.';
+
 const zeroOriginationRefiFit = [
   'DSCR rate-term and cash-out refinances with 0% origination',
   'Business-purpose loans on non-owner-occupied investment properties only',
-  'Up to 80% LTV on cash-out, $100K-$5M loan range, 660+ credit',
-  'Minimum DSCR 1.0, 30-year fixed or 5/6 ARM, LLC vesting available',
+  'Up to 80% LTV cash-out after 6 months of ownership with 720+ credit',
+  'No seasoning after a documented heavy rehab: up to 75% LTV of the new appraised value',
+  '$100K-$5M loan range, 660+ credit, minimum DSCR 1.0',
+  '30-year fixed or 5/6 ARM, LLC vesting available',
   'Rentals that are leased or have supported market rent',
 ];
 
 const zeroOriginationRefiHighlights = [
   { label: 'Origination', value: '0% on DSCR Refis' },
   { label: 'Cash-Out', value: 'Up to 80% LTV' },
-  { label: 'Property', value: 'Non-Owner Occupied' },
+  { label: 'Seasoning', value: 'None After Rehab' },
+];
+
+const refiWhatToPrepare = (taxLine: string) => [
+  'Property address, current loan payoff, and estimated value',
+  'Purchase date and settlement statement (sets which seasoning rule applies)',
+  'Current signed lease, or market rent support if between tenants',
+  taxLine,
+  'Owned under 6 months: before and after photos, renovation budget, and contractor invoices',
+  'Requested loan amount, cash-out goal, and LLC details',
+];
+
+const noSeasoningFaqs = (stateName: string) => [
+  {
+    question: `Can I do a cash-out refinance on a ${stateName} rental without seasoning?`,
+    answer:
+      'Yes, if you renovated it. If you have owned the property less than 6 months, a DSCR cash-out refinance can go up to 75% of the new appraised value when you document the renovation with before and after photos, the renovation budget, and contractor invoices, and the property is leased (not vacant). Example: buy for $150,000, document a $60,000 rehab, lease it, and it appraises at $300,000 three months later. 75% of $300,000 is $225,000, enough to pay off a $180,000 rehab loan with about $45,000 left before closing costs. With only light work, value is the lower of the appraisal or what you paid plus documented improvements ($210,000 in this example), until you reach 6 months of ownership.',
+  },
+  {
+    question: 'Can I get 80% LTV cash-out with no seasoning?',
+    answer:
+      'No. Up to 80% LTV cash-out requires at least 6 months of ownership and a 720+ credit score. Before 6 months, the maximum is 75% LTV of the appraised value, and only with a documented renovation. If the rehab is done and the property is leased, refinancing early at 75% and refinancing later at 80% are both options; we can price both.',
+  },
+  {
+    question: 'Is this a good exit from a fix and flip or bridge loan?',
+    answer:
+      'Yes. This is the BRRRR refinance: once the renovation is complete and a tenant is in place, a 30-year DSCR loan can pay off the short-term rehab loan without waiting 6 months, based on the new appraised value. The rent must cover the full monthly payment (principal, interest, taxes, insurance, and HOA) at a DSCR of at least 1.0.',
+  },
 ];
 
 const sharedQualification = [
@@ -378,27 +418,22 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
     stateAbbreviation: 'GA',
     programSlug: 'dscr-refinance',
     programName: 'DSCR Refinance',
-    title: 'Georgia DSCR Refinance: 0% Origination',
+    title: 'Georgia DSCR Cash-Out Refinance: 80% LTV, 0% Origination',
     description:
-      'Georgia DSCR cash-out and rate-term refinance with 0% origination. Qualify on rent, close in your LLC. Investment properties only. Call 929-639-2284.',
-    h1: 'Georgia DSCR Refinance With 0% Origination',
+      'Georgia DSCR cash-out refinance up to 80% LTV, 0% origination. No seasoning after a documented rehab (up to 75% LTV). Investment properties only.',
+    h1: 'Georgia DSCR Cash-Out Refinance: Up to 80% LTV, 0% Origination',
     intro:
-      'Refinancing a Georgia rental? On DSCR rate-term and cash-out refinances, AssetLift Lending charges 0% origination. You qualify on the property’s rent rather than your tax returns, and you can close in your LLC. On a $400,000 cash-out refinance, a 2-point origination fee would be $8,000; at 0%, that money stays in the deal.',
+      'Refinancing a Georgia rental? AssetLift Lending offers DSCR cash-out refinances up to 80% loan-to-value with 0% origination. Just finished a heavy rehab? You don’t have to wait 6 months: with the renovation documented and a tenant in place, you can cash out up to 75% of the new appraised value right away. You qualify on the property’s rent rather than your tax returns, and you can close in your LLC. On a $400,000 cash-out refinance, a 2-point origination fee would be $8,000; at 0%, that money stays in the deal.',
     markets: ['Atlanta', 'Savannah', 'Augusta', 'Columbus', 'Macon', 'Athens'],
     fit: zeroOriginationRefiFit,
     highlights: zeroOriginationRefiHighlights,
-    disclaimer: ZERO_ORIGINATION_REFI_DISCLAIMER,
+    disclaimer: ZERO_ORIGINATION_REFI_DISCLAIMER + SEASONING_RULES_DISCLAIMER,
     localNotes: [
       'Georgia closings are handled by a closing attorney. Ask for the attorney fee early so it is in your cash-to-close math.',
       'Georgia charges an intangible recording tax on long-term notes secured by Georgia real estate ($1.50 per $500 of loan amount, capped at $25,000). On a refinance, how much applies depends on how the existing debt is handled; your closing attorney confirms it.',
       'Georgia landlords must disclose flood history on residential leases, and insurance in flood-prone areas can move your DSCR. Price the flood and hazard policy before you size the loan.',
     ],
-    whatToPrepare: [
-      'Property address, current loan payoff, and estimated value',
-      'Current leases or market rent support',
-      'Property taxes, insurance, and HOA amounts',
-      'Requested loan amount, cash-out goal, and LLC details',
-    ],
+    whatToPrepare: refiWhatToPrepare('Property taxes, insurance, and HOA amounts'),
     faqs: [
       {
         question: 'Is there really no origination fee on a Georgia DSCR refinance?',
@@ -408,8 +443,9 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
       {
         question: 'How much cash can I take out of a Georgia rental?',
         answer:
-          'DSCR cash-out refinances go up to 80% loan-to-value. For example, on a rental appraised at $500,000 with a $200,000 payoff, 80% LTV is $400,000, which could leave roughly $200,000 before closing costs. The final amount depends on the appraisal, rent coverage, credit, and seasoning.',
+          'DSCR cash-out refinances go up to 80% loan-to-value. For example, on a rental appraised at $500,000 with a $200,000 payoff, 80% LTV is $400,000, which could leave roughly $200,000 before closing costs. 80% LTV requires at least 6 months of ownership and 720+ credit; owned less than 6 months, the limit is 75% LTV with a documented renovation. The final amount depends on the appraisal, rent coverage, and credit.',
       },
+      ...noSeasoningFaqs('Georgia'),
       {
         question: 'Do I need tax returns to refinance a rental in Georgia?',
         answer:
@@ -428,27 +464,22 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
     stateAbbreviation: 'TX',
     programSlug: 'dscr-refinance',
     programName: 'DSCR Refinance',
-    title: 'Texas DSCR Refinance: 0% Origination',
+    title: 'Texas DSCR Cash-Out Refinance: 80% LTV, 0% Origination',
     description:
-      'Texas DSCR cash-out and rate-term refinance with 0% origination. Qualify on rent, close in your LLC. Investment properties only. Call 929-639-2284.',
-    h1: 'Texas DSCR Refinance With 0% Origination',
+      'Texas DSCR cash-out refinance up to 80% LTV, 0% origination. No seasoning after a documented rehab (up to 75% LTV). Investment properties only.',
+    h1: 'Texas DSCR Cash-Out Refinance: Up to 80% LTV, 0% Origination',
     intro:
-      'Refinancing a Texas rental? On DSCR rate-term and cash-out refinances, AssetLift Lending charges 0% origination. You qualify on the property’s rent rather than your tax returns, and you can close in your LLC. On a $400,000 cash-out refinance, a 2-point origination fee would be $8,000; at 0%, that money stays in the deal.',
+      'Refinancing a Texas rental? AssetLift Lending offers DSCR cash-out refinances up to 80% loan-to-value with 0% origination. Just finished a heavy rehab? You don’t have to wait 6 months: with the renovation documented and a tenant in place, you can cash out up to 75% of the new appraised value right away. You qualify on the property’s rent rather than your tax returns, and you can close in your LLC. On a $400,000 cash-out refinance, a 2-point origination fee would be $8,000; at 0%, that money stays in the deal.',
     markets: ['Dallas', 'Houston', 'San Antonio', 'Austin', 'Fort Worth', 'El Paso', 'Arlington', 'Plano'],
     fit: zeroOriginationRefiFit,
     highlights: zeroOriginationRefiHighlights,
-    disclaimer: ZERO_ORIGINATION_REFI_DISCLAIMER,
+    disclaimer: ZERO_ORIGINATION_REFI_DISCLAIMER + SEASONING_RULES_DISCLAIMER,
     localNotes: [
       'Texas property taxes are often a large part of the monthly payment. Use the current tax bill, not last year’s, when you check DSCR coverage.',
       'Texas home-equity (Section 50(a)(6)) rules are written for homesteads. Business-purpose loans are for non-owner-occupied investment properties, so the property cannot be your homestead.',
       'Texas title insurance rates are set by the Texas Department of Insurance, so title premiums are predictable. Hail and wind insurance on the Gulf Coast and in North Texas can still change your DSCR.',
     ],
-    whatToPrepare: [
-      'Property address, current loan payoff, and estimated value',
-      'Current leases or market rent support',
-      'Current Texas property tax bill, insurance, and HOA amounts',
-      'Requested loan amount, cash-out goal, and LLC details',
-    ],
+    whatToPrepare: refiWhatToPrepare('Current Texas property tax bill, insurance, and HOA amounts'),
     faqs: [
       {
         question: 'Is there really no origination fee on a Texas DSCR refinance?',
@@ -458,8 +489,9 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
       {
         question: 'How much cash can I take out of a Texas rental?',
         answer:
-          'DSCR cash-out refinances go up to 80% loan-to-value. For example, on a rental appraised at $500,000 with a $200,000 payoff, 80% LTV is $400,000, which could leave roughly $200,000 before closing costs. The final amount depends on the appraisal, rent coverage, credit, and seasoning.',
+          'DSCR cash-out refinances go up to 80% loan-to-value. For example, on a rental appraised at $500,000 with a $200,000 payoff, 80% LTV is $400,000, which could leave roughly $200,000 before closing costs. 80% LTV requires at least 6 months of ownership and 720+ credit; owned less than 6 months, the limit is 75% LTV with a documented renovation. The final amount depends on the appraisal, rent coverage, and credit.',
       },
+      ...noSeasoningFaqs('Texas'),
       {
         question: 'Can I do a cash-out refinance on a Texas rental held in an LLC?',
         answer:
