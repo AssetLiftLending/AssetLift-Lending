@@ -75,7 +75,10 @@ const ApplyForm = () => {
     const source = searchParams.get('source') || undefined;
     const rawPurpose = searchParams.get('loanPurpose');
     const strategy = searchParams.get('strategy') || (source === 'dscr-calculator' || rawPurpose === 'dscr' ? 'rental' : source === 'fix-and-flip-calculator' || rawPurpose === 'fix-and-flip' ? 'fix-flip' : rawPurpose === 'ground-up-construction' ? 'ground-up' : '');
-    const purpose = rawPurpose === 'refinance' || rawPurpose === 'purchase' ? rawPurpose : '';
+    const rawPurposeOverride = searchParams.get('purpose');
+    const purpose = rawPurpose === 'refinance' || rawPurpose === 'purchase'
+      ? rawPurpose
+      : rawPurposeOverride === 'refinance' || rawPurposeOverride === 'purchase' ? rawPurposeOverride : '';
     const calculatorSummary = source === 'dscr-calculator'
       ? [
           `DSCR calculator scenario (${purpose || 'purchase'}):`,
@@ -268,6 +271,8 @@ const ApplyForm = () => {
         creditScore: formData.creditScore || "",
         propertyAddress: formData.location,
         message: formData.dealOverview || "",
+        // Which page sent the lead (e.g. texas-dscr-refinance), so GA/TX refinance leads can be counted.
+        leadSource: queryRef.current?.get('source') || "apply",
       });
 
       // The CRM is an independent delivery channel from the notification email.
