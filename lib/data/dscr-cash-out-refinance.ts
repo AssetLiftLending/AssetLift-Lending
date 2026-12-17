@@ -70,7 +70,7 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     },
     {
       requirement: 'Occupancy',
-      detail: 'The property must be leased (or supported by market rent where the program allows).',
+      detail: 'Rent and occupancy evidence are reviewed under applicable underwriting guidelines.',
     },
     {
       requirement: 'Credit',
@@ -91,7 +91,7 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     {
       step: 'Appraisal and documents',
       description:
-        'The appraisal sets the value and market rent. We collect the lease, entity documents, and payoff statement for underwriting.',
+        'The appraisal sets the value and market rent. Rent and occupancy evidence, entity documents, and the payoff statement are reviewed under applicable underwriting guidelines.',
     },
     {
       step: 'Close and get paid',
@@ -103,12 +103,12 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     {
       title: 'BRRRR refinance out of hard money',
       description:
-        'Rehab done and tenant in place? Refinance out of the hard money loan into a 30-year DSCR loan instead of carrying short-term interest.',
+        'Carrying a hard money or rehab loan on a rental? A DSCR cash-out refinance can replace the short-term debt with a 30-year loan, subject to underwriting.',
     },
     {
       title: 'Fix and flip turned rental',
       description:
-        'The flip did not sell at your number. Lease it and refinance into a 30-year DSCR loan.',
+        'The flip did not sell at your number. A DSCR cash-out refinance can move it into 30-year rental financing, subject to underwriting.',
     },
     {
       title: 'Equity from a rental you own',
@@ -118,7 +118,7 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     {
       title: 'Bridge loan maturity',
       description:
-        'Bridge or rehab loan coming due? A DSCR cash-out refinance can pay it off and return equity, as long as the rent covers the new payment.',
+        'Bridge loan coming due? A DSCR cash-out refinance can pay it off and return equity, subject to rent coverage at a DSCR of at least 1.0 and underwriting.',
     },
   ],
   faqs: [
@@ -130,7 +130,7 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     {
       question: 'How much cash can I take out? (worked example)',
       answer:
-        'Say a leased rental appraises at $300,000 and you owe $180,000 on it. 80% of $300,000 is $240,000. After paying off the $180,000, that leaves about $60,000 before closing costs, as long as the rent covers the new payment at a DSCR of at least 1.0.',
+        'Say a rental appraises at $300,000 and you owe $180,000 on it. 80% of $300,000 is $240,000. After paying off the $180,000, that leaves about $60,000 before closing costs, as long as the rent covers the new payment at a DSCR of at least 1.0.',
     },
     {
       question: 'What credit score do I need?',
@@ -138,9 +138,9 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
         'The advertised minimum credit score is 660. Credit is reviewed with the rest of the file, including rent coverage, reserves, and the appraisal.',
     },
     {
-      question: 'Does the property have to be rented?',
+      question: 'How is rent reviewed?',
       answer:
-        'The rent must cover the full monthly payment at a DSCR of at least 1.0. Have a signed lease in place, or market rent support from the appraisal where the program allows.',
+        'The rent must cover the full monthly payment at a DSCR of at least 1.0. Rent and occupancy evidence are reviewed under applicable underwriting guidelines.',
     },
     {
       question: 'Do I need tax returns for a DSCR cash-out refinance?',
