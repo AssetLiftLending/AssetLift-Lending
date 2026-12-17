@@ -8,16 +8,15 @@ import { DSCR_CASH_OUT_REFINANCE as product } from '@/lib/data/dscr-cash-out-ref
 const URL = 'https://www.assetliftlending.com/loans/dscr-cash-out-refinance';
 
 const DIRECT_ANSWER =
-  'A DSCR cash-out refinance replaces the loan on a rental with a new 30-year loan sized on the property’s value and rent, and pays you the equity in cash. With AssetLift, cash-out goes up to 80% LTV after 6 months of ownership with 720+ credit. Owned less than 6 months? You can cash out up to 75% of the new appraised value with no seasoning when the renovation is documented (before and after photos, budget, and invoices) and the property is leased.';
+  'A DSCR cash-out refinance replaces the loan on a rental with a new 30-year loan sized on the property’s value and rent, and pays you the equity in cash. With AssetLift, DSCR cash-out refinances go up to 80% LTV, with a 660 minimum credit score and a minimum DSCR of 1.0. DSCR rate-term and cash-out refinances carry 0% origination; third-party costs still apply. Investment properties only, subject to underwriting.';
 
 export const metadata: Metadata = createMetadata({
-  title: 'DSCR Cash-Out Refinance: 80% LTV, No Seasoning After Rehab',
+  title: 'DSCR Cash-Out Refinance: Up to 80% LTV, 0% Origination',
   description: product.description,
   path: '/loans/dscr-cash-out-refinance',
   keywords: [
     'DSCR cash-out refinance',
-    'no seasoning cash-out refinance',
-    'DSCR refinance no seasoning',
+    'DSCR refinance 0% origination',
     'BRRRR refinance',
     '80% LTV cash-out refinance rental property',
     'cash-out refinance investment property',
@@ -64,7 +63,7 @@ export default function DscrCashOutRefinancePage() {
         directAnswer={DIRECT_ANSWER}
         cta={{
           heading: 'Price your cash-out refinance',
-          copy: 'Send the property address, purchase date and price, rehab spent, current payoff, monthly rent, taxes, insurance, and how much cash you want out. We will price the no-seasoning path against waiting for 6 months so you can compare.',
+          copy: 'Send the property address, purchase date and price, rehab spent, current payoff, monthly rent, taxes, insurance, and how much cash you want out. We will size the loan on value and rent and send cash-out terms, subject to underwriting.',
           primaryLabel: 'Request Cash-Out Terms',
           primaryHref: '/apply?loanPurpose=dscr&purpose=refinance&source=dscr-cash-out-refinance',
           secondaryLabel: 'Run the Refinance Numbers',

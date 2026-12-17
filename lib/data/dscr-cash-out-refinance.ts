@@ -5,41 +5,34 @@ import type { LoanProduct } from './loan-products';
  *
  * Kept out of LOAN_PRODUCTS on purpose so the /loans index and the existing program pages do not change.
  *
- * Terms checked Dec 16, 2026 against the capital partner's current DSCR refinance program
- * (program notices Dec 2 and Dec 16, 2026; Dec 3 file decision for the light-rehab rule):
- * - Owned 6+ months: up to 80% LTV cash-out, 720+ credit.
- * - Owned under 6 months: up to 75% LTV of the appraised value, no seasoning, with documented renovation
- *   (before/after photos, budget, invoices) and an occupied property.
- * - Under 6 months, limited renovation: lesser of appraisal or purchase price plus documented improvements.
- * - 0% origination only on GA and TX DSCR refinances (owner-approved Dec 15-16, 2026).
- * Keep identical to lib/data/tri-state-program-pages.ts (SEASONING_RULES_DISCLAIMER).
+ * Advertised terms on this page are limited to what the owner has approved for the national DSCR program:
+ * - DSCR cash-out refinance up to 80% LTV.
+ * - DSCR rate-term and cash-out refinances at 0% origination, smaller loans included (third-party costs apply).
+ * - 660 minimum credit score advertised (do not advertise lower).
+ * - Minimum DSCR 1.0.
+ * Do not add seasoning rules, credit tiers, or state restrictions here without the owner's explicit approval.
  */
 export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
   slug: 'dscr-cash-out-refinance',
   title: 'DSCR Cash-Out Refinance',
   description:
-    'DSCR cash-out refinance up to 80% LTV, or up to 75% of appraised value with no seasoning after a documented rehab. Investment properties only.',
-  heroTitle: 'DSCR Cash-Out Refinance: Up to 80% LTV, No Seasoning After Rehab',
+    'DSCR cash-out refinance up to 80% LTV with 0% origination. Qualify on rent, 660+ credit, 1.0 minimum DSCR. Investment properties only.',
+  heroTitle: 'DSCR Cash-Out Refinance: Up to 80% LTV, 0% Origination',
   heroSubtitle:
-    'Pull equity out of a non-owner-occupied rental based on its rent, not your tax returns. Just finished a rehab? Refinance on the new appraised value without waiting 6 months.',
+    'Pull equity out of a non-owner-occupied rental based on its rent, not your tax returns.',
   overview:
-    'A DSCR cash-out refinance replaces the loan on a rental property with a new 30-year loan sized on the property’s value and rent, and pays you the difference in cash. Qualification is based on the debt service coverage ratio: the monthly rent compared with the full payment (principal, interest, taxes, insurance, and HOA dues). Tax returns, W-2s, and debt-to-income ratios are not used to qualify.\n\nHow much you can take out depends mostly on how long you have owned the property. After 6 months of ownership, with a 720+ credit score, cash-out can go up to 80% LTV of the appraised value. If you have owned it less than 6 months and completed a real renovation, you can still cash out up to 75% of the new appraised value with no seasoning, as long as you document the work with before and after photos, the renovation budget, and contractor invoices, and the property is leased. With only light work in the first 6 months, the value used is the lower of the appraisal or what you paid plus documented improvements.\n\nThe two paths never combine: 80% requires 6 months of ownership. For a BRRRR investor sitting in a hard money loan, the no-seasoning path means paying off the rehab loan as soon as the tenant moves in, instead of carrying short-term interest for months. In Georgia and Texas, DSCR rate-term and cash-out refinances also carry 0% origination.',
+    'A DSCR cash-out refinance replaces the loan on a rental property with a new 30-year loan sized on the property’s value and rent, and pays you the difference in cash. Qualification is based on the debt service coverage ratio: the monthly rent compared with the full payment (principal, interest, taxes, insurance, and HOA dues). Tax returns, W-2s, and debt-to-income ratios are not used to qualify.\n\nWith AssetLift, a DSCR cash-out refinance can go up to 80% LTV of the appraised value. The advertised minimum credit score is 660, and the rent has to cover the full monthly payment at a DSCR of at least 1.0. Final terms depend on the appraisal, rent, credit, reserves, and underwriting.\n\nDSCR rate-term and cash-out refinances carry 0% origination, and smaller loans are eligible too. Third-party costs such as appraisal, title, insurance, and recording still apply. For a BRRRR investor sitting in a hard money or bridge loan, a DSCR cash-out refinance can pay off the short-term debt and move the property into long-term financing.',
   keyStats: [
-    { label: 'Cash-Out (6+ months)', value: 'Up to 80% LTV' },
-    { label: 'No Seasoning (after rehab)', value: 'Up to 75% LTV' },
+    { label: 'Max Cash-Out', value: 'Up to 80% LTV' },
+    { label: 'Origination', value: '0%' },
     { label: 'Minimum DSCR', value: '1.0' },
     { label: 'Minimum Credit', value: '660' },
   ],
   features: [
     {
-      title: 'No seasoning after a documented rehab',
+      title: 'Up to 80% LTV cash-out',
       description:
-        'Owned less than 6 months? Cash out up to 75% of the new appraised value, not your purchase price, when the renovation is documented and the property is leased.',
-    },
-    {
-      title: 'Up to 80% LTV after 6 months',
-      description:
-        'Once you have owned the property 6 months and have a 720+ credit score, cash-out can reach 80% of the appraised value.',
+        'Cash-out can reach 80% of the appraised value, subject to rent coverage, credit, and underwriting.',
     },
     {
       title: 'Qualify on rent, not income',
@@ -52,9 +45,9 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
         'Business-purpose loans on non-owner-occupied 1-4 unit rentals, commonly closed in an LLC with a personal guarantee.',
     },
     {
-      title: '0% origination in Georgia and Texas',
+      title: '0% origination on DSCR refinances',
       description:
-        'DSCR rate-term and cash-out refinances on Georgia and Texas investment properties carry 0% origination. Third-party costs still apply.',
+        'DSCR rate-term and cash-out refinances carry 0% origination, and smaller loans are eligible too. Third-party costs still apply.',
     },
     {
       title: '30-year fixed or ARM',
@@ -68,9 +61,8 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
       detail: 'Non-owner-occupied investment property (1-4 units, warrantable condos, townhomes). Not your primary residence or homestead.',
     },
     {
-      requirement: 'Ownership time (seasoning)',
-      detail:
-        '6+ months: up to 80% LTV with 720+ credit. Under 6 months: up to 75% of appraised value with a documented renovation; light work uses the lower of the appraisal or purchase price plus improvements.',
+      requirement: 'Cash-out LTV',
+      detail: 'Up to 80% of the appraised value.',
     },
     {
       requirement: 'Rent coverage',
@@ -78,15 +70,11 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     },
     {
       requirement: 'Occupancy',
-      detail: 'The property must be leased (or supported by market rent where the program allows). It cannot be vacant for a no-seasoning cash-out.',
+      detail: 'The property must be leased (or supported by market rent where the program allows).',
     },
     {
       requirement: 'Credit',
-      detail: '660 minimum; 720+ for 80% LTV cash-out.',
-    },
-    {
-      requirement: 'Renovation documentation (under 6 months)',
-      detail: 'Before and after photos, renovation budget or scope of work, contractor invoices and receipts, and the purchase settlement statement.',
+      detail: '660 minimum.',
     },
   ],
   process: [
@@ -96,14 +84,14 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
         'Property address, purchase date and price, rehab spent, current payoff, monthly rent, taxes, insurance, and the cash-out you want.',
     },
     {
-      step: 'Pick the path',
+      step: 'Review the numbers',
       description:
-        'We price the no-seasoning path (up to 75% now) against waiting for 6 months (up to 80%) so you can compare proceeds with the extra months of interest.',
+        'We size the loan on the property’s value and rent, up to 80% LTV with a DSCR of at least 1.0, and show you the estimated proceeds after payoff.',
     },
     {
       step: 'Appraisal and documents',
       description:
-        'The appraisal sets the value and market rent. Under 6 months, we submit your renovation photos, budget, and invoices with the file.',
+        'The appraisal sets the value and market rent. We collect the lease, entity documents, and payoff statement for underwriting.',
     },
     {
       step: 'Close and get paid',
@@ -115,17 +103,17 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     {
       title: 'BRRRR refinance out of hard money',
       description:
-        'Rehab done and tenant in place at month 3? Refinance on the new value instead of carrying hard money interest until month 6.',
+        'Rehab done and tenant in place? Refinance out of the hard money loan into a 30-year DSCR loan instead of carrying short-term interest.',
     },
     {
       title: 'Fix and flip turned rental',
       description:
-        'The flip did not sell at your number. Lease it and refinance into a 30-year DSCR loan, using the appraised value if the renovation is documented.',
+        'The flip did not sell at your number. Lease it and refinance into a 30-year DSCR loan.',
     },
     {
-      title: 'Equity from a seasoned rental',
+      title: 'Equity from a rental you own',
       description:
-        'Owned the property 6+ months with 720+ credit? Cash out up to 80% LTV to fund the next purchase or rehab.',
+        'Cash out up to 80% LTV to fund the next purchase or rehab.',
     },
     {
       title: 'Bridge loan maturity',
@@ -135,29 +123,24 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
   ],
   faqs: [
     {
-      question: 'Can I do a DSCR cash-out refinance with no seasoning?',
+      question: 'What is the maximum LTV on a DSCR cash-out refinance?',
       answer:
-        'Yes, after a documented renovation. If you have owned the property less than 6 months, a DSCR cash-out refinance can go up to 75% of the new appraised value when you provide before and after photos, the renovation budget, and contractor invoices, and the property is leased. With only light work, the value used is the lower of the appraisal or purchase price plus documented improvements until you reach 6 months of ownership.',
-    },
-    {
-      question: 'Can I get 80% LTV cash-out with no seasoning?',
-      answer:
-        'No. Up to 80% LTV cash-out requires at least 6 months of ownership and a 720+ credit score. Before 6 months, the maximum is 75% of the appraised value, and only with a documented renovation.',
+        'Up to 80% of the appraised value. The rent must cover the full monthly payment at a DSCR of at least 1.0, and the loan is subject to credit, reserves, appraisal, and underwriting review.',
     },
     {
       question: 'How much cash can I take out? (worked example)',
       answer:
-        'Say you bought a house for $150,000, put $60,000 into a documented rehab, signed a lease, and it appraises at $300,000 three months after purchase. 75% of $300,000 is $225,000. If you owe $180,000 on the rehab loan, that leaves about $45,000 before closing costs. After 6 months with 720+ credit, 80% would be $240,000, about $15,000 more, which you can weigh against 3 more months of hard money interest.',
+        'Say a leased rental appraises at $300,000 and you owe $180,000 on it. 80% of $300,000 is $240,000. After paying off the $180,000, that leaves about $60,000 before closing costs, as long as the rent covers the new payment at a DSCR of at least 1.0.',
     },
     {
-      question: 'What if I only did a light rehab?',
+      question: 'What credit score do I need?',
       answer:
-        'Within the first 6 months, a light or cosmetic rehab means the loan is based on the lower of the appraisal or what you paid plus documented improvements. In the example above, that would be $210,000 instead of $300,000, so 75% would be $157,500. After 6 months, the appraised value is used.',
+        'The advertised minimum credit score is 660. Credit is reviewed with the rest of the file, including rent coverage, reserves, and the appraisal.',
     },
     {
       question: 'Does the property have to be rented?',
       answer:
-        'Yes for the no-seasoning path: the property cannot be vacant. Have a signed lease in place. The rent must also cover the full monthly payment at a DSCR of at least 1.0.',
+        'The rent must cover the full monthly payment at a DSCR of at least 1.0. Have a signed lease in place, or market rent support from the appraisal where the program allows.',
     },
     {
       question: 'Do I need tax returns for a DSCR cash-out refinance?',
@@ -167,7 +150,7 @@ export const DSCR_CASH_OUT_REFINANCE: LoanProduct = {
     {
       question: 'Is there an origination fee?',
       answer:
-        'In Georgia and Texas, DSCR rate-term and cash-out refinances carry 0% origination. In other states, pricing depends on the scenario. Third-party costs such as appraisal, title, insurance, and recording apply everywhere.',
+        'No. DSCR rate-term and cash-out refinances carry 0% origination, and smaller loans are eligible too. Third-party costs such as appraisal, title, insurance, and recording still apply.',
     },
   ],
 };
