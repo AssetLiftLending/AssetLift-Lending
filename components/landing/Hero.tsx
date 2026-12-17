@@ -108,7 +108,6 @@ export default function Hero() {
     // Captured once so the email and the CRM describe the same act of consent.
     const consent = buildSmsConsentRecord(smsConsent, 'homepage-hero-form');
     try {
-      const value = Number(form.purchasePrice.replace(/\D/g, ''));
       const emailOk = await sendNotification('form', {
         ...consent,
         name: form.name,
@@ -156,8 +155,8 @@ export default function Hero() {
 
       gtagReportConversion();
       gtagEvent('form_submitted', { form_name: 'homepage_hero', loan_type: form.loanType });
-      gtagEvent('generate_lead', { form_name: 'homepage_hero', currency: 'USD', value });
-      metaTrackLead({ currency: 'USD', value });
+      gtagEvent('generate_lead', { form_name: 'homepage_hero', currency: 'USD' });
+      metaTrackLead({ currency: 'USD' });
 
       setSubmitted(true);
     } finally {

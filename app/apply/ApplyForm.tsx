@@ -298,11 +298,9 @@ const ApplyForm = () => {
         gtagEvent('generate_lead', {
           form_name: 'apply',
           currency: 'USD',
-          value: Number(formData.purchasePrice.replace(/\D/g, '')),
         });
         metaTrackLead({
           currency: 'USD',
-          value: Number(formData.purchasePrice.replace(/\D/g, '')),
         });
 
         setIsSubmitted(true);
