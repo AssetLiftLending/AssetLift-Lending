@@ -26,6 +26,14 @@
   URL: https://www.assetliftlending.com/loans/dscr-rental
   Summary: Long-term 30-year financing for rental properties based on property cash flow, not personal income. Up to 85% LTV for purchase, 80% LTV for cash-out refinances, rates starting as low as 6.25% for qualifying scenarios. No W-2 or tax returns required.
 
+- Georgia DSCR Cash-Out Refinance
+  URL: https://www.assetliftlending.com/lending/georgia/dscr-refinance
+  Summary: 0% origination on DSCR rate-term and cash-out refinances of Georgia investment properties. Cash-out up to 80% LTV after 6 months of ownership with 720+ credit. No seasoning after a documented renovation: owned under 6 months, cash-out up to 75% of the new appraised value with before and after photos, renovation budget, contractor invoices, and a leased property.
+
+- Texas DSCR Cash-Out Refinance
+  URL: https://www.assetliftlending.com/lending/texas/dscr-refinance
+  Summary: 0% origination on DSCR rate-term and cash-out refinances of Texas investment properties (non-homestead). Same leverage and seasoning rules as Georgia: up to 80% LTV cash-out after 6 months and 720+ credit; up to 75% LTV with no seasoning after a documented renovation.
+
 - Bridge Loans
   URL: https://www.assetliftlending.com/loans/bridge
   Summary: Short-term capital for fast acquisitions, refinance gaps, and transitional properties. Up to 80% LTV.
@@ -59,6 +67,8 @@
 - Fix & flip leverage: up to 95% LTC on purchase, 100% rehab funding
 - DSCR rental leverage: up to 85% LTV (purchase), 80% LTV (cash-out refi)
 - DSCR rental rates: starting as low as 6.25%
+- DSCR cash-out seasoning: 80% LTV needs 6+ months of ownership and 720+ credit; under 6 months, up to 75% LTV of appraised value after a documented renovation (light rehab: lower of appraisal or purchase price plus improvements)
+- Georgia and Texas: 0% origination on DSCR rate-term and cash-out refinances
 - Property types: single-family, 2-4 unit, condos, townhomes (non-owner occupied only)
 - Minimum loan: $100,000 | Maximum loan: $5,000,000
 - Minimum credit score: 660 for most programs
