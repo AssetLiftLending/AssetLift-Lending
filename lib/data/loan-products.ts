@@ -156,6 +156,16 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
           "Many straightforward fix-and-flip files can close in as fast as 5 business days from the date a complete application is received, subject to underwriting, valuation, title, and file complexity.",
       },
       {
+        question: "How much of the purchase price can you finance on a fix and flip?",
+        answer:
+          "There are two leverage options. Standard: up to 90% of the purchase price, origination from 1.35 points, up to 92.5% of total cost. Max leverage: up to 95% of the purchase price, origination from 1.75 points, up to 100% of total cost. Both fund 100% of the approved rehab budget, and the total loan is capped at 75% of the after-repair value. See every term on our key facts page.",
+      },
+      {
+        question: "What do extensions cost, and is there minimum interest?",
+        answer:
+          "Extensions are 0.5 points per 3-month extension. There is no minimum earned interest, and interest accrues only on funds drawn, so you do not pay interest on rehab money still held for future draws.",
+      },
+      {
         question: "Do you finance the full renovation cost?",
         answer:
           "Yes, we finance up to 100% of the renovation budget as outlined in your approved scope of work. Renovation funds are held in escrow and released in draws as work is completed and inspected. This means you do not need to fund renovations out of pocket, though the total loan amount (purchase plus rehab) is capped at 70% to 75% of the property's after-repair value.",
@@ -480,6 +490,21 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
         question: "Do I need seasoning for a DSCR cash-out refinance?",
         answer:
           "Not after a heavy rehab. With AssetLift you do not have to wait 6 months: once the renovation is documented (before and after photos, renovation budget, and contractor invoices), a DSCR cash-out refinance can go up to 80% LTV of the new appraised value. With only light cosmetic work, value may be limited to the purchase price plus documented improvements. DSCR refinances also carry 0% origination; see our DSCR cash-out refinance page.",
+      },
+      {
+        question: "What prepayment penalty options do DSCR loans have?",
+        answer:
+          "You choose: a 5-1-1-1-1 step-down, a flat 1% for five years (1-1-1-1-1), or no prepayment penalty. A shorter or no prepay usually means a slightly higher rate. $0 closing-cost options are available on eligible loans.",
+      },
+      {
+        question: "Do you offer 40-year or interest-only DSCR loans?",
+        answer:
+          "Yes. DSCR loans are available as 30-year fixed, 40-year, adjustable-rate, and interest-only structures. Interest-only lowers the monthly payment, which can help a property clear the minimum DSCR.",
+      },
+      {
+        question: "Do you finance 5-9 unit rental buildings with a DSCR loan?",
+        answer:
+          "Yes. DSCR loans on 5-9 unit buildings go up to 75% LTV on a purchase and 70% on a cash-out refinance, with 680+ credit. Larger multifamily is reviewed under commercial lending.",
       },
       {
         question: "Is there a maximum number of DSCR loans I can have?",
