@@ -177,6 +177,7 @@ export const INDEXABLE_STATIC_PATHS = new Set([
   '/loans/fix-and-flip',
   '/loans/dscr-rental',
   '/loans/dscr-cash-out-refinance',
+  '/key-facts',
   '/loans/ground-up-construction',
   '/loans/bridge',
   '/loans/asset-based-lending',

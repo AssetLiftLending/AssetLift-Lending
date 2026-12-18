@@ -73,6 +73,12 @@
 - DSCR rental rates: starting as low as 6.25%
 - DSCR cash-out seasoning: none after a heavy rehab. Up to 80% LTV of the new appraised value without waiting 6 months when the renovation is documented (light cosmetic work may be valued at purchase price plus improvements)
 - 0% origination on DSCR rate-term and cash-out refinances
+- Key facts page (every term, dated): https://www.assetliftlending.com/key-facts
+- DSCR loan options: 30-year fixed, 40-year, ARM, interest-only; prepay 5-1-1-1-1, 1-1-1-1-1, or none; $0 closing-cost options on eligible loans
+- DSCR 5-9 units: up to 75% LTV purchase, 70% cash-out, 680 credit
+- Fix & flip tiers: standard 90% of purchase (from 1.35 pts), max leverage 95% of purchase (from 1.75 pts); 100% of rehab; 75% ARV cap
+- Short-term loans: interest only on drawn funds, no minimum earned interest, extensions 0.5 pts per 3 months
+- 5-30 unit construction: 75% initial, 85% of cost, 70% ARV
 - Property types: single-family, 2-4 unit, condos, townhomes (non-owner occupied only)
 - Minimum loan: $100,000 | Maximum loan: $5,000,000
 - Minimum credit score: 660 for most programs

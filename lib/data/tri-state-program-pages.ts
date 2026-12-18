@@ -39,7 +39,7 @@ const zeroOriginationRefiFit = [
   'Business-purpose loans on non-owner-occupied investment properties only',
   'Up to 80% LTV cash-out',
   'No seasoning after a heavy rehab: cash out on the new appraised value, no 6-month wait',
-  '$100K-$5M loan range, 660+ credit, minimum DSCR 1.0',
+  '660+ credit, minimum DSCR 1.0',
   '30-year fixed or 5/6 ARM, LLC vesting available',
   'Rentals that are leased or have supported market rent',
 ];
