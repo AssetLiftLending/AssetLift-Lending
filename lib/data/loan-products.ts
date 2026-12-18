@@ -166,6 +166,11 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
           "Extensions are 0.5 points per 3-month extension. There is no minimum earned interest, and interest accrues only on funds drawn, so you do not pay interest on rehab money still held for future draws.",
       },
       {
+        question: "Do you lend over $5 million?",
+        answer:
+          "Yes. Most fix and flip loans fall between $50K and $5MM, and larger projects up to $15MM are reviewed case by case. Send the deal and we will tell you quickly whether it fits.",
+      },
+      {
         question: "Do you finance the full renovation cost?",
         answer:
           "Yes, we finance up to 100% of the renovation budget as outlined in your approved scope of work. Renovation funds are held in escrow and released in draws as work is completed and inspected. This means you do not need to fund renovations out of pocket, though the total loan amount (purchase plus rehab) is capped at 70% to 75% of the property's after-repair value.",
@@ -308,6 +313,11 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
       },
     ],
     faqs: [
+      {
+        question: "Do you lend over $5 million?",
+        answer:
+          "Yes. Most construction loans fall between $50K and $5MM, and larger projects up to $15MM are reviewed case by case. Send the deal and we will tell you quickly whether it fits.",
+      },
       {
         question: "Can I finance the land purchase and construction in one loan?",
         answer:
@@ -479,7 +489,7 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
       {
         question: "What is the minimum down payment for a DSCR purchase loan?",
         answer:
-          "The minimum down payment is 20% of the purchase price for properties with a DSCR of 1.25 or higher. For properties with lower DSCR ratios (between 1.0 and 1.24), a 25% down payment may be required. Properties with DSCR ratios below 1.0 typically require 25% to 30% down. A larger down payment also qualifies you for a lower interest rate, so putting down 25% to 30% can meaningfully improve your borrowing terms.",
+          "Qualifying borrowers can put as little as 15% down (up to 85% LTV). Otherwise, plan on 20% of the purchase price for properties with a DSCR of 1.25 or higher. For properties with lower DSCR ratios (between 1.0 and 1.24), a 25% down payment may be required. Properties with DSCR ratios below 1.0 typically require 25% to 30% down. A larger down payment also qualifies you for a lower interest rate, so putting down 25% to 30% can meaningfully improve your borrowing terms.",
       },
       {
         question: "What is the maximum LTV for AssetLift DSCR loans?",
