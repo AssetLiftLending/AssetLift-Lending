@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ArrowRight, CheckCircle2, FileText, MapPin, Phone } from 'lucide-react';
 import type { TriStateProgramPage as TriStateProgramPageData } from '@/lib/data/tri-state-program-pages';
 import { CITIES } from '@/lib/data/cities';
+import { FUNDED_DEALS } from '@/lib/data/funded-deals';
 
 interface Props {
   page: TriStateProgramPageData;
@@ -198,6 +199,33 @@ export default function TriStateProgramPage({ page }: Props) {
           </div>
         </div>
       </section>
+
+      {(() => {
+        const deals = FUNDED_DEALS.filter((d) => d.stateSlug === page.stateSlug);
+        if (deals.length === 0) return null;
+        return (
+          <section className="pb-14">
+            <div className="container px-4 md:px-6">
+              <div className="rounded-2xl border border-border bg-card p-6">
+                <h2 className="text-xl font-bold mb-4">Recently Funded in {page.stateName}</h2>
+                <ul className="grid md:grid-cols-2 gap-3 text-sm">
+                  {deals.map((d) => (
+                    <li key={d.id} className="rounded-xl bg-background p-4 text-muted-foreground">
+                      <span className="font-semibold text-foreground">${d.amount.toLocaleString('en-US')}</span>{' '}
+                      {d.loanType} ({d.purpose.toLowerCase()}), {d.propertyType.toLowerCase()} in {d.city}, {d.stateAbbr}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-sm">
+                  <Link href="/recently-funded" className="text-primary hover:underline">See all recently funded loans</Link>
+                  {' · '}
+                  <Link href="/key-facts" className="text-primary hover:underline">Key facts and terms</Link>
+                </p>
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       <section className="py-16 md:py-24">
         <div className="container px-4 md:px-6">

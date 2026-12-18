@@ -35,6 +35,7 @@ const RELATED_GUIDES: Record<
     { label: '90% LTC Fix and Flip Loans', href: '/blog/90-ltc-fix-and-flip-loan' },
     { label: 'What Lenders Look For in Scope of Work', href: '/blog/what-lenders-look-for-in-scope-of-work' },
     { label: 'Fix & Flip Calculator', href: '/tools/fix-and-flip-calculator' },
+    { label: 'Key Facts: Every Loan Term on One Page', href: '/key-facts' },
     { label: 'Borrower Package', href: '/resources/fix-and-flip-borrower-package' },
     { label: 'Fix and Flip vs BRRRR Strategy', href: '/compare/fix-and-flip-vs-brrrr-strategy' },
     { label: 'Asset-Based Loan Companies for Investors', href: '/answers/asset-based-loan-companies-real-estate-investors' },
@@ -64,6 +65,7 @@ const RELATED_GUIDES: Record<
     { label: 'BRRRR to DSCR Refinance Guide', href: '/blog/brrrr-refinance-into-dscr-loan' },
     { label: 'DSCR Calculator (Refinance Mode)', href: '/tools/dscr-calculator' },
     { label: 'DSCR Rental Loans', href: '/loans/dscr-rental' },
+    { label: 'Key Facts: Every Loan Term on One Page', href: '/key-facts' },
   ],
   'dscr-rental': [
     { label: 'DSCR Cash-Out Refinance (No Seasoning After Rehab)', href: '/loans/dscr-cash-out-refinance' },
@@ -73,6 +75,7 @@ const RELATED_GUIDES: Record<
     { label: 'How Does a DSCR Loan Work?', href: '/blog/how-does-a-dscr-loan-work' },
     { label: 'BRRRR to DSCR Refinance Guide', href: '/blog/brrrr-refinance-into-dscr-loan' },
     { label: 'DSCR Calculator', href: '/tools/dscr-calculator' },
+    { label: 'Key Facts: Every Loan Term on One Page', href: '/key-facts' },
     { label: 'DSCR vs Conventional Rental Loans', href: '/compare/dscr-loans-vs-conventional-rental-loans' },
     { label: 'Asset-Based Loan Companies for Investors', href: '/answers/asset-based-loan-companies-real-estate-investors' },
     { label: 'DSCR Loans in New York', href: '/lending/new-york/dscr-loans' },
