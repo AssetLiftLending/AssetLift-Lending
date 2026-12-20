@@ -1,13 +1,14 @@
 # Product Marketing Context
 
-*Last updated: May 11, 2026*
+*Last updated: December 20, 2026. Current loan terms: /key-facts (lib/data/key-facts.ts) is the source of truth.*
 
 ## Product Overview
-**One-liner:** Private lending for real estate investors -- fix & flip, DSCR rental, bridge, and construction loans in 40 states.
-**What it does:** AssetLift Lending is primarily a mortgage broker that white-labels lending through capital partners, providing fast private financing for non-owner-occupied investment properties. They also do some direct lending when it's the best fit. Loan amounts range from $100K to $5M with closings possible in as fast as 5 business days.
-**Product category:** Mortgage broker / White-label private lender
-**Product type:** Financial services (lending)
-**Business model:** Primarily a broker model -- revenue from origination and broker fees on deals placed through white-label capital partners. Some direct lending with interest income on balance-sheet loans. No SaaS component.
+**One-liner:** Private lending for real estate investors: fix & flip, DSCR rental and cash-out refinance, bridge, ground-up construction, and commercial loans in 40 states.
+**What it does:** AssetLift Lending is a private lending company that provides fast financing for non-owner-occupied investment properties. Loan amounts range from $50K to $5M, with closings possible in as fast as 5 business days.
+**Product category:** Private lender for real estate investors
+**Product type:** Financial services (business-purpose lending)
+**Public wording rule:** Never describe AssetLift as a mortgage broker, a white-label lender, or a "direct lender". Say "private lender" / "private lending company", and label deals "recently funded".
+**Never publish:** loan amounts above $5M (larger deals are reviewed privately, case by case, but this is not advertised).
 
 ## Target Audience
 **Target companies:** Individual real estate investors, small to mid-size fix-and-flip operators, rental portfolio builders, real estate developers (residential)
@@ -20,8 +21,9 @@
 - Scale a rental portfolio using DSCR loans that don't count against personal DTI
 
 **Use cases:**
-- Fix and flip: Purchase + rehab financing (up to 90% purchase, 100% rehab)
-- DSCR rental: 30-year financing based on property cash flow, not personal income
+- Fix and flip: Purchase + rehab financing (up to 90% purchase standard, 95% max leverage, 100% rehab, capped at 75% ARV; rates from 8.25%)
+- DSCR rental: 30-year financing based on property cash flow, not personal income (up to 85% LTV purchase, DSCR 1.0, 660 credit)
+- DSCR cash-out refinance: up to 80% LTV with NO seasoning after a documented heavy rehab (no 6-month wait); 0% origination on DSCR refinances; all states
 - Bridge: Short-term capital to acquire or reposition before permanent financing
 - Ground-up construction: Financing for new residential builds
 
@@ -29,7 +31,8 @@
 
 | Persona | Cares about | Challenge | Value we promise |
 |---------|-------------|-----------|------------------|
-| Fix & Flip Investor | Speed to close, rehab funding, ARV-based terms | Traditional banks too slow, need high leverage | Close in days, up to 90% purchase + 100% rehab |
+| Fix & Flip Investor | Speed to close, rehab funding, ARV-based terms | Traditional banks too slow, need high leverage | Close in days, up to 90-95% purchase + 100% rehab |
+| BRRRR Investor | Pulling cash out fast after rehab | Most lenders make them wait 6 months or cap at cost basis | 80% LTV cash-out on the new appraised value, no seasoning after heavy rehab, 0% origination |
 | Rental Portfolio Builder | Cash flow qualification, long-term rates, no personal DTI hit | Banks limit # of financed properties, require W-2 income | DSCR loans qualify on rent, 30-year terms |
 | Bridge Buyer | Speed, flexible exit, certainty of execution | Need to close fast on acquisition before securing perm financing | Fast bridge capital, smooth transition to long-term |
 | New Investor | Guidance, someone who works with first-timers | Most hard money lenders require experience | Case-by-case approach for first-time investors |
@@ -40,7 +43,6 @@
 - Banks take 30-60 days to close and require W-2 income verification
 - Many hard money lenders are opaque on terms and slow to respond
 - Online "fintech" lenders have rigid boxes that don't fit every deal
-- Brokers add a layer of delay and confusion between investor and capital
 
 **What it costs them:** Lost deals (another buyer closes first), carrying costs on idle capital, missed market timing, inability to scale
 **Emotional tension:** Fear of losing a deal, frustration with slow/bureaucratic lenders, uncertainty about whether they'll actually close
@@ -53,12 +55,12 @@
 ## Differentiation
 **Key differentiators:**
 - Response within 24 hours (usually hours) -- faster than most competitors
-- Hybrid broker/lender model: primarily brokers through white-label capital partners, with some direct lending -- borrowers get a seamless branded experience either way
+- 80% LTV DSCR cash-out with no seasoning after a heavy rehab, and 0% origination on DSCR refinances (most lenders require 6 months or cap at cost basis)
 - Work with first-time investors on a case-by-case basis (many lenders won't)
 - 40-state coverage with local market knowledge (city/state landing pages)
 - Full spectrum of loan products under one roof (flip, rental, bridge, construction)
 
-**How we do it differently:** White-label broker model means access to multiple capital sources with institutional-style underwriting, combined with the speed and flexibility of a private lender. Borrowers deal with AssetLift as their lender while we match them to the best capital partner behind the scenes.
+**How we do it differently:** Multiple capital sources with institutional-style underwriting, combined with the speed and flexibility of a private lender.
 **Why that's better:** Borrowers get the right capital structure for their deal, not forced into a one-size-fits-all product.
 **Why customers choose us:** Speed, responsiveness, and a team that understands real estate investing from the operator's perspective.
 
@@ -71,7 +73,7 @@
 | "How do I know you'll actually close?" | We respond within 24 hours and many files close in as fast as 5 business days. We don't string borrowers along. |
 | "I already have a lender" | We're happy to provide a second quote. Many borrowers discover better terms or faster execution. |
 
-**Anti-persona:** Owner-occupant home buyers (we only do investment properties). Borrowers looking for sub-$100K loans. People with credit scores below 660. Those unwilling to move at the speed required for private lending.
+**Anti-persona:** Owner-occupant home buyers (we only do investment properties). Borrowers looking for loans under $50K. People with credit scores below 660. Those unwilling to move at the speed required for private lending.
 
 ## Switching Dynamics
 **Push:** Current lender is too slow, lost a deal because financing fell through, tired of providing W-2s and tax returns for every loan, hit the conventional loan cap
@@ -115,7 +117,7 @@
 ## Proof Points
 **Metrics:**
 - 40 states covered
-- $100K - $5M loan range
+- $50K - $5M loan range
 - Up to 90% purchase financing (fix & flip)
 - 100% rehab funding available
 - Close in as fast as 5 business days
@@ -131,12 +133,13 @@
 | Theme | Proof |
 |-------|-------|
 | Speed | Many files close in as fast as 5 business days; response within 24 hours |
-| Flexibility | Lend directly + broker through capital partners; work with first-timers |
-| Coverage | 40 states, 4 loan products, $100K-$5M range |
+| Flexibility | Multiple capital sources; work with first-timers; no seasoning after heavy rehab |
+| Coverage | 40 states, 5 loan products, $50K-$5M range |
 | Investor-first | Asset-based underwriting, no W-2 required for DSCR |
 
 ## Goals
 **Business goal:** Generate qualified loan applications from real estate investors through organic search, paid ads, and direct outreach
+**SEO focus:** Rank nationwide (national loan-type pages, /key-facts, calculators, guides), with Georgia and Texas as the priority states to win first, then NJ, NY, CT.
 **Conversion action:** Submit a loan application at /apply (or call 929-639-2284)
 **Current metrics:** SEO audit grade B+ (April 2026), 524 indexed URLs, 248 blog posts, 13 comparison pages, 77+ geo pages
 

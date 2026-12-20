@@ -44,7 +44,7 @@ export const SHORT_TERM_FACTS: FactRow[] = [
   ['Term options', '13 and 19 months; longer on construction'],
   ['Draws', 'Released as work is verified'],
   ['Bridge', `${PROGRAM_TERMS.bridge.maxLtv}, priced to the deal`],
-  ['Loan size', 'Typically $50K to $5MM; larger projects up to $15MM reviewed case by case'],
+  ['Loan size', '$50K to $5MM'],
 ];
 
 export const COMPANY_FACTS: FactRow[] = [

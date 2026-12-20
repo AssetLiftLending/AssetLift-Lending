@@ -8,7 +8,7 @@ Built with Next.js 15, Tailwind CSS, deployed on Vercel.
 - Blog content: TypeScript data files in `lib/data/blog-posts.ts` and `lib/data/generated-blog-posts.ts`
 - Loan products: `lib/data/loan-products.ts`
 - Geo pages: `lib/data/states.ts` and `lib/data/cities.ts`
-- Marketing context: `.agents/product-marketing-context.md`
+- Marketing context: `.agents/product-marketing.md`
 - SEO audit: `SEO-Audit-AssetLiftLending.md`
 
 ## Owner Rules (binding, effective Nov 10, 2026)
