@@ -283,6 +283,16 @@ export default function LoanProductPage({ product, directAnswer, cta, checklist,
   const insights = PRODUCT_INSIGHTS[product.slug];
   const isFixAndFlip = product.slug === 'fix-and-flip';
   const isDscr = product.slug === 'dscr-rental';
+  // Pre-select the loan type on /apply and record which program page sent the lead.
+  const applyStrategy: Record<string, string> = {
+    'fix-and-flip': 'strategy=fix-flip',
+    'dscr-rental': 'strategy=rental',
+    'dscr-cash-out-refinance': 'strategy=rental&purpose=refinance',
+    bridge: 'strategy=bridge',
+    'ground-up-construction': 'strategy=ground-up',
+    'commercial-lending': 'strategy=commercial',
+  };
+  const applyHref = `/apply?source=loan-${product.slug}${applyStrategy[product.slug] ? `&${applyStrategy[product.slug]}` : ''}`;
 
   return (
     <div className="min-h-screen overflow-x-clip">
@@ -331,7 +341,7 @@ export default function LoanProductPage({ product, directAnswer, cta, checklist,
                 )}
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-6 glow-primary">
-                    <Link href="/apply">
+                    <Link href={applyHref}>
                       Review My Deal <ArrowRight className="ml-2 w-5 h-5" />
                     </Link>
                   </Button>
@@ -731,7 +741,7 @@ export default function LoanProductPage({ product, directAnswer, cta, checklist,
                       </Link>
                     </Button>
                     <Button asChild variant="outline" size="lg" className="w-full border-background/20 bg-transparent text-background hover:bg-background/10 hover:text-background">
-                      <Link href="/apply">Send Us Your Deal</Link>
+                      <Link href={applyHref}>Send Us Your Deal</Link>
                     </Button>
                   </div>
                 </div>
@@ -846,7 +856,7 @@ export default function LoanProductPage({ product, directAnswer, cta, checklist,
             Submit your deal in minutes. Hear back within 24 hours, usually within a few hours.
           </p>
           <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-10 py-6 sm:py-7 glow-primary">
-            <Link href="/apply">
+            <Link href={applyHref}>
               Apply for {product.title} <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
           </Button>
