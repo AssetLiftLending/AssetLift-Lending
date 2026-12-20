@@ -287,7 +287,7 @@ export default function LoanProductPage({ product, directAnswer, cta, checklist,
   return (
     <div className="min-h-screen overflow-x-clip">
       {/* Hero */}
-      <section className="pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="pt-8 pb-16 md:pt-40 md:pb-24">
         <div className="container px-4 md:px-6">
           <motion.div
             className="max-w-5xl"

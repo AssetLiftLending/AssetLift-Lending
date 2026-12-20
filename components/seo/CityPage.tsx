@@ -268,7 +268,7 @@ export default function CityPage({ city, nearby = [], primaryLinks = [] }: CityP
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="pt-32 pb-16 md:pt-40 md:pb-24 relative overflow-hidden">
+      <section className="pt-8 pb-16 md:pt-40 md:pb-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
         <div className="container px-4 md:px-6 relative">
           <motion.div
