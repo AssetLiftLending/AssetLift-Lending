@@ -388,6 +388,17 @@ const ApplyForm = () => {
             <p className="mt-2 text-sm text-muted-foreground">
               Start with the application. Add the basics now and the team can ask for anything else after review.
             </p>
+            <p className="mt-3 text-sm text-muted-foreground">
+              Rather talk it through?{" "}
+              <a
+                href="tel:+19296392284"
+                data-cta-location="apply_mobile_header"
+                className="inline-flex items-center gap-1 font-semibold text-primary"
+              >
+                <Phone className="h-3.5 w-3.5" />
+                Call 929-639-2284
+              </a>
+            </p>
           </div>
 
           <div className="mb-12 grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-start lg:gap-10">

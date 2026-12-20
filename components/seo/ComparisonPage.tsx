@@ -38,7 +38,7 @@ export default function ComparisonPage({ comparison }: ComparisonPageProps) {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="pt-8 pb-16 md:pt-40 md:pb-24">
         <div className="container px-4 md:px-6">
           <motion.div
             className="max-w-4xl mx-auto text-center"

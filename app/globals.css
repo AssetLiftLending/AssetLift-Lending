@@ -409,6 +409,11 @@
 
 /* Keep the mobile chat launcher above the sticky actions and out of the open nav. */
 @media (max-width: 767px) {
+  /* Keep the end of the footer readable above the fixed action bar. */
+  body[data-sticky-cta] {
+    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+  }
+
   body[data-sticky-cta] .chatbot-root {
     bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
   }
