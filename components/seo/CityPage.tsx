@@ -263,6 +263,8 @@ const PRIORITY_CITY_GUIDANCE: Record<
 };
 
 export default function CityPage({ city, nearby = [], primaryLinks = [] }: CityPageProps) {
+  // Record which city page sent the lead and pre-fill the property location on /apply.
+  const applyHref = `/apply?source=city-${city.stateSlug}-${city.citySlug}&state=${encodeURIComponent(`${city.cityName}, ${city.stateAbbreviation}`)}`;
   const cityGuidance = PRIORITY_CITY_GUIDANCE[`${city.stateSlug}/${city.citySlug}`];
 
   return (
@@ -294,7 +296,7 @@ export default function CityPage({ city, nearby = [], primaryLinks = [] }: CityP
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-6 glow-primary">
-                <Link href="/apply">
+                <Link href={applyHref}>
                   Apply Now <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
               </Button>
@@ -743,7 +745,7 @@ export default function CityPage({ city, nearby = [], primaryLinks = [] }: CityP
             {city.ctaDescription ?? `Get funded for your next ${city.cityName} deal. Hear back within 24 hours, usually within a few hours.`}
           </p>
           <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-10 py-6 sm:py-7 glow-primary">
-            <Link href="/apply">
+            <Link href={applyHref}>
               Apply for Funding <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
           </Button>

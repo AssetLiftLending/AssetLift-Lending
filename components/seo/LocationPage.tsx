@@ -115,6 +115,8 @@ export default function LocationPage({ state }: LocationPageProps) {
   // Only states inside the 40-state footprint are offered as other markets.
   const nearbyStates = STATES.filter((entry) => entry.slug !== state.slug && !isExcludedStateSlug(entry.slug)).slice(0, 8);
   const stateGuidance = PRIORITY_STATE_GUIDANCE[state.slug];
+  // Record which state page sent the lead and pre-fill the state on /apply.
+  const applyHref = `/apply?source=state-${state.slug}&state=${encodeURIComponent(state.abbreviation)}`;
 
   const hub = TRI_STATE_HUB_CONTENT[state.slug];
 
@@ -144,7 +146,7 @@ export default function LocationPage({ state }: LocationPageProps) {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-6 glow-primary">
-                <Link href="/apply">
+                <Link href={applyHref}>
                   Apply Now <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
               </Button>
@@ -566,7 +568,7 @@ export default function LocationPage({ state }: LocationPageProps) {
             Get funded for your next {state.name} deal. Hear back within 24 hours, usually within a few hours.
           </p>
           <Button asChild size="lg" className="w-full sm:w-auto text-base sm:text-lg px-6 sm:px-10 py-6 sm:py-7 glow-primary">
-            <Link href="/apply">
+            <Link href={applyHref}>
               Apply for Funding <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
           </Button>
