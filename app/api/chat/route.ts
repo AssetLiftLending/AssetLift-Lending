@@ -1,6 +1,13 @@
 import { GoogleGenAI } from "@google/genai";
 import { NextRequest } from "next/server";
 import { PROGRAM_TERMS } from "@/lib/data/program-terms";
+import { RENTAL_FACTS, SHORT_TERM_FACTS, SHORT_TERM_TABLE } from "@/lib/data/key-facts";
+
+const KEY_FACTS_TEXT = [
+  ...RENTAL_FACTS.map(([k, v]) => `- ${k}: ${v}`),
+  ...SHORT_TERM_TABLE.rows.map((r) => `- ${r[0]}: ${SHORT_TERM_TABLE.headers.slice(1).map((h, i) => `${h} ${r[i + 1]}`).join(", ")}`),
+  ...SHORT_TERM_FACTS.map(([k, v]) => `- ${k}: ${v}`),
+].join("\n");
 
 export const runtime = 'nodejs';
 
@@ -15,17 +22,20 @@ COMPANY INFO:
 - Email: info@assetliftlending.com
 - Hours: Mon-Fri 9AM-6PM EST, Weekends by appointment
 - Coverage: 40 U.S. states (we do NOT lend in Alaska, Arizona, California, Minnesota, Nevada, North Dakota, Oregon, South Dakota, Utah, or Vermont)
-- Loan range: $50K - $5MM+ per asset
+- Loan range: $50K - $5MM per asset. Never quote loan amounts above $5MM.
 - Apply page: assetliftlending.com/apply
+
+CURRENT KEY FACTS (from assetliftlending.com/key-facts; if anything below conflicts, these win):
+${KEY_FACTS_TEXT}
 
 LOAN PROGRAMS:
 
 1. FIX & FLIP LOANS
    - Up to 90% of purchase price
    - Up to 100% of rehab costs (held in escrow, drawn as work completes)
-   - Up to 95% LTC on qualifying scenarios
-   - Total loan capped at 70-75% of ARV
-   - Term: 6-18 months
+   - Up to 95% of purchase and 100% of total cost on max leverage
+   - Total loan capped at 75% of ARV
+   - Term: 13 or 19 months; extensions 0.5 points per 3 months; no minimum earned interest
    - Rates starting at ${PROGRAM_TERMS.fixAndFlip.startingRate}
    - Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity
    - No prepayment penalties
@@ -37,7 +47,7 @@ LOAN PROGRAMS:
    - First-time flippers welcome (experienced borrowers get rate discounts)
 
 2. GROUND-UP CONSTRUCTION LOANS
-   - Up to 85% LTC (loan-to-cost)
+   - Up to 92.5% LTC (loan-to-cost)
    - Up to 70% of completed value (LTCV)
    - Term: 12-24 months
    - Rates starting at 10.5%
@@ -63,14 +73,14 @@ LOAN PROGRAMS:
    - Loan range: $100K - $5MM
    - Close in LLC or entity name from day one
    - Interest-only option available (first 5-10 years)
-   - Cash-out refinance up to 80% LTV
-   - Down payment: 20% (DSCR 1.25+), 25% (DSCR 1.0-1.24), 25-30% (DSCR <1.0)
+   - Cash-out refinance up to 80% LTV, with NO seasoning after a documented heavy rehab (no 6-month wait); 0% origination on DSCR rate-term and cash-out refinances
+   - Down payment: as little as 15% (up to 85% LTV) for qualifying borrowers; otherwise 20% (DSCR 1.25+), 25% (DSCR 1.0-1.24), 25-30% (DSCR <1.0)
    - Many DSCR files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity
    - Perfect for BRRRR strategy (convert fix & flip to long-term rental)
-   - Prepayment: may have stepdown structure (e.g. 3-2-1)
+   - Prepayment: 5-1-1-1-1, 1-1-1-1-1, or no prepay
 
 4. BRIDGE LOANS
-   - Up to 75% LTV (as-is value)
+   - ${PROGRAM_TERMS.bridge.maxLtv} (as-is value)
    - Term: 3-24 months
    - Rates starting at 10%
    - Many files close in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity
