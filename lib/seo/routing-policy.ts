@@ -5,6 +5,10 @@ export const BASE_URL = 'https://www.assetliftlending.com';
 export const PRIORITY_STATE_SLUGS = new Set(['new-york', 'new-jersey', 'connecticut', 'georgia', 'texas']);
 
 export const PRIORITY_CITY_PATHS = new Set([
+  '/lending/texas/bexar-county',
+  '/lending/texas/tarrant-county',
+  '/lending/texas/travis-county',
+  '/lending/texas/collin-county',
   '/lending/new-jersey/camden-county',
   '/lending/new-jersey/ocean-county',
   '/lending/new-jersey/lakewood',
