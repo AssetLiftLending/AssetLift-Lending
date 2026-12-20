@@ -166,11 +166,6 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
           "Extensions are 0.5 points per 3-month extension. There is no minimum earned interest, and interest accrues only on funds drawn, so you do not pay interest on rehab money still held for future draws.",
       },
       {
-        question: "Do you lend over $5 million?",
-        answer:
-          "Yes. Most fix and flip loans fall between $50K and $5MM, and larger projects up to $15MM are reviewed case by case. Send the deal and we will tell you quickly whether it fits.",
-      },
-      {
         question: "Do you finance the full renovation cost?",
         answer:
           "Yes, we finance up to 100% of the renovation budget as outlined in your approved scope of work. Renovation funds are held in escrow and released in draws as work is completed and inspected. This means you do not need to fund renovations out of pocket, though the total loan amount (purchase plus rehab) is capped at 70% to 75% of the property's after-repair value.",
@@ -313,11 +308,6 @@ export const LOAN_PRODUCTS: LoanProduct[] = [
       },
     ],
     faqs: [
-      {
-        question: "Do you lend over $5 million?",
-        answer:
-          "Yes. Most construction loans fall between $50K and $5MM, and larger projects up to $15MM are reviewed case by case. Send the deal and we will tell you quickly whether it fits.",
-      },
       {
         question: "Can I finance the land purchase and construction in one loan?",
         answer:
