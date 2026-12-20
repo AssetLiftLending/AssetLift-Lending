@@ -1,5 +1,6 @@
 import Navbar from "@/components/landing/Navbar";
 import Footer from "@/components/landing/Footer";
+import SiteStickyMobileCTA from "@/components/landing/SiteStickyMobileCTA";
 
 export default function MarketingLayout({
   children,
@@ -11,6 +12,7 @@ export default function MarketingLayout({
       <Navbar />
       {children}
       <Footer />
+      <SiteStickyMobileCTA />
     </div>
   );
 }

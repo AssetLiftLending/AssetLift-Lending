@@ -8,7 +8,6 @@ import HowItWorks from "@/components/landing/HowItWorks";
 import FAQ from "@/components/landing/FAQ";
 import CTA from "@/components/landing/CTA";
 import MarketsPreview from "@/components/landing/MarketsPreview";
-import StickyMobileCTA from "@/components/landing/StickyMobileCTA";
 import FlipExperience from "@/components/landing/FlipExperience";
 import JsonLd from "@/components/JsonLd";
 
@@ -203,7 +202,6 @@ export default function HomePage() {
         <FAQ />
         <CTA />
       </main>
-      <StickyMobileCTA />
     </>
   );
 }
