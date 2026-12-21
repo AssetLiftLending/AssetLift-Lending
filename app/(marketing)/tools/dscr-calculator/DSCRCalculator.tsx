@@ -176,6 +176,7 @@ export default function DSCRCalculator() {
           Review my rental scenario <ArrowRight className="h-4 w-4" />
         </Link>
         <p className="mt-3 text-center text-[9px] leading-relaxed text-white/40">The next step carries these figures into the review form. Contact and property-address details are still needed.</p>
+        <a href="tel:+19296392284" data-cta-location="calculator_result" className="mt-2 block text-center text-xs font-semibold text-gold hover:text-[#f5cd71]">Rather talk it through? Call 929-639-2284</a>
       </section>
     </div>
   );
