@@ -1,5 +1,6 @@
 'use client';
 
+import { Fragment } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { ArrowLeft, Clock, User, Calendar, ArrowRight } from 'lucide-react';
@@ -11,11 +12,41 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import type { BlogPost } from '@/lib/data/blog-posts';
+import { gtagEvent } from '@/lib/gtag';
 
 interface BlogPostLayoutProps {
   post: BlogPost;
   relatedPosts?: BlogPost[];
 }
+
+// Mid-article next step, matched to the post's topic. Tool and apply links only;
+// no rates or terms, so nothing here can drift from the program pages.
+const MID_ARTICLE_CTA: Record<string, { text: string; toolLabel?: string; toolHref?: string; strategy?: string }> = {
+  'Fix & Flip': {
+    text: 'Working on a flip right now? Run the purchase, rehab and ARV through the calculator, or send the deal and we will review it.',
+    toolLabel: 'Open the fix and flip calculator',
+    toolHref: '/tools/fix-and-flip-calculator',
+    strategy: 'fix-flip',
+  },
+  'DSCR Rental': {
+    text: 'Have a rental in mind? Check how the rent covers the payment with the DSCR calculator, or send the property for review.',
+    toolLabel: 'Open the DSCR calculator',
+    toolHref: '/tools/dscr-calculator',
+    strategy: 'rental',
+  },
+  Construction: {
+    text: 'Planning a ground-up build? Send the land, budget and plans and we will review the project.',
+    toolLabel: 'See ground-up construction loans',
+    toolHref: '/loans/ground-up-construction',
+    strategy: 'ground-up',
+  },
+  Bridge: {
+    text: 'Need short-term financing to close or reposition a property? Send the deal and we will review it.',
+    toolLabel: 'See bridge loans',
+    toolHref: '/loans/bridge',
+    strategy: 'bridge',
+  },
+};
 
 const RESOURCE_MAP: Record<string, Array<{ label: string; href: string }>> = {
   'Fix & Flip': [
@@ -60,13 +91,16 @@ const RESOURCE_MAP: Record<string, Array<{ label: string; href: string }>> = {
 
 export default function BlogPostLayout({ post, relatedPosts = [] }: BlogPostLayoutProps) {
   const resources = RESOURCE_MAP[post.category] ?? RESOURCE_MAP.Education;
+  const midCta = MID_ARTICLE_CTA[post.category];
+  const midCtaAfter = post.sections.length >= 4 ? Math.floor(post.sections.length / 2) - 1 : -1;
+  const applyHref = `/apply?source=blog-${post.slug}${midCta?.strategy ? `&strategy=${midCta.strategy}` : ''}`;
   const quickTakeaways = post.sections.slice(0, 3).map((section) => section.heading);
   const quickAnswer = post.faqs[0]?.answer ?? post.description;
 
   return (
     <div className="min-h-screen">
       {/* Header */}
-      <section className="pt-32 pb-8 md:pt-40 md:pb-12">
+      <section className="pt-8 pb-8 md:pt-40 md:pb-12">
         <div className="container px-4 md:px-6">
           <div className="max-w-3xl mx-auto">
             <Link
@@ -168,8 +202,8 @@ export default function BlogPostLayout({ post, relatedPosts = [] }: BlogPostLayo
         <div className="container px-4 md:px-6">
           <div className="max-w-3xl mx-auto">
             {post.sections.map((section, i) => (
+              <Fragment key={i}>
               <motion.div
-                key={i}
                 id={`section-${i}`}
                 className="mb-12"
                 initial={{ opacity: 0, y: 20 }}
@@ -184,6 +218,31 @@ export default function BlogPostLayout({ post, relatedPosts = [] }: BlogPostLayo
                   ))}
                 </div>
               </motion.div>
+              {i === midCtaAfter && (
+                <aside className="mb-12 rounded-2xl border border-primary/20 bg-primary/5 p-5 md:p-6" aria-label="Next step">
+                  <p className="text-base leading-relaxed text-foreground">
+                    {midCta?.text ?? 'Have a deal in front of you? Send it over and we will review it, or call to talk it through.'}
+                  </p>
+                  <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                    <Link
+                      href={applyHref}
+                      onClick={() => gtagEvent('primary_cta_click', { location: 'blog_mid_article', cta: 'Send the deal' })}
+                      className="inline-flex items-center justify-center rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
+                    >
+                      Send the deal <ArrowRight className="ml-2 h-4 w-4" />
+                    </Link>
+                    {midCta?.toolHref && (
+                      <Link href={midCta.toolHref} className="inline-flex items-center justify-center rounded-lg border border-border px-5 py-3 text-sm font-semibold hover:bg-secondary/30">
+                        {midCta.toolLabel}
+                      </Link>
+                    )}
+                    <a href="tel:+19296392284" data-cta-location="blog_mid_article" className="inline-flex items-center justify-center rounded-lg px-5 py-3 text-sm font-semibold text-primary">
+                      Call 929-639-2284
+                    </a>
+                  </div>
+                </aside>
+              )}
+              </Fragment>
             ))}
           </div>
         </div>
@@ -289,7 +348,7 @@ export default function BlogPostLayout({ post, relatedPosts = [] }: BlogPostLayo
           <h2 className="text-2xl md:text-3xl font-bold mb-4">Ready to Get Funded?</h2>
           <p className="text-muted-foreground mb-8">Apply today and hear back within 24 hours, usually within a few hours.</p>
           <Button asChild size="lg" className="glow-primary">
-            <Link href="/apply">
+            <Link href={applyHref}>
               Apply for Funding <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
           </Button>
