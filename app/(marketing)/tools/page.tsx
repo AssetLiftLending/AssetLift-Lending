@@ -27,6 +27,13 @@ const TOOLS = [
       'Calculate your debt service coverage ratio to determine eligibility for DSCR rental property loans. Enter rent, mortgage payment, taxes, insurance, and vacancy to see where you stand.',
     icon: Calculator,
   },
+  {
+    title: 'Bridge Loan Calculator',
+    href: '/tools/bridge-loan-calculator',
+    description:
+      'See the monthly interest-only payment, points and fees, extension cost, and all-in yearly cost of a short-term bridge loan before you sign a term sheet.',
+    icon: Calculator,
+  },
 ];
 
 export default function ToolsHubPage() {

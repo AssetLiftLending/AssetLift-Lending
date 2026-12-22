@@ -96,6 +96,7 @@ const RELATED_GUIDES: Record<
     { label: 'View all loan programs', href: '/loans' },
   ],
   bridge: [
+    { label: 'Bridge Loan Calculator', href: '/tools/bridge-loan-calculator' },
     { label: 'Bridge Loan vs Hard Money Loan', href: '/blog/bridge-loan-vs-hard-money-loan' },
     { label: 'Bridge Loans vs Hard Money Loans', href: '/compare/bridge-loans-vs-hard-money-loans' },
     { label: 'Asset-Based Loan Companies for Investors', href: '/answers/asset-based-loan-companies-real-estate-investors' },

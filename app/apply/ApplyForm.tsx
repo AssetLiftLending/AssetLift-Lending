@@ -112,6 +112,15 @@ const ApplyForm = () => {
             `modeled profit: $${searchParams.get('grossProfit') || '0'}; ROI on modeled cash: ${searchParams.get('roi') || '0'}%`,
             `modeled total costs: $${searchParams.get('totalCosts') || '0'}; modeled holding interest: $${searchParams.get('holdingCosts') || '0'}; selling costs: $${searchParams.get('sellingCosts') || '0'}`,
           ].join('; ')
+        : source === 'bridge-loan-calculator' && searchParams.get('loanAmount')
+          ? [
+              'Bridge loan calculator scenario:',
+              `purchase price / value: $${searchParams.get('purchasePrice') || '0'}`,
+              `loan-to-value: ${searchParams.get('ltvPercent') || '0'}%; derived loan amount: $${searchParams.get('loanAmount') || '0'}`,
+              `rate assumption: ${searchParams.get('interestRate') || '0'}%; points: ${searchParams.get('points') || '0'}%; other fees: $${searchParams.get('otherFees') || '0'}`,
+              `expected hold: ${searchParams.get('monthsUsed') || '0'} months; extension: ${searchParams.get('extensionMonths') || '0'} months at ${searchParams.get('extensionFee') || '0'}%`,
+              `modeled monthly interest: $${searchParams.get('monthlyInterest') || '0'}; modeled total cost: $${searchParams.get('totalCost') || '0'} (${searchParams.get('annualizedCost') || '0'}% a year all-in)`,
+            ].join('; ')
         : searchParams.get('rent')
           ? `Calculator values - rent: $${searchParams.get('rent')}; mortgage P&I: $${searchParams.get('mortgage') || '0'}; taxes: $${searchParams.get('taxes') || '0'}; insurance: $${searchParams.get('insurance') || '0'}; HOA: $${searchParams.get('hoa') || '0'}; vacancy: ${searchParams.get('vacancy') || '0'}%.`
           : '';

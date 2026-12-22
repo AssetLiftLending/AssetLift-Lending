@@ -41,9 +41,9 @@ const MID_ARTICLE_CTA: Record<string, { text: string; toolLabel?: string; toolHr
     strategy: 'ground-up',
   },
   Bridge: {
-    text: 'Need short-term financing to close or reposition a property? Send the deal and we will review it.',
-    toolLabel: 'See bridge loans',
-    toolHref: '/loans/bridge',
+    text: 'Need short-term financing to close or reposition a property? Check the monthly interest and total cost with the bridge calculator, or send the deal for review.',
+    toolLabel: 'Open the bridge loan calculator',
+    toolHref: '/tools/bridge-loan-calculator',
     strategy: 'bridge',
   },
 };
