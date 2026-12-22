@@ -34,6 +34,13 @@ const TOOLS = [
       'See the monthly interest-only payment, points and fees, extension cost, and all-in yearly cost of a short-term bridge loan before you sign a term sheet.',
     icon: Calculator,
   },
+  {
+    title: 'Construction Loan Calculator',
+    href: '/tools/construction-loan-calculator',
+    description:
+      'Size a ground-up project: total cost with contingency, loan-to-cost and equity, interest on draws during the build, points, and the spread after the sale.',
+    icon: Calculator,
+  },
 ];
 
 export default function ToolsHubPage() {
