@@ -115,6 +115,7 @@ const RELATED_GUIDES: Record<
     { label: 'View all loan programs', href: '/loans' },
   ],
   'ground-up-construction': [
+    { label: 'Construction Loan Calculator', href: '/tools/construction-loan-calculator' },
     { label: 'Ground-Up Construction Loan Requirements', href: '/blog/ground-up-construction-loan-requirements' },
     { label: 'Asset-Based Loan Companies for Investors', href: '/answers/asset-based-loan-companies-real-estate-investors' },
     { label: 'Fix & Flip Calculator', href: '/tools/fix-and-flip-calculator' },

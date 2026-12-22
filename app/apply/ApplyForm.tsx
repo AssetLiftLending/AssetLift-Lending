@@ -112,6 +112,15 @@ const ApplyForm = () => {
             `modeled profit: $${searchParams.get('grossProfit') || '0'}; ROI on modeled cash: ${searchParams.get('roi') || '0'}%`,
             `modeled total costs: $${searchParams.get('totalCosts') || '0'}; modeled holding interest: $${searchParams.get('holdingCosts') || '0'}; selling costs: $${searchParams.get('sellingCosts') || '0'}`,
           ].join('; ')
+        : source === 'construction-loan-calculator' && searchParams.get('loanAmount')
+          ? [
+              'Construction loan calculator scenario:',
+              `land: $${searchParams.get('landCost') || '0'}; hard costs: $${searchParams.get('hardCosts') || '0'}; soft costs: $${searchParams.get('softCosts') || '0'}; contingency: ${searchParams.get('contingencyPercent') || '0'}% of hard costs`,
+              `total project cost: $${searchParams.get('totalCost') || '0'}; loan-to-cost: ${searchParams.get('ltcPercent') || '0'}%; derived loan: $${searchParams.get('loanAmount') || '0'}; equity: $${searchParams.get('equity') || '0'}`,
+              `rate assumption: ${searchParams.get('interestRate') || '0'}%; points: ${searchParams.get('points') || '0'}%; interest basis: ${searchParams.get('interestBasis') || 'drawn-funds'}`,
+              `build: ${searchParams.get('buildMonths') || '0'} months; sale/refi after completion: ${searchParams.get('exitMonths') || '0'} months; completed value: $${searchParams.get('arv') || '0'}`,
+              `modeled financing cost: $${searchParams.get('financingCost') || '0'}; modeled spread after sale: $${searchParams.get('spread') || '0'}`,
+            ].join('; ')
         : source === 'bridge-loan-calculator' && searchParams.get('loanAmount')
           ? [
               'Bridge loan calculator scenario:',

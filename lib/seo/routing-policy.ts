@@ -189,6 +189,7 @@ export const INDEXABLE_STATIC_PATHS = new Set([
   '/tools/fix-and-flip-calculator',
   '/tools/dscr-calculator',
   '/tools/bridge-loan-calculator',
+  '/tools/construction-loan-calculator',
   '/resources/fix-and-flip-deal-checklist',
   '/resources/fix-and-flip-borrower-package',
   '/how-a-fix-and-flip-works',

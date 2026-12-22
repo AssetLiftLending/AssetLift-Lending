@@ -35,9 +35,9 @@ const MID_ARTICLE_CTA: Record<string, { text: string; toolLabel?: string; toolHr
     strategy: 'rental',
   },
   Construction: {
-    text: 'Planning a ground-up build? Send the land, budget and plans and we will review the project.',
-    toolLabel: 'See ground-up construction loans',
-    toolHref: '/loans/ground-up-construction',
+    text: 'Planning a ground-up build? Size the loan, equity and draw interest with the construction calculator, or send the land, budget and plans for review.',
+    toolLabel: 'Open the construction loan calculator',
+    toolHref: '/tools/construction-loan-calculator',
     strategy: 'ground-up',
   },
   Bridge: {
