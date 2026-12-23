@@ -2,6 +2,33 @@
 
 Newest entry first. One dated entry per run.
 
+## 2026-12-22: week 01 PARTIAL
+
+**Done**
+- Two new blog posts in `lib/data/blog-posts.ts` (grepped first, no existing post targets either query): `how-to-back-into-purchase-price-from-rent-dscr` (worked example, DSCR calculator, /apply, state hubs) and `who-qualifies-100-percent-financing-fix-and-flip` (all four 100% LTC conditions listed, worked example, fix and flip calculator, /apply).
+- Additive FAQs only (2 each) on Newark, Jersey City and Nassau County in `lib/data/cities.ts`: interest-carry illustration, LLC borrowing, DSCR rent coverage, credit minimums. No existing field changed.
+- DSCR calculator extra: `DSCRGuide.tsx` already has the formula, worked example, bands and documents, and `page.tsx` has the visible FAQ with FAQPage JSON-LD. No change needed.
+- Outbox: `seo/outbox/week-01/` with gbp-1..3 and fb-1..3 (drafts for the owner, nothing posted).
+
+**Not done (PARTIAL)**
+- `marketEvidence` additions and sourced local market figures for the three pages. This session's network blocks census.gov, api.census.gov, huduser.gov and api.bls.gov, so no new market number could be fetched. None were added. To finish, allow those hosts and re-run.
+- No Search Console export was available in the session; the three pages are treated as ranking (additive only).
+
+**Sources used:** program figures from `lib/data/program-terms.ts` and `key-facts.ts`. Worked-example numbers are hypothetical and labeled; the 7.50% and 8.25% rates in examples are an assumption and the program starting rate respectively, not quotes.
+
+**[CONFIRM]**
+- Whether closing costs or points can be financed on the 100% LTC tier (FAQ in the 100% post).
+- Guaranty requirements for entity (LLC) borrowers (Newark FAQ).
+- 1.0 DSCR minimum is taken from `key-facts.ts`; the ratio a given file needs may be higher.
+
+**Existing text that conflicts with owner decisions (not touched, ranking pages or separate PR):** Newark and other city `answerFirst` fields say "direct private lender"; Newark first-time-investor FAQ says "660+ credit is preferred"; many /answers entries say "direct private lender" and a flat 660 minimum.
+
+**Waiting on owner:** approve additive-only handling for these ranking pages and the wording fixes above; allow census.gov, huduser.gov, bls.gov for sourcing.
+
+**Checks:** `npx tsc --noEmit` clean; `npm run build` passes; diff grep clean for direct lender, broker, $15M, gap fund, excluded states.
+
+**Next (week 2):** posts on 100% rehab financing and first-time fix and flip loans; Brooklyn, Camden, Paterson pages; fix and flip calculator guide.
+
 ## 2026-12-22: first run (week 1 setup)
 
 **Repo map**
