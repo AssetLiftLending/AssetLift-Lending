@@ -1,8 +1,8 @@
 'use client';
 
 import Script from 'next/script';
+import { GA_ID } from '@/lib/gtag';
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim();
 const GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID?.trim();
 
 export default function GoogleAnalytics() {

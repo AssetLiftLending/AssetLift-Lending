@@ -4,7 +4,14 @@ declare global {
   }
 }
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim();
+/**
+ * GA4 Measurement ID for the "assetliftlending.com" web stream (property
+ * 522343542). Measurement IDs are public (they appear in every page's HTML), so
+ * it is kept here as the fallback: from mid-September 2026 the production build
+ * had no NEXT_PUBLIC_GA_ID set and GA4 recorded nothing. The env var still
+ * overrides it if set.
+ */
+export const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim() || 'G-ZRYSZ1G1NQ';
 const GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID?.trim();
 const CONVERSION_LABELS = [
   process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL?.trim(),       // Request quote
