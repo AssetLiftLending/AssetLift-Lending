@@ -32,7 +32,8 @@ function applyHref(page: TriStateProgramPageData) {
   if (page.programSlug === 'dscr-refinance') {
     return `/apply?loanPurpose=dscr&purpose=refinance&state=${page.stateAbbreviation}&source=${page.stateSlug}-dscr-refinance`;
   }
-  return '/apply';
+  // Prefills the strategy and tags the lead with the state page that sent it, like the DSCR pages above.
+  return `/apply?loanPurpose=fix-and-flip&state=${page.stateAbbreviation}&source=${page.stateSlug}-fix-and-flip`;
 }
 
 function applyLabel(page: TriStateProgramPageData) {
