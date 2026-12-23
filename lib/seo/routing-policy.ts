@@ -232,6 +232,9 @@ export const INDEXABLE_BLOG_SLUGS = new Set([
   'fix-and-flip-loan-requirements',
   'hard-money-loan-rates-2026',
   'how-to-calculate-after-repair-value',
+  // 90-day SEO program (seo/plan.md): new posts are added here so they can be indexed.
+  'how-to-back-into-purchase-price-from-rent-dscr',
+  'who-qualifies-100-percent-financing-fix-and-flip',
 ]);
 
 export const INDEXABLE_COMPARISON_SLUGS = new Set([
