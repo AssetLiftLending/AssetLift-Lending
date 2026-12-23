@@ -2,6 +2,11 @@
 
 Newest entry first. One dated entry per run.
 
+## 2026-12-22 (late): owner decisions
+- **Merge authority:** the owner now lets the agent merge its own weekly PR without asking, once every check passes: build and Vercel preview green, fact grep clean, no visible [CONFIRM] text, ranking-safety rules met, no blackout. Rates, minimums, maximums, terms, phone numbers, licensing and legal text still need the owner.
+- **Week 7 states confirmed:** the owner lends in all nine: MD, PA, CO, FL, OH, IN, TN, MI, NC. In week 7, after real content is added, noindex comes off each one.
+- Before merging PR #208, the agent removed two visible "[CONFIRM: ...]" notes from the Newark FAQ and the 100% financing FAQ. Both questions are still open in the [CONFIRM] list below. [CONFIRM] notes go in the log and PR body only, never in page text.
+
 ## 2026-12-22: week 01 PARTIAL
 
 **Done**

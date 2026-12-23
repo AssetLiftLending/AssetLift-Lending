@@ -3317,7 +3317,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     faqs: [
       { question: "Can a first-time flipper get 100% financing?", answer: "No. The 100% tier requires 10 or more completed flips in the last 3 years, along with a 740+ FICO, a light renovation scope, and 10% liquid reserves. A first-time flipper can look at the standard program, which funds up to 100% of the rehab budget." },
       { question: "Are the 10% reserves part of the loan?", answer: "No. They are the borrower's own liquid funds, 10% of total project cost, verified in the borrower's account. They are in addition to closing costs and interest." },
-      { question: "Does 100% financing cover points and closing costs?", answer: "Not as described here. The tier covers purchase and approved rehab. Plan separately for points, closing costs, and carrying costs. [CONFIRM: whether any costs can be financed on the 100% tier]" },
+      { question: "Does 100% financing cover points and closing costs?", answer: "Not as described here. The tier covers purchase and approved rehab. Plan separately for points, closing costs, and carrying costs." },
       { question: "What is the minimum credit score for a fix and flip loan?", answer: "620 on the standard program, with 620 to 660 considered when compensating factors are present on the file. The 100% tier requires 740+." },
     ],
   },
