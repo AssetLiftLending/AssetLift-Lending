@@ -19,6 +19,15 @@ export interface TriStateProgramPage {
   highlights?: Array<{ label: string; value: string }>;
   /** Optional fine print shown under the hero buttons. */
   disclaimer?: string;
+  /** Optional worked example, shown as a table of figures. Must be labeled as an example, not a funded deal. */
+  dealExample?: {
+    heading: string;
+    intro: string;
+    rows: Array<{ label: string; value: string }>;
+    note: string;
+  };
+  /** Optional official sources for the state rules described on the page. */
+  sources?: Array<{ label: string; href: string }>;
 }
 
 // Owner-confirmed offer (Dec 15, 2026): 0% origination on DSCR refinances (rate-term and cash-out) (offered everywhere; GA and TX are ranking priorities, owner Dec 17, 2026). No minimum loan amount for the offer (owner, Dec 16, 2026).
@@ -500,6 +509,282 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
         answer:
           'No. The 0% origination offer is for DSCR rate-term and cash-out refinances on rental properties. Fix and flip and bridge loans are priced separately. Call (929) 639-2284 and we will quote your scenario.',
       },
+    ],
+  },
+  {
+    stateSlug: 'texas',
+    stateName: 'Texas',
+    stateAbbreviation: 'TX',
+    programSlug: 'fix-and-flip-loans',
+    programName: 'Fix & Flip Loans',
+    title: 'Texas Fix and Flip Loans for Real Estate Investors',
+    description:
+      'Texas fix and flip loans for investors: up to 90% of purchase and 100% of approved rehab. See a worked deal, Texas closing and tax notes, and apply.',
+    h1: 'Texas Fix and Flip Loans for Real Estate Investors',
+    intro:
+      'AssetLift Lending funds fix and flip projects across Texas, from Houston and San Antonio to Dallas-Fort Worth, Austin, and El Paso. The standard program covers up to 90% of the purchase price and 100% of the approved rehab budget, capped at 92.5% of total cost and 75% of the after-repair value (ARV). You pay interest only on the money that has been drawn. Below is how those limits work on a real set of numbers, and the Texas rules that change a flip budget.',
+    markets: ['Houston', 'Dallas', 'San Antonio', 'Austin', 'Fort Worth', 'El Paso', 'Arlington', 'Plano'],
+    fit: [
+      ...sharedQualification,
+      'Purchase plus renovation files with ARV support from recent nearby sales',
+      'A written scope of work, contractor plan, and resale or refinance exit',
+    ],
+    highlights: [
+      { label: 'Purchase', value: 'Up to 90%' },
+      { label: 'Approved Rehab', value: 'Up to 100%' },
+      { label: 'Loan Size', value: '$50K-$5MM' },
+    ],
+    disclaimer:
+      'Standard program limits, also capped at 92.5% of total cost and 75% of ARV. Leverage depends on credit, experience, liquidity, property, scope, and valuation. Business-purpose loans on non-owner-occupied investment properties only. Subject to underwriting and approval; not a commitment to lend.',
+    dealExample: {
+      heading: 'How a Texas fix and flip loan is sized',
+      intro:
+        'This is an example with round numbers, not a funded deal. An investor buys a house for $220,000 and plans a $60,000 renovation. The after-repair value is $360,000.',
+      rows: [
+        { label: '90% of the $220,000 purchase', value: '$198,000' },
+        { label: '100% of the $60,000 approved rehab', value: '$60,000' },
+        { label: 'Total before the caps', value: '$258,000' },
+        { label: 'Cap 1: 92.5% of $280,000 total cost', value: '$259,000' },
+        { label: 'Cap 2: 75% of the $360,000 ARV', value: '$270,000' },
+        { label: 'Maximum loan (the lowest figure)', value: '$258,000' },
+        { label: 'Cash toward purchase and rehab', value: '$22,000' },
+      ],
+      note:
+        'The investor also needs cash for closing costs, insurance, interest, and property taxes while the house is being renovated and sold. The ARV matters most when it comes in low: at $330,000 instead of $360,000, the 75% cap drops the loan to $247,500 and the cash needed for purchase and rehab rises to $32,500.',
+    },
+    localNotes: [
+      'Transfer tax: Texas has none, which helps both the purchase and the resale. Title insurance premiums are set by the Texas Department of Insurance, so they do not vary from one title company to the next. Other title and escrow fees can.',
+      'Property tax while you hold: Texas has no state property tax, but local bills are often high. Do not budget from an owner-occupant seller’s tax bill. That bill may include a homestead exemption, including $140,000 off the school-tax value, that you will not get on an investment property.',
+      'Foreclosure auctions: Texas trustee sales are held on the first Tuesday of the month (the first Wednesday if that Tuesday is January 1 or July 4), between 10 a.m. and 4 p.m., after at least 21 days of notice. Research title before you bid, because you may have little or no chance to inspect the inside.',
+      'Tax sales: a former owner can buy the property back after a Texas tax sale. The window is two years for a homestead or agricultural land and 180 days for most other property. Do not start a full renovation until your attorney or title company confirms where that window stands.',
+      'Coastal wind rules: in the 14 first-tier coastal counties and part of eastern Harris County, construction must be built and inspected to state windstorm specifications to qualify for Texas Windstorm Insurance Association coverage. That includes a new roof or roof repairs, so arrange the inspection before work begins.',
+      'Reselling the house: sellers of a Texas single-family home generally owe the buyer a written seller’s disclosure notice. If the buyer signs the contract before getting it, the buyer can cancel within 7 days of receiving it. Keep repair records and permits so the notice is accurate and ready at listing.',
+    ],
+    whatToPrepare: [
+      'Purchase contract, or the address and target price',
+      'Rehab budget and line-item scope of work',
+      'Recent nearby sales that support the ARV',
+      'List of flips completed in the last 3 years',
+      'LLC documents and proof of funds for your cash to close',
+      'Exit plan: resale timeline, or rent estimate if you plan to keep it',
+    ],
+    faqs: [
+      {
+        question: 'How much down payment do I need for a fix and flip loan in Texas?',
+        answer:
+          'On the standard program, plan on about 10% of the purchase price plus closing costs and reserves, because the loan covers up to 90% of the purchase and 100% of the approved rehab. You may need more if the loan runs into the cap of 92.5% of total cost or 75% of ARV. On a $220,000 purchase with a $60,000 rehab and a $360,000 ARV, that is $22,000 toward the project before closing costs and reserves.',
+      },
+      {
+        question: 'How do rehab draws work on a Texas flip?',
+        answer:
+          'The rehab portion is released in stages as work is completed and verified, rather than all at closing. You pay interest only on funds that have been drawn, not on rehab money still being held. Plan enough cash to pay for the first stage of work before the first draw is released.',
+      },
+      {
+        question: 'Can I use a fix and flip loan to buy at a Texas foreclosure auction?',
+        answer:
+          'Usually not on auction day itself. Trustee sales expect payment right away, which does not leave time for a valuation, title work, and loan documents. Some investors buy at auction with their own cash and finance the project afterward. If you are looking at an auction property, call (929) 639-2284 before the sale so you know which options are realistic.',
+      },
+      {
+        question: 'Can I keep the property as a rental instead of selling?',
+        answer:
+          'Yes. When the renovation is finished and the property is rented, a DSCR refinance can pay off the fix and flip loan. After a documented heavy rehab, a DSCR cash-out refinance can go up to 80% of the new appraised value without a 6-month wait, subject to rent coverage of at least 1.0, 660+ credit, and underwriting.',
+      },
+      {
+        question: 'Do you lend in smaller Texas cities or only the big metros?',
+        answer:
+          'We review investment properties across Texas, not only in Houston, Dallas-Fort Worth, San Antonio, and Austin. In smaller markets, the most important item is ARV support: recent sales of similar renovated homes close to the property.',
+      },
+    ],
+    sources: [
+      { label: 'Texas Comptroller: property tax exemptions', href: 'https://comptroller.texas.gov/taxes/property-tax/exemptions/' },
+      { label: 'Texas Property Code Chapter 51: foreclosure sales', href: 'https://tcss.legis.texas.gov/resources/PR/htm/PR.51.htm' },
+      { label: 'Texas Property Code Chapter 5: seller’s disclosure', href: 'https://tcss.legis.texas.gov/resources/PR/htm/PR.5.htm' },
+      { label: 'Texas Tax Code Section 34.21: right of redemption', href: 'https://texas.public.law/statutes/tex._tax_code_section_34.21' },
+      { label: 'Texas Department of Insurance: windstorm inspections', href: 'https://www.tdi.texas.gov/wind/generalquestio.html' },
+    ],
+  },
+  {
+    stateSlug: 'texas',
+    stateName: 'Texas',
+    stateAbbreviation: 'TX',
+    programSlug: 'dscr-loans',
+    programName: 'DSCR Rental Loans',
+    title: 'Texas DSCR Loans for Rental Property Investors',
+    description:
+      'Texas DSCR loans for rental properties, up to 85% LTV on purchases. Qualify on rent, not tax returns. See how Texas property taxes change your DSCR.',
+    h1: 'Texas DSCR Loans for Rental Property Investors',
+    intro:
+      'A DSCR loan lets you buy or refinance a Texas rental based on the property’s rent instead of your tax returns or W-2 income. AssetLift Lending finances non-owner-occupied rentals across Texas, up to 85% loan-to-value on purchases and up to 80% on cash-out refinances, with a minimum DSCR of 1.0 and 660+ credit. In Texas, property tax is often what decides whether a rental qualifies, so this page shows how to estimate it before you make an offer.',
+    markets: ['Houston', 'Dallas', 'San Antonio', 'Austin', 'Fort Worth', 'El Paso', 'Arlington', 'Plano'],
+    fit: [
+      'Business-purpose loans for non-owner-occupied rental properties only',
+      'Rental purchases, rate-term refinances, and cash-out refinances',
+      '660+ credit, minimum DSCR 1.0',
+      'Properties that are leased or have supported market rent',
+      'LLC vesting available',
+    ],
+    highlights: [
+      { label: 'Purchase', value: 'Up to 85% LTV' },
+      { label: 'Minimum DSCR', value: '1.0' },
+      { label: 'Loan Size', value: '$100K-$5MM' },
+    ],
+    disclaimer:
+      'Rates, DSCR requirements, leverage, reserves, and documentation vary by program and property performance. Business-purpose loans on non-owner-occupied investment properties only. Subject to underwriting and approval; not a commitment to lend.',
+    dealExample: {
+      heading: 'How the tax bill changes DSCR on a Texas rental',
+      intro:
+        'DSCR is the monthly rent divided by the full monthly payment: principal, interest, taxes, insurance, and any HOA dues. In this example, a house rents for $2,400 and the loan is $225,000 over 30 years. The 7% rate is only an assumption to show the math. It is not a quote.',
+      rows: [
+        { label: 'Principal and interest', value: '$1,497' },
+        { label: 'Property tax, estimated as an investor', value: '$500' },
+        { label: 'Insurance', value: '$200' },
+        { label: 'Full monthly payment', value: '$2,197' },
+        { label: 'DSCR ($2,400 divided by $2,197)', value: '1.09' },
+        { label: 'DSCR using the seller’s $350 homestead tax bill', value: '1.17' },
+      ],
+      note:
+        'The second result looks better, but it is wrong for an investor, because the seller’s homestead exemption does not carry over to a rental. If this deal had been underwritten at $350 a month, the real payment would be $150 higher every month. Estimate the tax from the property’s value and the local tax rates without a homestead exemption.',
+    },
+    localNotes: [
+      'Homestead exemptions end with the owner-occupant: a Texas homestead exemption, including $140,000 off the school-tax value, is only for a principal residence. Ask the county appraisal district for the value and tax rates without it.',
+      'Appraisal cap set to expire: Texas has limited yearly appraisal increases to 20% on many non-homestead properties, up to $5.32 million in value for 2026. That limit is set to expire December 31, 2026. As of December 2026 a bill to restore it had been filed but not passed, so leave room in your DSCR for a larger increase.',
+      'Protesting the value: the usual deadline is May 15, or 30 days after the appraisal district mails its notice, whichever is later. A lower value lowers the bill, which raises your DSCR.',
+      'Insurance: hail in North Texas and wind on the Gulf Coast can move the premium enough to change your DSCR. Get a landlord policy quote for the exact address before you settle on a loan amount.',
+      'Rent and evictions: Texas cities can adopt rent control only in a housing emergency caused by a disaster, and only with the governor’s approval. For unpaid rent, landlords generally give at least 3 days’ written notice before filing, unless the lease sets a different period. Since January 1, 2026, a tenant who was not late before must be given a notice to pay rent or vacate.',
+      'Closing costs: Texas has no real estate transfer tax, and title insurance premiums are set by the state. Your lender will also look at reserves, so keep cash available after closing.',
+    ],
+    whatToPrepare: [
+      'Property address and purchase price or current value',
+      'Signed lease, or market rent support if vacant',
+      'Property tax estimate without a homestead exemption',
+      'Landlord insurance quote and HOA dues',
+      'Loan amount and target closing date',
+      'LLC documents, if you are closing in an entity',
+    ],
+    faqs: [
+      {
+        question: 'What are the requirements for a DSCR loan in Texas?',
+        answer:
+          'The main requirements are a non-owner-occupied rental property, a DSCR of at least 1.0, and 660+ credit. Purchases go up to 85% LTV and cash-out refinances up to 80% LTV. Reserves, property condition, appraisal, title, and entity documents are also reviewed, and a stronger file supports higher leverage.',
+      },
+      {
+        question: 'Do I need tax returns or W-2s for a Texas DSCR loan?',
+        answer:
+          'DSCR loans qualify mainly on the property’s rent compared with its full monthly payment, not on your personal income. Credit, liquidity, reserves, and the property itself still matter.',
+      },
+      {
+        question: 'How do Texas property taxes affect a DSCR loan?',
+        answer:
+          'Taxes are part of the monthly payment, so a higher bill lowers your DSCR. On a rental with $2,400 in rent, moving the monthly tax figure from $350 to $500 takes the DSCR from about 1.17 to 1.09 in our example. Always use a tax estimate without the seller’s homestead exemption.',
+      },
+      {
+        question: 'Can I get a DSCR loan in Texas with an LLC?',
+        answer:
+          'Yes. DSCR loans are commonly closed in an LLC on investment properties, usually with a personal guarantee from the managing members. The property cannot be your homestead.',
+      },
+      {
+        question: 'Can I refinance a Texas rental with a DSCR loan?',
+        answer:
+          'Yes. AssetLift offers DSCR rate-term and cash-out refinances with 0% origination, and cash-out up to 80% LTV. Third-party costs such as appraisal, title, insurance, and recording still apply, and every loan is subject to underwriting. The Texas DSCR refinance page has the details.',
+      },
+    ],
+    sources: [
+      { label: 'Texas Comptroller: valuing property and the 20% limit', href: 'https://comptroller.texas.gov/taxes/property-tax/valuing-property.php' },
+      { label: 'Texas Comptroller: property tax exemptions', href: 'https://comptroller.texas.gov/taxes/property-tax/exemptions/' },
+      { label: 'Texas Comptroller: protests and appeals', href: 'https://comptroller.texas.gov/taxes/property-tax/protests/' },
+      { label: 'Texas Property Code Chapter 24: eviction notices', href: 'https://tcss.legis.texas.gov/resources/PR/htm/PR.24.htm' },
+    ],
+  },
+  {
+    stateSlug: 'georgia',
+    stateName: 'Georgia',
+    stateAbbreviation: 'GA',
+    programSlug: 'fix-and-flip-loans',
+    programName: 'Fix & Flip Loans',
+    title: 'Georgia Fix and Flip Loans for Real Estate Investors',
+    description:
+      'Georgia fix and flip loans for investors: up to 90% of purchase and 100% of approved rehab. See a worked deal, Georgia closing costs, and how to apply.',
+    h1: 'Georgia Fix and Flip Loans for Real Estate Investors',
+    intro:
+      'AssetLift Lending funds fix and flip projects across Georgia, including Atlanta, Columbus, Savannah, Augusta, Macon, and Athens. The standard program covers up to 90% of the purchase price and 100% of the approved rehab budget, capped at 92.5% of total cost and 75% of the after-repair value (ARV). You pay interest only on the money that has been drawn. Below is a worked example, plus the Georgia closing, contractor, and auction rules that affect a flip.',
+    markets: ['Atlanta', 'Savannah', 'Augusta', 'Columbus', 'Macon', 'Athens'],
+    fit: [
+      ...sharedQualification,
+      'Purchase plus renovation files with ARV support from recent nearby sales',
+      'A written scope of work, contractor plan, and resale or refinance exit',
+    ],
+    highlights: [
+      { label: 'Purchase', value: 'Up to 90%' },
+      { label: 'Approved Rehab', value: 'Up to 100%' },
+      { label: 'Loan Size', value: '$50K-$5MM' },
+    ],
+    disclaimer:
+      'Standard program limits, also capped at 92.5% of total cost and 75% of ARV. Leverage depends on credit, experience, liquidity, property, scope, and valuation. Business-purpose loans on non-owner-occupied investment properties only. Subject to underwriting and approval; not a commitment to lend.',
+    dealExample: {
+      heading: 'How a Georgia fix and flip loan is sized',
+      intro:
+        'This is an example with round numbers, not a funded deal. An investor buys a house for $160,000 and plans a $50,000 renovation. The after-repair value is $275,000.',
+      rows: [
+        { label: '90% of the $160,000 purchase', value: '$144,000' },
+        { label: '100% of the $50,000 approved rehab', value: '$50,000' },
+        { label: 'Total before the caps', value: '$194,000' },
+        { label: 'Cap 1: 92.5% of $210,000 total cost', value: '$194,250' },
+        { label: 'Cap 2: 75% of the $275,000 ARV', value: '$206,250' },
+        { label: 'Maximum loan (the lowest figure)', value: '$194,000' },
+        { label: 'Cash toward purchase and rehab', value: '$16,000' },
+      ],
+      note:
+        'The investor also needs cash for the closing attorney, title, insurance, interest, and property taxes during the project. If the ARV comes in at $250,000 instead of $275,000, the 75% cap drops the loan to $187,500 and the cash needed for purchase and rehab rises to $22,500.',
+    },
+    localNotes: [
+      'Closing: Georgia closings are handled by a closing attorney. Send the attorney’s contact details with your file and ask for the fee early, so it is in your cash-to-close figure.',
+      'Intangible recording tax: Georgia taxes long-term notes secured by real estate at $1.50 per $500, up to $25,000 per note. Since July 1, 2025, that means notes with principal due more than 62 months out, so a typical short-term flip loan is not taxed. If you later refinance into a 30-year rental loan, budget for it then and confirm the amount with your closing attorney.',
+      'Transfer tax: Georgia charges $1 on the first $1,000 of the sale price and 10 cents on each additional $100. On a $275,000 resale, that is $275. The seller is legally liable for it, so put it in your exit budget.',
+      'Contractor licensing: Georgia generally requires a state license for residential contracting work over $2,500. Confirm your contractor’s license, and the city or county permit rules, before you submit the rehab budget.',
+      'Foreclosure auctions: most Georgia foreclosures happen without a court case, and the sales are generally held on the first Tuesday of the month after four weeks of published notice. Check title before you bid.',
+      'Tax sales: a former owner can generally redeem a Georgia property for 12 months after a tax sale, and the right does not simply end there until the buyer takes steps to close it off. Speak with a Georgia attorney before you put renovation money into a tax-deed property.',
+    ],
+    whatToPrepare: [
+      'Purchase contract, or the address and target price',
+      'Rehab budget and line-item scope of work',
+      'Recent nearby sales that support the ARV',
+      'List of flips completed in the last 3 years',
+      'LLC documents and proof of funds for your cash to close',
+      'Closing attorney contact and your exit plan',
+    ],
+    faqs: [
+      {
+        question: 'How much down payment do I need for a fix and flip loan in Georgia?',
+        answer:
+          'On the standard program, plan on about 10% of the purchase price plus closing costs and reserves, because the loan covers up to 90% of the purchase and 100% of the approved rehab. You may need more if the loan runs into the cap of 92.5% of total cost or 75% of ARV. On a $160,000 purchase with a $50,000 rehab and a $275,000 ARV, that is $16,000 toward the project before closing costs and reserves.',
+      },
+      {
+        question: 'Does my contractor need a license for a Georgia flip?',
+        answer:
+          'Georgia generally requires a state license for residential contracting work over $2,500, which covers most full renovations. Some specialty trades and smaller jobs follow different rules, so confirm with the Georgia Secretary of State’s licensing board and the local permit office before work starts.',
+      },
+      {
+        question: 'How do rehab draws work on a Georgia flip?',
+        answer:
+          'The rehab portion is released in stages as work is completed and verified, rather than all at closing. You pay interest only on funds that have been drawn, not on rehab money still being held. Plan enough cash to pay for the first stage of work before the first draw is released.',
+      },
+      {
+        question: 'Can I keep the property as a rental instead of selling?',
+        answer:
+          'Yes. When the renovation is finished and the property is rented, a DSCR refinance can pay off the fix and flip loan. After a documented heavy rehab, a DSCR cash-out refinance can go up to 80% of the new appraised value without a 6-month wait, subject to rent coverage of at least 1.0, 660+ credit, and underwriting. The Georgia DSCR refinance page has the details.',
+      },
+      {
+        question: 'Do you lend outside metro Atlanta?',
+        answer:
+          'Yes. We review investment properties across Georgia, and the funded loans shown on this page are in Columbus, St. Marys, and Kingsland. In smaller markets, the most important item is ARV support: recent sales of similar renovated homes close to the property.',
+      },
+    ],
+    sources: [
+      { label: 'Georgia Department of Revenue: intangible recording tax', href: 'https://dor.georgia.gov/intangible-recording-tax' },
+      { label: 'Georgia Department of Revenue: 62-month rule (HB 586 bulletin)', href: 'https://dor.georgia.gov/document/document/hb-586-sb-141-informational-bulletin-2025-02/download' },
+      { label: 'Georgia licensing board: contractor license comparison', href: 'https://sos.ga.gov/49-reference-licensure-comparison-chart' },
+      { label: 'O.C.G.A. 9-13-161: when foreclosure sales are held', href: 'https://law.justia.com/codes/georgia/title-9/chapter-13/article-7/part-2/section-9-13-161/' },
+      { label: 'O.C.G.A. 48-4-40: redemption after a tax sale', href: 'https://law.justia.com/codes/georgia/title-48/chapter-4/article-3/section-48-4-40/' },
     ],
   },
 ];

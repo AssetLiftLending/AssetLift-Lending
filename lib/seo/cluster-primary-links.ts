@@ -50,9 +50,12 @@ export const STATE_PROGRAM_PRIMARIES: Record<string, Array<{ href: string; label
   // Owner priority (Dec 2026): GA and TX DSCR cash-out refinance. Every GA/TX city page links up
   // to its state's refinance page so the program page gathers the city pages' link equity.
   georgia: [
+    { href: '/lending/georgia/fix-and-flip-loans', label: 'Fix and flip loans in Georgia' },
     { href: '/lending/georgia/dscr-refinance', label: 'Georgia DSCR cash-out refinance (up to 80% LTV, 0% origination)' },
   ],
   texas: [
+    { href: '/lending/texas/fix-and-flip-loans', label: 'Fix and flip loans in Texas' },
+    { href: '/lending/texas/dscr-loans', label: 'DSCR rental loans in Texas' },
     { href: '/lending/texas/dscr-refinance', label: 'Texas DSCR cash-out refinance (up to 80% LTV, 0% origination)' },
   ],
 };
