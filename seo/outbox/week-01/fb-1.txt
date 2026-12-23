@@ -1,0 +1,9 @@
+Backing into a purchase price from rent 🏠
+
+With a DSCR loan, rent drives the loan size. Divide rent by your target DSCR, subtract taxes and insurance, and what is left is your principal-and-interest budget. Convert that to a loan, then divide by the LTV limit to get the price.
+
+We worked a full example (hypothetical numbers, not a quote): https://www.assetliftlending.com/blog/how-to-back-into-purchase-price-from-rent-dscr
+
+Test your own rental: https://www.assetliftlending.com/tools/dscr-calculator
+
+AssetLift Lending, a private lender for real estate investors in 40 states. Subject to underwriting.

@@ -1,0 +1,60 @@
+# SEO program log
+
+Newest entry first. One dated entry per run.
+
+## 2026-12-22 (late): owner decisions
+- **Merge authority:** the owner now lets the agent merge its own weekly PR without asking, once every check passes: build and Vercel preview green, fact grep clean, no visible [CONFIRM] text, ranking-safety rules met, no blackout. Rates, minimums, maximums, terms, phone numbers, licensing and legal text still need the owner.
+- **Week 7 states confirmed:** the owner lends in all nine: MD, PA, CO, FL, OH, IN, TN, MI, NC. In week 7, after real content is added, noindex comes off each one.
+- Before merging PR #208, the agent removed two visible "[CONFIRM: ...]" notes from the Newark FAQ and the 100% financing FAQ. Both questions are still open in the [CONFIRM] list below. [CONFIRM] notes go in the log and PR body only, never in page text.
+
+## 2026-12-22: week 01 PARTIAL
+
+**Done**
+- Two new blog posts in `lib/data/blog-posts.ts` (grepped first, no existing post targets either query): `how-to-back-into-purchase-price-from-rent-dscr` (worked example, DSCR calculator, /apply, state hubs) and `who-qualifies-100-percent-financing-fix-and-flip` (all four 100% LTC conditions listed, worked example, fix and flip calculator, /apply).
+- Additive FAQs only (2 each) on Newark, Jersey City and Nassau County in `lib/data/cities.ts`: interest-carry illustration, LLC borrowing, DSCR rent coverage, credit minimums. No existing field changed.
+- DSCR calculator extra: `DSCRGuide.tsx` already has the formula, worked example, bands and documents, and `page.tsx` has the visible FAQ with FAQPage JSON-LD. No change needed.
+- Outbox: `seo/outbox/week-01/` with gbp-1..3 and fb-1..3 (drafts for the owner, nothing posted).
+
+**Not done (PARTIAL)**
+- `marketEvidence` additions and sourced local market figures for the three pages. This session's network blocks census.gov, api.census.gov, huduser.gov and api.bls.gov, so no new market number could be fetched. None were added. To finish, allow those hosts and re-run.
+- No Search Console export was available in the session; the three pages are treated as ranking (additive only).
+
+**Sources used:** program figures from `lib/data/program-terms.ts` and `key-facts.ts`. Worked-example numbers are hypothetical and labeled; the 7.50% and 8.25% rates in examples are an assumption and the program starting rate respectively, not quotes.
+
+**[CONFIRM]**
+- Whether closing costs or points can be financed on the 100% LTC tier (FAQ in the 100% post).
+- Guaranty requirements for entity (LLC) borrowers (Newark FAQ).
+- 1.0 DSCR minimum is taken from `key-facts.ts`; the ratio a given file needs may be higher.
+
+**Existing text that conflicts with owner decisions (not touched, ranking pages or separate PR):** Newark and other city `answerFirst` fields say "direct private lender"; Newark first-time-investor FAQ says "660+ credit is preferred"; many /answers entries say "direct private lender" and a flat 660 minimum.
+
+**Waiting on owner:** approve additive-only handling for these ranking pages and the wording fixes above; allow census.gov, huduser.gov, bls.gov for sourcing.
+
+**Checks:** `npx tsc --noEmit` clean; `npm run build` passes; diff grep clean for direct lender, broker, $15M, gap fund, excluded states.
+
+**Next (week 2):** posts on 100% rehab financing and first-time fix and flip loans; Brooklyn, Camden, Paterson pages; fix and flip calculator guide.
+
+## 2026-12-22: first run (week 1 setup)
+
+**Repo map**
+- Blog: `lib/data/blog-posts.ts` and `generated-blog-posts.ts`, rendered by `app/(marketing)/blog/[slug]/page.tsx` (BlogPosting + FAQPage schema when the post has FAQs).
+- Answers: `lib/data/geo-answers.json`, rendered by `app/(marketing)/answers/[slug]/page.tsx` (Article + FAQPage + BreadcrumbList).
+- Lending pages: states in `lib/data/states.ts` and `state-loan-pages.json`; cities and counties in `lib/data/cities.ts` (fields `marketEvidence`, `answerFirst`, `localChecks`, `faqs`), rendered by `app/(marketing)/lending/[state]/[city]/page.tsx`. Excluded states are in `lib/data/footprint.ts`.
+- Calculators: `app/(marketing)/tools/*`; DSCR and flip already have `DSCRGuide.tsx` and `FlipGuide.tsx`.
+- Program facts: `lib/data/program-terms.ts`, `key-facts.ts`, `loan-products.ts`.
+
+**Done**
+- Sitewide Organization JSON-LD added in `app/layout.tsx`, linked from the existing FinancialService. FinancialService (sitewide and homepage), FAQPage (answers, blog posts with FAQs, city pages) and Article/BlogPosting were already in place.
+- GA4 tag `G-ZRYSZ1G1NQ` is present in the live HTML of `/` and `/apply`. Hits still need a browser check (GA4 Realtime or Tag Assistant).
+- Created `seo/plan.md` and this log.
+
+**Search Console, Nov 21-Dec 19:** 25 clicks, 9,860 impressions, avg position 34.4. Week-1 targets: Nassau County 581 impr / pos 35.8; Newark 538 / 19.5; Jersey City 400 / 16.7; Brooklyn 344 / 46.6; Camden 337 / 38.5. All have impressions, so additive-only applies.
+
+**Owner decisions (Dec 22)**
+- Footprint stays at 40 states; California is out of week 7.
+- Fix and flip minimum credit is 620; DSCR stays 660. About 140 places say a flat "minimum 660" (geo answers, scheduled posts, homepage FinancialService schema). They get fixed in their own PR so each change can be checked against Search Console.
+- Ranking city pages: add sections only, no rewrites.
+- New content says "private lender", never "direct lender".
+- Not a conflict: loan minimums differ by program and match `program-terms.ts` (flip $50K, DSCR and bridge $100K, construction $150K). "92.5% LTC" is the standard total-cost cap and 95%/100% are the max-leverage tiers. Pages that mention $75K or 30 states describe competitors.
+
+**Next:** week 1 content (2 posts, Newark, Jersey City, Nassau County, DSCR calculator, outbox) once the fact questions are answered.
