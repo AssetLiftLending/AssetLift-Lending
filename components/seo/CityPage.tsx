@@ -93,14 +93,14 @@ const PRIORITY_CITY_GUIDANCE: Record<
     lenderView:
       "Charlotte lenders usually like the combination of migration, employer growth, and broad buyer demand, but they still want to know the property fits the local price band. The strongest Charlotte deals tend to be the ones with clean suburban or in-town buyer pools, realistic rehab plans, and a refinance path that makes sense if the borrower intends to hold.",
     borrowerFocus: [
-      "Match renovation quality to the neighborhoodÃ¢â‚¬â„¢s actual buyer expectations",
+      "Match renovation quality to the neighborhood’s actual buyer expectations",
       "Use current local comps instead of leaning on citywide appreciation headlines",
       "Show reserves and a refinance plan on hold-oriented deals",
     ],
   },
   'north-carolina/raleigh': {
     lenderView:
-      "Raleigh looks strong to lenders because of the Research TriangleÃ¢â‚¬â„¢s employment base, but the best files are still conservative. Borrowers who rely on local rent support, clear resale comps, and a straightforward scope usually get cleaner execution than borrowers who assume macro growth alone makes the deal safe.",
+      "Raleigh looks strong to lenders because of the Research Triangle’s employment base, but the best files are still conservative. Borrowers who rely on local rent support, clear resale comps, and a straightforward scope usually get cleaner execution than borrowers who assume macro growth alone makes the deal safe.",
     borrowerFocus: [
       "Support the property story with local comps and rent data from the exact submarket",
       "Avoid over-improving into a price point the neighborhood does not consistently trade at",

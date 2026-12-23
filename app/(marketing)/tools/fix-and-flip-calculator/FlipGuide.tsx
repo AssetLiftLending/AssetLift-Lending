@@ -196,6 +196,23 @@ export default function FlipGuide() {
         ))}
       </ul>
 
+      <p className="text-muted-foreground leading-relaxed mt-6">
+        Transfer taxes, closing rules, and permit steps change the numbers from state to state. See
+        what applies to{' '}
+        <Link href="/lending/new-york/fix-and-flip-loans" className="text-primary hover:underline">
+          fix and flip loans in New York
+        </Link>
+        ,{' '}
+        <Link href="/lending/new-jersey/fix-and-flip-loans" className="text-primary hover:underline">
+          fix and flip loans in New Jersey
+        </Link>
+        , and{' '}
+        <Link href="/lending/connecticut/fix-and-flip-loans" className="text-primary hover:underline">
+          fix and flip loans in Connecticut
+        </Link>
+        .
+      </p>
+
       <div className="mt-10 rounded-lg border bg-card p-6 not-prose">
         <h3 className="font-semibold text-lg mb-2">Have a deal that pencils?</h3>
         <p className="text-sm text-muted-foreground mb-4">
