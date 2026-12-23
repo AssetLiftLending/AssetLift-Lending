@@ -7,7 +7,9 @@ The owner approves and merges; the agent never merges or deploys.
 - No redesign, layout or component changes, URL changes, or deleted pages.
 - Every loan figure must match `/loans` pages and `lib/data/program-terms.ts`. Anything unsure is marked [CONFIRM].
 - No invented rates, terms, close times, funded deals, reviews, or statistics. Market figures need a named source and date.
-- Not offered: lending in Utah or Arizona (plus the rest of the excluded list in `lib/data/footprint.ts`, pending owner answer), and gap funding.
+- Footprint (owner, Dec 22): 40 states. Not lending in AZ, CA, MN, NV, OR, UT, AK, ND, SD, VT (`lib/data/footprint.ts`). No gap funding.
+- Minimum credit (owner, Dec 22): fix and flip 620 (620-660 with compensating factors); DSCR 660.
+- Wording (owner, Dec 22): "private lender" in new content, never "direct lender" or "mortgage broker". Loan range $50K-$5M.
 - Priority states: NJ, NY, CT, TX, GA.
 - Pages that already have Search Console impressions get additive changes only (new sections, FAQs, links, schema). Their title, H1, meta description and existing copy are not replaced without the owner's sign-off on that page. This is the never-go-backward rule in `CLAUDE.md`.
 - Publication blackout (Shabbat, Jewish holidays and their eves) applies to anything that goes live.
@@ -39,4 +41,4 @@ The owner approves and merges; the agent never merges or deploys.
 | 13 | Mar 16 | Search Console picks #16-17 | Next three by impressions | 90-day review: clicks, positions, leads vs. Nov 21-Dec 19 baseline (25 clicks, avg position 34.4) |
 
 City order within a state follows Search Console impressions, so it can change from week to week; each change is recorded in the log.
-Week 7 states proposed: MD, PA, CO, FL, OH, IN, TN, MI, NC. California is on the excluded list and redirects to `/markets` [CONFIRM].
+Week 7 states: MD, PA, CO, FL, OH, IN, TN, MI, NC. California dropped: not in the footprint (owner, Dec 22). The owner still confirms each state before its noindex comes off.

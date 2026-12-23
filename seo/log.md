@@ -18,9 +18,11 @@ Newest entry first. One dated entry per run.
 
 **Search Console, Nov 21-Dec 19:** 25 clicks, 9,860 impressions, avg position 34.4. Week-1 targets: Nassau County 581 impr / pos 35.8; Newark 538 / 19.5; Jersey City 400 / 16.7; Brooklyn 344 / 46.6; Camden 337 / 38.5. All have impressions, so additive-only applies.
 
-**Waiting on owner**
-- Which figure is correct for each conflicting fact (state list, fix and flip credit minimum, loan minimums, leverage wording, lender wording).
-- OK to treat the "rewrite" of ranking city pages as additive sections only.
-- Week 7 state list, including California.
+**Owner decisions (Dec 22)**
+- Footprint stays at 40 states; California is out of week 7.
+- Fix and flip minimum credit is 620; DSCR stays 660. About 140 places say a flat "minimum 660" (geo answers, scheduled posts, homepage FinancialService schema). They get fixed in their own PR so each change can be checked against Search Console.
+- Ranking city pages: add sections only, no rewrites.
+- New content says "private lender", never "direct lender".
+- Not a conflict: loan minimums differ by program and match `program-terms.ts` (flip $50K, DSCR and bridge $100K, construction $150K). "92.5% LTC" is the standard total-cost cap and 95%/100% are the max-leverage tiers. Pages that mention $75K or 30 states describe competitors.
 
 **Next:** week 1 content (2 posts, Newark, Jersey City, Nassau County, DSCR calculator, outbox) once the fact questions are answered.
