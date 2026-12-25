@@ -4,6 +4,10 @@ export const BASE_URL = 'https://www.assetliftlending.com';
 
 export const PRIORITY_STATE_SLUGS = new Set(['new-york', 'new-jersey', 'connecticut', 'georgia', 'texas']);
 
+// Hub pages reopened to search outside the priority states, each after the owner confirmed
+// AssetLift lends there and sourced local content was added.
+export const REOPENED_STATE_SLUGS = new Set(['tennessee']);
+
 export const PRIORITY_CITY_PATHS = new Set([
   '/lending/texas/bexar-county',
   '/lending/texas/tarrant-county',
@@ -261,7 +265,7 @@ export function isPriorityStatePath(path: string) {
 }
 
 export function shouldIndexState(stateSlug: string) {
-  return PRIORITY_STATE_SLUGS.has(stateSlug);
+  return PRIORITY_STATE_SLUGS.has(stateSlug) || REOPENED_STATE_SLUGS.has(stateSlug);
 }
 
 export function shouldIndexCity(stateSlug: string, citySlug: string) {

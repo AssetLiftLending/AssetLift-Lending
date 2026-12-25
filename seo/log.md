@@ -2,6 +2,11 @@
 
 Newest entry first. One dated entry per run.
 
+## 2026-12-25: Tennessee state page reopened (owner request)
+- `/lending/tennessee` was set to noindex on Jul 21, 2026 (commit 6be03531, sitemap refocus on NY, NJ, CT, GA, TX), not for a licensing reason. Search Console: 287 impressions at position 67.4 in August, then none from September on.
+- Added a sourced Tennessee hub section and 8 FAQs, removed noindex, and put the page in the sitemap. Existing title, H1, meta and copy unchanged.
+- **[CONFIRM]** Older Tennessee copy has no source: "$365,000" median, "100 new residents per day", and "9% to 12%, 1-2 points" market rates. The Nashville, Memphis and Knoxville pages stay noindex: they carry similar rate ranges, and Memphis is wrongly called the state's largest city.
+
 ## 2026-12-22 (late): owner decisions
 - **Merge authority:** the owner now lets the agent merge its own weekly PR without asking, once every check passes: build and Vercel preview green, fact grep clean, no visible [CONFIRM] text, ranking-safety rules met, no blackout. Rates, minimums, maximums, terms, phone numbers, licensing and legal text still need the owner.
 - **Week 7 states confirmed:** the owner lends in all nine: MD, PA, CO, FL, OH, IN, TN, MI, NC. In week 7, after real content is added, noindex comes off each one.
