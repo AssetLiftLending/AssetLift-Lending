@@ -210,6 +210,14 @@ export default function FlipGuide() {
         <Link href="/lending/connecticut/fix-and-flip-loans" className="text-primary hover:underline">
           fix and flip loans in Connecticut
         </Link>
+        . Worked examples with local costs are on{' '}
+        <Link href="/lending/texas/fix-and-flip-loans" className="text-primary hover:underline">
+          fix and flip loans in Texas
+        </Link>{' '}
+        and{' '}
+        <Link href="/lending/georgia/fix-and-flip-loans" className="text-primary hover:underline">
+          fix and flip loans in Georgia
+        </Link>
         .
       </p>
 
