@@ -41,4 +41,4 @@ The agent merges its own weekly PR once every check passes (owner approval, Dec 
 | 13 | Mar 15 | Search Console picks #16-17 | Next three by impressions | 90-day review: clicks, positions, leads vs. Nov 21-Dec 19 baseline (25 clicks, avg position 34.4) |
 
 City order within a state follows Search Console impressions, so it can change from week to week; each change is recorded in the log.
-Week 7 states: MD, PA, CO, FL, OH, IN, TN, MI, NC, all confirmed by the owner Dec 22. California dropped: not in the footprint.
+Week 7 states: MD, PA, CO, FL, OH, IN, MI, NC, all confirmed by the owner Dec 22. TN was pulled forward and its state page reopened Dec 25 at the owner's request. California dropped: not in the footprint.

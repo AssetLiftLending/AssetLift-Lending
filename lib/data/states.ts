@@ -1090,6 +1090,46 @@ export const STATES: StateData[] = [
         answer:
           "Hard money rates in Tennessee range from 9% to 12%, with 1-2 origination points and 12-month terms for fix-and-flip. Tennessee's strong market fundamentals and non-judicial foreclosure process (deed of trust state) contribute to competitive lending terms. Experienced borrowers with Nashville track records often qualify for the best rates.",
       },
+      {
+        question: "Does AssetLift lend in Tennessee?",
+        answer:
+          "Yes. AssetLift reviews business-purpose fix-and-flip, bridge, DSCR rental, and ground-up construction loans on non-owner-occupied property in Tennessee, including Nashville, Memphis, Knoxville, and Chattanooga. We do not finance a home you plan to live in. Call 929-639-2284 or apply online with the address, price, and your plan for the property.",
+      },
+      {
+        question: "What are AssetLift's fix-and-flip terms for a Tennessee property?",
+        answer:
+          "Our published program covers up to 95% of the purchase price and up to 100% of the approved rehab budget, on loans from $50,000 to $5 million, with rates starting at 8.25% for qualifying scenarios. What a specific file gets depends on credit, experience, liquidity, the property, the scope, and the valuation. These are program limits, not a quote or a commitment to lend.",
+      },
+      {
+        question: "Does a Tennessee rental LLC owe state tax even without a personal income tax?",
+        answer:
+          "Often, yes. LLCs, limited partnerships, and corporations that are registered or doing business in Tennessee generally must register for the state's franchise and excise taxes. The Department of Revenue lists the excise tax at 6.5% of Tennessee taxable income and the franchise tax at 0.25% of Tennessee net worth, with a $100 minimum franchise tax. Some family-owned entities that earn mostly passive income, such as residential rent, can apply for an exemption and renew it each year, but residential property with more than four units at one location does not count toward it. Ask a Tennessee CPA before you choose the entity that will hold title.",
+      },
+      {
+        question: "Why can a Tennessee duplex have a higher property tax bill than a single-family rental?",
+        answer:
+          "Tennessee law treats a dwelling with two or more rental units as industrial and commercial property, which is assessed at 40% of value. A dwelling with one rental unit is generally residential and assessed at 25%, though how the state treats groups of single rentals under one owner has been disputed, with recent rulings on Rutherford County rental homes. On a $300,000 property that is a $120,000 assessment instead of $75,000, before the local tax rate is applied. If you are buying two to four units, use the 40% assessment in your DSCR math unless the assessor confirms otherwise.",
+      },
+      {
+        question: "What transfer and mortgage taxes come up at a Tennessee closing?",
+        answer:
+          "Tennessee charges a realty transfer tax of $0.37 per $100 of the purchase price, which the state says the buyer (grantee) pays, and a mortgage tax of $0.115 per $100 of debt after the first $2,000. On a $300,000 purchase with a $250,000 loan, that is $1,110 of transfer tax and $285.20 of mortgage tax. Recording and title charges are separate, and your title company will give you the final figures.",
+      },
+      {
+        question: "Can I use short-term rental income on a Nashville, Knoxville, or Chattanooga property?",
+        answer:
+          "Only if the zoning allows it. Metro Nashville does not issue new not-owner-occupied permits in AR2a, R, RS, or RM districts, and permits already held there do not transfer when the property is sold. Knoxville limits non-owner-occupied permits to non-residential areas. Chattanooga allows absentee rentals only in commercial zones that permit hotel or motel use. Confirm the permit path with the city before you close, and underwrite to long-term rent if it is not clear.",
+      },
+      {
+        question: "What should I know before buying a Tennessee foreclosure or tax-sale property?",
+        answer:
+          "For a deed of trust foreclosure, a law in effect since July 1, 2025 calls for at least two newspaper notices, the first at least 20 days before the sale, plus an online posting for at least 20 continuous days. Tax sales work differently because the former owner can redeem the property after the court confirms the sale: one year if taxes were delinquent five years or less, 180 days if more than five but less than eight years, 90 days at eight years or more, and 30 days if the court finds the property vacant or abandoned. Do not start a major rehab on a tax-sale property until a Tennessee attorney confirms the redemption period has ended and title is insurable.",
+      },
+      {
+        question: "Does Tennessee have rent control?",
+        answer:
+          "No. State law bars local governments from enacting or enforcing ordinances that control the rent charged for private residential or commercial property.",
+      },
     ],
   },
   {
