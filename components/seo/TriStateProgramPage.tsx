@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import { ArrowRight, CheckCircle2, FileText, MapPin, Phone } from 'lucide-react';
-import type { TriStateProgramPage as TriStateProgramPageData } from '@/lib/data/tri-state-program-pages';
+import {
+  findTriStateProgramPage,
+  type TriStateProgramPage as TriStateProgramPageData,
+} from '@/lib/data/tri-state-program-pages';
 import { CITIES } from '@/lib/data/cities';
 import { FUNDED_DEALS } from '@/lib/data/funded-deals';
 
@@ -12,7 +15,18 @@ function siblingHref(page: TriStateProgramPageData) {
   // Refinance pages live in states without a sibling program page.
   if (page.programSlug === 'dscr-refinance') return null;
   const siblingSlug = page.programSlug === 'fix-and-flip-loans' ? 'dscr-loans' : 'fix-and-flip-loans';
-  return `/lending/${page.stateSlug}/${siblingSlug}`;
+  if (findTriStateProgramPage(page.stateSlug, siblingSlug)) return `/lending/${page.stateSlug}/${siblingSlug}`;
+  // Georgia has a refinance page but no DSCR purchase page.
+  return findTriStateProgramPage(page.stateSlug, 'dscr-refinance')
+    ? `/lending/${page.stateSlug}/dscr-refinance`
+    : null;
+}
+
+/** Links a state's refinance page from its other program pages, unless siblingHref already does. */
+function refinanceHref(page: TriStateProgramPageData) {
+  if (page.programSlug === 'dscr-refinance') return null;
+  const href = `/lending/${page.stateSlug}/dscr-refinance`;
+  return findTriStateProgramPage(page.stateSlug, 'dscr-refinance') && siblingHref(page) !== href ? href : null;
 }
 
 function programHubHref(page: TriStateProgramPageData) {
@@ -168,6 +182,26 @@ export default function TriStateProgramPage({ page }: Props) {
         <section className="pb-14"><div className="container px-4 md:px-6"><div className="rounded-3xl border border-border bg-card p-6 md:p-8"><h2 className="mb-3 text-2xl font-bold">Review a New York rental property</h2><p className="mb-4 max-w-4xl text-muted-foreground">Send the property address, purchase price or current value, monthly rent, taxes, insurance, HOA or common charges, requested loan amount, entity details, and target closing date.</p><p className="mb-5 text-xs font-semibold uppercase tracking-wide text-primary">Business-purpose, non-owner-occupied properties only. Long-term lease support and short-term-rental assumptions are reviewed separately.</p><div className="flex flex-col gap-3 sm:flex-row"><Link href="/apply?loanPurpose=dscr&state=NY&source=new-york-dscr" className="rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground">Request New York DSCR Terms</Link><Link href="/tools/dscr-calculator" className="rounded-lg border border-border px-6 py-3 text-center font-semibold">Calculate DSCR</Link></div></div></div></section>
       )}
 
+      {page.dealExample && (
+        <section className="pb-14">
+          <div className="container px-4 md:px-6">
+            <div className="rounded-2xl border border-border bg-card p-6 md:p-8">
+              <h2 className="text-2xl font-bold mb-3">{page.dealExample.heading}</h2>
+              <p className="max-w-3xl text-muted-foreground leading-relaxed mb-5">{page.dealExample.intro}</p>
+              <dl className="max-w-3xl divide-y divide-border">
+                {page.dealExample.rows.map((row) => (
+                  <div key={row.label} className="flex items-baseline justify-between gap-6 py-3 text-sm">
+                    <dt className="text-muted-foreground">{row.label}</dt>
+                    <dd className="font-semibold tabular-nums">{row.value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-5 max-w-3xl text-sm text-muted-foreground leading-relaxed">{page.dealExample.note}</p>
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="py-14 md:py-18 bg-secondary/25">
         <div className="container px-4 md:px-6">
           <div className="grid lg:grid-cols-3 gap-6">
@@ -270,6 +304,21 @@ export default function TriStateProgramPage({ page }: Props) {
                   </div>
                 ))}
               </div>
+              {page.sources && page.sources.length > 0 && (
+                <div className="mt-8 text-sm text-muted-foreground">
+                  <h3 className="font-semibold text-foreground mb-2">Sources</h3>
+                  <ul className="space-y-1">
+                    {page.sources.map((source) => (
+                      <li key={source.href}>
+                        <a href={source.href} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                          {source.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-2">General information as of December 2026, not legal or tax advice.</p>
+                </div>
+              )}
             </div>
 
             <aside className="rounded-2xl border border-border bg-secondary/25 p-6 md:p-8 h-fit">
@@ -287,6 +336,11 @@ export default function TriStateProgramPage({ page }: Props) {
                 {siblingHref(page) && (
                   <Link className="rounded-xl bg-card border border-border px-4 py-3 text-sm font-medium hover:border-primary/50 transition-colors" href={siblingHref(page)!}>
                     See the other {page.stateAbbreviation} investor loan page
+                  </Link>
+                )}
+                {refinanceHref(page) && (
+                  <Link className="rounded-xl bg-card border border-border px-4 py-3 text-sm font-medium hover:border-primary/50 transition-colors" href={refinanceHref(page)!}>
+                    {page.stateName} DSCR refinance
                   </Link>
                 )}
                 {marketLinks.slice(0, 4).map((market) => (
