@@ -22,6 +22,7 @@ const PRIORITY_STATE_SLUGS = [
   "connecticut",
   "georgia",
   "texas",
+  "tennessee",
 ];
 
 const PRIORITY_CITY_SLUGS = [

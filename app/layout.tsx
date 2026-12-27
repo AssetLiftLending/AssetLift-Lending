@@ -108,6 +108,31 @@ export default function RootLayout({
         {/* GEO: llms.txt for AI crawlers */}
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt - AI-readable site description" />
         <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-full.txt - Comprehensive AI-readable content" />
+        {/* Sitewide Organization schema. Identity facts only (no state count, rates or loan
+            sizes) so it never conflicts with program pages. */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'Organization',
+              '@id': 'https://www.assetliftlending.com/#organization',
+              name: 'AssetLift Lending',
+              url: 'https://www.assetliftlending.com',
+              logo: 'https://www.assetliftlending.com/assetlift-logo.png',
+              email: 'info@assetliftlending.com',
+              telephone: '+1-929-639-2284',
+              contactPoint: {
+                '@type': 'ContactPoint',
+                contactType: 'sales',
+                telephone: '+1-929-639-2284',
+                email: 'info@assetliftlending.com',
+                areaServed: 'US',
+                availableLanguage: 'English',
+              },
+            }),
+          }}
+        />
         {/* Speakable schema for voice assistants */}
         <script
           type="application/ld+json"
@@ -124,6 +149,7 @@ export default function RootLayout({
               mainEntity: {
                 '@type': 'FinancialService',
                 name: 'AssetLift Lending',
+                parentOrganization: { '@id': 'https://www.assetliftlending.com/#organization' },
                 description: 'Direct private lender for real estate investors in 40 states. Fast closings, direct communication, funded with our capital partners. Fix & flip, DSCR rental, bridge, construction, and commercial lending scenarios with responses within 24 hours and many files closing in as fast as 5 business days, subject to underwriting, valuation, title, and file complexity.',
               },
             }),

@@ -4,6 +4,10 @@ export const BASE_URL = 'https://www.assetliftlending.com';
 
 export const PRIORITY_STATE_SLUGS = new Set(['new-york', 'new-jersey', 'connecticut', 'georgia', 'texas']);
 
+// Hub pages reopened to search outside the priority states, each after the owner confirmed
+// AssetLift lends there and sourced local content was added.
+export const REOPENED_STATE_SLUGS = new Set(['tennessee']);
+
 export const PRIORITY_CITY_PATHS = new Set([
   '/lending/texas/bexar-county',
   '/lending/texas/tarrant-county',
@@ -232,6 +236,9 @@ export const INDEXABLE_BLOG_SLUGS = new Set([
   'fix-and-flip-loan-requirements',
   'hard-money-loan-rates-2026',
   'how-to-calculate-after-repair-value',
+  // 90-day SEO program (seo/plan.md): new posts are added here so they can be indexed.
+  'how-to-back-into-purchase-price-from-rent-dscr',
+  'who-qualifies-100-percent-financing-fix-and-flip',
 ]);
 
 export const INDEXABLE_COMPARISON_SLUGS = new Set([
@@ -258,7 +265,7 @@ export function isPriorityStatePath(path: string) {
 }
 
 export function shouldIndexState(stateSlug: string) {
-  return PRIORITY_STATE_SLUGS.has(stateSlug);
+  return PRIORITY_STATE_SLUGS.has(stateSlug) || REOPENED_STATE_SLUGS.has(stateSlug);
 }
 
 export function shouldIndexCity(stateSlug: string, citySlug: string) {
