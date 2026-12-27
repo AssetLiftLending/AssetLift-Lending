@@ -525,7 +525,10 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
       'AssetLift Lending funds fix and flip projects across Texas, from Houston and San Antonio to Dallas-Fort Worth, Austin, and El Paso. The standard program covers up to 90% of the purchase price and 100% of the approved rehab budget, capped at 92.5% of total cost and 75% of the after-repair value (ARV). You pay interest only on the money that has been drawn. Below is how those limits work on a real set of numbers, and the Texas rules that change a flip budget.',
     markets: ['Houston', 'Dallas', 'San Antonio', 'Austin', 'Fort Worth', 'El Paso', 'Arlington', 'Plano'],
     fit: [
-      ...sharedQualification,
+      'Business-purpose loans for non-owner-occupied investment properties only',
+      '$50K minimum loan size on fix and flip',
+      '620 minimum credit score; 620 to 660 considered with compensating factors',
+      'Best fit for experienced operators with a clear exit plan',
       'Purchase plus renovation files with ARV support from recent nearby sales',
       'A written scope of work, contractor plan, and resale or refinance exit',
     ],
@@ -709,7 +712,10 @@ export const TRI_STATE_PROGRAM_PAGES: TriStateProgramPage[] = [
       'AssetLift Lending funds fix and flip projects across Georgia, including Atlanta, Columbus, Savannah, Augusta, Macon, and Athens. The standard program covers up to 90% of the purchase price and 100% of the approved rehab budget, capped at 92.5% of total cost and 75% of the after-repair value (ARV). You pay interest only on the money that has been drawn. Below is a worked example, plus the Georgia closing, contractor, and auction rules that affect a flip.',
     markets: ['Atlanta', 'Savannah', 'Augusta', 'Columbus', 'Macon', 'Athens'],
     fit: [
-      ...sharedQualification,
+      'Business-purpose loans for non-owner-occupied investment properties only',
+      '$50K minimum loan size on fix and flip',
+      '620 minimum credit score; 620 to 660 considered with compensating factors',
+      'Best fit for experienced operators with a clear exit plan',
       'Purchase plus renovation files with ARV support from recent nearby sales',
       'A written scope of work, contractor plan, and resale or refinance exit',
     ],
