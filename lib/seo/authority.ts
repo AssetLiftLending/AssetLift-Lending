@@ -3,12 +3,14 @@ import { SEO_ARTIFACT_PATHS } from './config';
 import { fetchRepoFile, writeRepoFile } from './github';
 import { fetchSearchOpportunities, submitSitemapToSearchConsole } from './search-console';
 
+type BacklinkStatus = 'live' | 'in-progress' | 'todo';
+
 interface BacklinkQueueItem {
   tier: string;
   platform: string;
   targetUrl: string;
   anchorTheme: string;
-  status: 'pending';
+  status: BacklinkStatus;
   notes: string;
 }
 
@@ -33,93 +35,75 @@ interface AuthorityRunResult {
   notes: string[];
 }
 
+const HOMEPAGE_URL = 'https://www.assetliftlending.com/';
+const BRAND_ANCHOR = 'AssetLift Lending';
+
+// Listings and mentions on other sites only. Update a status by hand once it is
+// checked on the live site; this job cannot see third-party pages. This repo is
+// public, so outreach contacts do not belong here.
 const BACKLINK_ITEMS: BacklinkQueueItem[] = [
   {
     tier: 'Tier 1',
     platform: 'Google Business Profile',
-    targetUrl: 'https://www.assetliftlending.com/lending/new-york/fix-and-flip-loans',
-    anchorTheme: 'New York hard money lender',
-    status: 'pending',
-    notes: 'Highest priority entity listing. Must be fully verified and kept active with NY/NJ investor lending language.',
+    targetUrl: HOMEPAGE_URL,
+    anchorTheme: BRAND_ANCHOR,
+    status: 'live',
+    notes: 'Verified. Keep details confirmed and reply to reviews.',
   },
   {
     tier: 'Tier 1',
-    platform: 'LLMs.txt / AI crawler reference',
-    targetUrl: 'https://www.assetliftlending.com/llms.txt',
-    anchorTheme: 'AssetLift Lending entity facts',
-    status: 'pending',
-    notes: 'Keep AI-readable entity, product, contact, and citation facts current for AI crawlers that inspect llms.txt-style files.',
-  },
-  {
-    tier: 'Tier 1',
-    platform: 'LLMs-full.txt / AI citation source',
-    targetUrl: 'https://www.assetliftlending.com/llms-full.txt',
-    anchorTheme: 'AssetLift Lending source summary',
-    status: 'pending',
-    notes: 'Maintain a comprehensive AI-readable site summary for systems that use web retrieval or citation-oriented crawling.',
+    platform: 'BBB Profile',
+    targetUrl: HOMEPAGE_URL,
+    anchorTheme: BRAND_ANCHOR,
+    status: 'live',
+    notes: 'Free listing. Keep phone, website and hours matching Google.',
   },
   {
     tier: 'Tier 1',
     platform: 'LinkedIn Company Page',
-    targetUrl: 'https://www.assetliftlending.com/lending/new-jersey/fix-and-flip-loans',
-    anchorTheme: 'New Jersey hard money lender',
-    status: 'pending',
-    notes: 'Use company overview plus application link.',
+    targetUrl: HOMEPAGE_URL,
+    anchorTheme: BRAND_ANCHOR,
+    status: 'todo',
+    notes: 'No public company page found on 2026-12-27.',
   },
   {
     tier: 'Tier 2',
-    platform: 'BBB Profile',
-    targetUrl: 'https://www.assetliftlending.com/lending/new-york/dscr-loans',
-    anchorTheme: 'New York DSCR loans',
-    status: 'pending',
-    notes: 'Strong trust signal for financial services.',
+    platform: 'Crunchbase Profile',
+    targetUrl: HOMEPAGE_URL,
+    anchorTheme: BRAND_ANCHOR,
+    status: 'todo',
+    notes: 'No public company profile found on 2026-12-27.',
+  },
+  {
+    tier: 'Tier 2',
+    platform: 'Private Lender Link Profile',
+    targetUrl: HOMEPAGE_URL,
+    anchorTheme: BRAND_ANCHOR,
+    status: 'todo',
+    notes: 'No public lender profile found on 2026-12-27.',
   },
   {
     tier: 'Tier 3',
-    platform: 'BiggerPockets Profile or Mention',
-    targetUrl: 'https://www.assetliftlending.com/lending/new-jersey/dscr-loans',
-    anchorTheme: 'New Jersey DSCR loans',
-    status: 'pending',
-    notes: 'Investor-relevant platform. Requires real account activity and value-first participation.',
+    platform: 'BiggerPockets Profile',
+    targetUrl: HOMEPAGE_URL,
+    anchorTheme: BRAND_ANCHOR,
+    status: 'todo',
+    notes: 'No public profile found on 2026-12-27. Needs real, value-first participation.',
   },
   {
-    tier: 'Tier 4',
-    platform: 'Guest Post Outreach',
-    targetUrl: 'https://www.assetliftlending.com/blog/how-experienced-flippers-package-deals-for-fast-approval',
-    anchorTheme: 'experienced fix and flip lender',
-    status: 'pending',
-    notes: 'Needs manual outreach to real estate or lending publishers.',
+    tier: 'Tier 1',
+    platform: 'Investor Groups, Podcasts and Press',
+    targetUrl: HOMEPAGE_URL,
+    anchorTheme: BRAND_ANCHOR,
+    status: 'in-progress',
+    notes: 'Personal one-to-one pitches, reviewed and sent by the owner.',
   },
 ];
 
-const ANCHOR_ROTATION = [
-  'AssetLift Lending',
-  'New York hard money lender',
-  'New Jersey hard money lender',
-  'NY fix and flip loans',
-  'NJ fix and flip loans',
-  'NY DSCR loans',
-  'NJ DSCR loans',
-  'private lender for experienced investors',
-];
+// Brand name and homepage only. Rotating keyword-rich anchors across listings is a link-spam pattern.
+const ANCHOR_ROTATION = [BRAND_ANCHOR];
 
-const TARGET_PAGE_ROTATION = [
-  'https://www.assetliftlending.com/lending/new-york/fix-and-flip-loans',
-  'https://www.assetliftlending.com/lending/new-york/dscr-loans',
-  'https://www.assetliftlending.com/lending/new-york/queens',
-  'https://www.assetliftlending.com/lending/new-york/brooklyn',
-  'https://www.assetliftlending.com/lending/new-york/nassau-county',
-  'https://www.assetliftlending.com/lending/new-york/westchester-county',
-  'https://www.assetliftlending.com/lending/new-jersey/fix-and-flip-loans',
-  'https://www.assetliftlending.com/lending/new-jersey/dscr-loans',
-  'https://www.assetliftlending.com/lending/new-jersey/newark',
-  'https://www.assetliftlending.com/lending/new-jersey/jersey-city',
-  'https://www.assetliftlending.com/lending/new-jersey/bergen-county',
-  'https://www.assetliftlending.com/lending/new-jersey/hudson-county',
-  'https://www.assetliftlending.com/blog/how-experienced-flippers-package-deals-for-fast-approval',
-  'https://www.assetliftlending.com/blog/dscr-loan-file-checklist-portfolio-investors',
-  'https://www.assetliftlending.com/markets',
-];
+const TARGET_PAGE_ROTATION = [HOMEPAGE_URL];
 
 function getRotationSeed(date: string) {
   const digits = date.replace(/\D/g, '');
@@ -131,14 +115,16 @@ function buildOutreachBatch(generatedAt: string) {
   const anchorRotationIndex = seed % ANCHOR_ROTATION.length;
   const pageRotationIndex = seed % TARGET_PAGE_ROTATION.length;
 
-  const items: BacklinkOutreachItem[] = BACKLINK_ITEMS.slice(0, 4).map((item, index) => ({
+  const items: BacklinkOutreachItem[] = BACKLINK_ITEMS.filter((item) => item.status !== 'live')
+    .slice(0, 4)
+    .map((item, index) => ({
     platform: item.platform,
     targetUrl: TARGET_PAGE_ROTATION[(pageRotationIndex + index) % TARGET_PAGE_ROTATION.length],
     anchorTheme: ANCHOR_ROTATION[(anchorRotationIndex + index) % ANCHOR_ROTATION.length],
     action:
-      item.platform === 'Guest Post Outreach'
-        ? 'Pitch one publisher and offer a topic tied to the selected landing page.'
-        : 'Publish or update the profile/listing using the selected target page and anchor theme.',
+      item.status === 'in-progress'
+        ? 'Send the drafted pitches and follow up on earlier ones.'
+        : 'Finish the listing with the brand name and homepage link.',
     notes: item.notes,
   }));
 
