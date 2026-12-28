@@ -2,6 +2,30 @@
 
 Newest entry first. One dated entry per run.
 
+## 2026-12-28: week 02 PARTIAL
+
+**Done**
+- Two new blog posts in `lib/data/blog-posts.ts`, slugs appended to `INDEXABLE_BLOG_SLUGS`: `how-100-percent-rehab-financing-works-fix-and-flip` (one worked example, math checked, rehab draws, fix and flip calculator, /apply, four state hubs) and `can-first-time-flipper-get-fix-and-flip-loan` (loan-focused; links to the existing `first-time-fix-and-flip-guide` and `first-time-flipper-checklist` rather than repeating them).
+- Additive FAQs only on Brooklyn (2), Camden (2) and Paterson (2) in `lib/data/cities.ts`: a hypothetical worked fix and flip deal each, plus loan-range, credit-minimum and owner-occupied answers. No existing field changed. Paterson already had sourced `marketEvidence`; Brooklyn and Camden still have none.
+- Fix and flip calculator extra: `FlipGuide.tsx` already has formulas, a loan-sizing example, a full worked example and mistakes, and `page.tsx` has the visible FAQ with FAQPage JSON-LD. No change needed.
+- Outbox: `seo/outbox/week-02/` gbp-1..3 and fb-1..3 (drafts, nothing posted).
+
+**Not done (PARTIAL)**
+- `marketEvidence` and local market numbers for Brooklyn and Camden. Every public data host was blocked by this session's proxy (census.gov, api.census.gov, data.census.gov, huduser.gov, bls.gov, fred, fhfa.gov, nj.gov, nyc.gov, camdencounty.com, zillow, redfin). No number was added. To finish, allow those hosts and re-run.
+- No Search Console export in the repo, so all three pages are treated as ranking (additive only).
+
+**Sources used:** program figures from `lib/data/program-terms.ts` and `key-facts.ts` only. Worked-example prices are hypothetical and labeled; 8.25% is the program starting rate and 1.35 points the published starting origination, not quotes.
+
+**[CONFIRM]**
+- Whether first-time flippers can reach the top of the standard program (90% purchase / 92.5% cost). The post says "if approved at the top" and that leverage depends on experience.
+- Still open from week 1: closing costs or points on the 100% tier; guaranty requirements for entity borrowers.
+
+**Waiting on owner:** allow census.gov, huduser.gov, bls.gov, nyc.gov and nj.gov for sourcing; Search Console export (week 5 picks).
+
+**Checks:** `npx tsc --noEmit` clean; `npm run build` passes; diff grep clean for direct lender, broker, $15M, gap fund, [CONFIRM, excluded states.
+
+**Next (week 3):** posts on asset-based lending and investment property loans Austin; Elizabeth, Bergen County, Hudson County pages.
+
 ## 2026-12-25: Tennessee state page reopened (owner request)
 - `/lending/tennessee` was set to noindex on Jul 21, 2026 (commit 6be03531, sitemap refocus on NY, NJ, CT, GA, TX), not for a licensing reason. Search Console: 287 impressions at position 67.4 in August, then none from September on.
 - Added a sourced Tennessee hub section and 8 FAQs, removed noindex, and put the page in the sitemap. Existing title, H1, meta and copy unchanged.
