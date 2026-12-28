@@ -1,0 +1,7 @@
+Brooklyn, Camden, and Paterson investors: we added worked fix and flip examples to each city page, with hypothetical numbers that show how a loan is sized against purchase price, rehab budget, and after-repair value.
+
+Brooklyn: https://www.assetliftlending.com/lending/new-york/brooklyn
+Camden: https://www.assetliftlending.com/lending/new-jersey/camden
+Paterson: https://www.assetliftlending.com/lending/new-jersey/paterson
+
+AssetLift Lending, a private lender for real estate investors in 40 states. Subject to underwriting.

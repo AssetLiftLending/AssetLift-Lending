@@ -239,6 +239,8 @@ export const INDEXABLE_BLOG_SLUGS = new Set([
   // 90-day SEO program (seo/plan.md): new posts are added here so they can be indexed.
   'how-to-back-into-purchase-price-from-rent-dscr',
   'who-qualifies-100-percent-financing-fix-and-flip',
+  'how-100-percent-rehab-financing-works-fix-and-flip',
+  'can-first-time-flipper-get-fix-and-flip-loan',
 ]);
 
 export const INDEXABLE_COMPARISON_SLUGS = new Set([
