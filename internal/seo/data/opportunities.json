@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-31T12:52:58.894Z",
+  "generatedAt": "2027-01-01T12:53:23.596Z",
   "connected": true,
   "dateRange": {
-    "startDate": "2026-11-30",
-    "endDate": "2026-12-28"
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-29"
   },
   "summary": {
     "clicks": 21,
-    "impressions": 10377,
+    "impressions": 10451,
     "ctr": 0.002,
-    "position": 37.1
+    "position": 37.6
   },
   "strikingDistanceQueries": [
     {
       "query": "hard money loans long branch",
-      "impressions": 134,
+      "impressions": 130,
       "clicks": 0,
       "ctr": 0,
-      "position": 19.2,
+      "position": 19.4,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "query": "fix and flip loans jersey city",
-      "impressions": 110,
+      "impressions": 111,
       "clicks": 0,
       "ctr": 0,
-      "position": 14.6,
+      "position": 14.8,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "query": "hard money lenders paterson",
-      "impressions": 84,
+      "impressions": 82,
       "clicks": 0,
       "ctr": 0,
       "position": 15.3,
@@ -38,10 +38,10 @@
     },
     {
       "query": "hard money lenders nassau county",
-      "impressions": 75,
+      "impressions": 68,
       "clicks": 0,
       "ctr": 0,
-      "position": 17.6,
+      "position": 18,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
@@ -49,7 +49,15 @@
       "impressions": 59,
       "clicks": 0,
       "ctr": 0,
-      "position": 6.9,
+      "position": 7.2,
+      "recommendation": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
+    },
+    {
+      "query": "hard money lenders babylon",
+      "impressions": 58,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.1,
       "recommendation": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
     },
     {
@@ -57,20 +65,12 @@
       "impressions": 58,
       "clicks": 0,
       "ctr": 0,
-      "position": 15.2,
+      "position": 15.4,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
-      "query": "hard money lenders babylon",
-      "impressions": 55,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 6.1,
-      "recommendation": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
-    },
-    {
       "query": "hard money lenders hempstead",
-      "impressions": 53,
+      "impressions": 55,
       "clicks": 0,
       "ctr": 0,
       "position": 7.8,
@@ -78,18 +78,18 @@
     },
     {
       "query": "hard money jersey city",
-      "impressions": 50,
+      "impressions": 48,
       "clicks": 0,
       "ctr": 0,
-      "position": 16,
+      "position": 16.5,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "query": "hard money lender islip",
-      "impressions": 46,
+      "impressions": 47,
       "clicks": 0,
       "ctr": 0,
-      "position": 12.4,
+      "position": 11.9,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
@@ -97,24 +97,16 @@
       "impressions": 43,
       "clicks": 0,
       "ctr": 0,
-      "position": 14.9,
+      "position": 15.3,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "query": "hard money newark",
-      "impressions": 42,
+      "impressions": 41,
       "clicks": 0,
       "ctr": 0,
-      "position": 8,
+      "position": 8.1,
       "recommendation": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
-    },
-    {
-      "query": "yonkers apartment loans",
-      "impressions": 40,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 20,
-      "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "query": "how to calculate dscr for rental property",
@@ -125,24 +117,24 @@
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
+      "query": "san antonio apartment loans",
+      "impressions": 37,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.1,
+      "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
+    },
+    {
       "query": "hard money lender yonkers",
       "impressions": 36,
       "clicks": 0,
       "ctr": 0,
-      "position": 9.2,
+      "position": 9.3,
       "recommendation": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
     },
     {
-      "query": "san antonio apartment loans",
-      "impressions": 36,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 12.9,
-      "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
-    },
-    {
       "query": "hard money lender hoboken",
-      "impressions": 34,
+      "impressions": 32,
       "clicks": 0,
       "ctr": 0,
       "position": 19.6,
@@ -150,18 +142,18 @@
     },
     {
       "query": "fix and flip loans paterson",
-      "impressions": 32,
+      "impressions": 30,
       "clicks": 0,
       "ctr": 0,
-      "position": 11.5,
+      "position": 10.5,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
       "query": "calculate dscr ratio for rental property",
-      "impressions": 25,
+      "impressions": 23,
       "clicks": 0,
       "ctr": 0,
-      "position": 18.2,
+      "position": 18.6,
       "recommendation": "On page 2-3. Expand or create focused content targeting this exact query, then link to it from related loan and city pages to break into page 1."
     },
     {
@@ -171,44 +163,52 @@
       "ctr": 0,
       "position": 6.7,
       "recommendation": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
+    },
+    {
+      "query": "hard money loans smithtown",
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.4,
+      "recommendation": "On page 1 but not at the top. Strengthen the ranking page with more depth and add internal links pointing to it to climb the last few spots."
     }
   ],
   "weakCtrPages": [
     {
       "page": "/lending/new-york/new-rochelle",
-      "impressions": 128,
+      "impressions": 129,
       "clicks": 0,
       "ctr": 0,
-      "position": 13.8,
+      "position": 13.9,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
       "page": "/lending/new-jersey/paterson",
-      "impressions": 123,
+      "impressions": 128,
       "clicks": 0,
       "ctr": 0,
-      "position": 14.5,
+      "position": 14.6,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
       "page": "/lending/new-york/babylon",
-      "impressions": 60,
+      "impressions": 63,
       "clicks": 0,
       "ctr": 0,
-      "position": 5.8,
+      "position": 5.7,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
       "page": "/compare/hard-money-loans-vs-conventional-mortgages",
-      "impressions": 51,
+      "impressions": 52,
       "clicks": 0,
       "ctr": 0,
-      "position": 14.8,
+      "position": 15.1,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
       "page": "/lending/georgia/columbus-ga",
-      "impressions": 51,
+      "impressions": 52,
       "clicks": 0,
       "ctr": 0,
       "position": 17.7,
@@ -216,10 +216,10 @@
     },
     {
       "page": "/lending/new-york/hempstead",
-      "impressions": 50,
+      "impressions": 52,
       "clicks": 0,
       "ctr": 0,
-      "position": 6.8,
+      "position": 6.9,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
@@ -231,27 +231,27 @@
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
-      "page": "/lending/new-jersey/hoboken",
+      "page": "/lending/new-york/islip",
+      "impressions": 33,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.9,
+      "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
+    },
+    {
+      "page": "/lending/new-york/smithtown",
       "impressions": 31,
       "clicks": 0,
       "ctr": 0,
-      "position": 11.5,
+      "position": 6,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
-      "page": "/lending/new-york/islip",
+      "page": "/lending/new-jersey/hoboken",
       "impressions": 30,
       "clicks": 0,
       "ctr": 0,
-      "position": 3.8,
-      "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
-    },
-    {
-      "page": "/blog/ground-up-construction-loan-requirements",
-      "impressions": 29,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 18.5,
+      "position": 11.6,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
@@ -263,11 +263,11 @@
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
-      "page": "/lending/new-york/smithtown",
-      "impressions": 29,
+      "page": "/blog/ground-up-construction-loan-requirements",
+      "impressions": 27,
       "clicks": 0,
       "ctr": 0,
-      "position": 6,
+      "position": 18.3,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
@@ -280,15 +280,15 @@
     },
     {
       "page": "/compare/assetlift-alternatives-rcn-capital",
-      "impressions": 23,
+      "impressions": 25,
       "clicks": 0,
       "ctr": 0,
-      "position": 9.5,
+      "position": 9.4,
       "recommendation": "High impressions but low click-through. Rewrite the title tag and meta description to be more specific and compelling to capture clicks you already earn."
     },
     {
       "page": "/lending/new-jersey/north-bergen",
-      "impressions": 23,
+      "impressions": 25,
       "clicks": 0,
       "ctr": 0,
       "position": 12.1,
@@ -298,105 +298,99 @@
   "topQueries": [
     {
       "query": "fix and flip loan requirements",
-      "impressions": 268,
+      "impressions": 253,
       "clicks": 0,
-      "position": 53.8
+      "position": 53.3
     },
     {
       "query": "dscr loan calculator",
-      "impressions": 151,
+      "impressions": 139,
       "clicks": 2,
-      "position": 41
+      "position": 41.8
     },
     {
       "query": "fix and flip loans newark",
-      "impressions": 138,
+      "impressions": 136,
       "clicks": 0,
-      "position": 22.1
+      "position": 22.3
     },
     {
       "query": "hard money loans long branch",
-      "impressions": 134,
+      "impressions": 130,
       "clicks": 0,
-      "position": 19.2
-    },
-    {
-      "query": "fix and flip loans connecticut",
-      "impressions": 110,
-      "clicks": 0,
-      "position": 30.2
+      "position": 19.4
     },
     {
       "query": "fix and flip loans jersey city",
-      "impressions": 110,
+      "impressions": 111,
       "clicks": 0,
-      "position": 14.6
+      "position": 14.8
     },
     {
       "query": "new jersey apartment loan",
-      "impressions": 108,
+      "impressions": 110,
       "clicks": 0,
-      "position": 64.4
+      "position": 63.8
     },
     {
-      "query": "bridge loans for real estate investors",
-      "impressions": 91,
+      "query": "fix and flip loans connecticut",
+      "impressions": 104,
       "clicks": 0,
-      "position": 51.2
+      "position": 29.9
     },
     {
-      "query": "hard money lenders nj",
-      "impressions": 87,
+      "query": "commercial real estate bridge lenders",
+      "impressions": 90,
       "clicks": 0,
-      "position": 55.4
-    },
-    {
-      "query": "hard money lenders paterson",
-      "impressions": 84,
-      "clicks": 0,
-      "position": 15.3
+      "position": 81.5
     },
     {
       "query": "fix and flip loan calculator",
-      "impressions": 82,
+      "impressions": 83,
       "clicks": 0,
       "position": 23.2
     },
     {
-      "query": "commercial real estate bridge lenders",
+      "query": "hard money lenders paterson",
+      "impressions": 82,
+      "clicks": 0,
+      "position": 15.3
+    },
+    {
+      "query": "hard money lenders nj",
+      "impressions": 81,
+      "clicks": 0,
+      "position": 54.4
+    },
+    {
+      "query": "bridge loans for real estate investors",
       "impressions": 80,
       "clicks": 0,
-      "position": 81.4
+      "position": 52.7
     },
     {
       "query": "fix and flip loan new york",
-      "impressions": 78,
+      "impressions": 76,
       "clicks": 0,
-      "position": 55.8
+      "position": 55.9
     },
     {
       "query": "hard money lenders brooklyn ny",
-      "impressions": 78,
+      "impressions": 76,
       "clicks": 0,
-      "position": 46
+      "position": 45.9
     },
     {
       "query": "asset based lending real estate",
-      "impressions": 75,
+      "impressions": 74,
       "clicks": 0,
-      "position": 68
-    },
-    {
-      "query": "hard money lenders nassau county",
-      "impressions": 75,
-      "clicks": 0,
-      "position": 17.6
+      "position": 68.1
     },
     {
       "query": "bergen county apartment loans",
       "impressions": 72,
       "clicks": 0,
-      "position": 51.6
+      "position": 51.7
     },
     {
       "query": "fix and flip financing",
@@ -405,152 +399,146 @@
       "position": 55.3
     },
     {
-      "query": "dscr loans new york",
-      "impressions": 70,
+      "query": "hard money lenders nassau county",
+      "impressions": 68,
       "clicks": 0,
-      "position": 54.4
+      "position": 18
+    },
+    {
+      "query": "dscr loans new york",
+      "impressions": 67,
+      "clicks": 0,
+      "position": 54.6
     },
     {
       "query": "new jersey hard money lenders",
-      "impressions": 65,
+      "impressions": 67,
       "clicks": 0,
-      "position": 49.4
+      "position": 49.3
     },
     {
       "query": "fix and flip loan connecticut",
       "impressions": 61,
       "clicks": 0,
-      "position": 30.7
+      "position": 31.2
     },
     {
       "query": "hard money lender new rochelle",
       "impressions": 59,
       "clicks": 0,
-      "position": 6.9
+      "position": 7.2
     },
     {
       "query": "brooklyn conventional loans",
       "impressions": 58,
       "clicks": 0,
-      "position": 54.7
+      "position": 55.7
     },
     {
-      "query": "fix and flip calculator",
+      "query": "hard money lenders babylon",
       "impressions": 58,
       "clicks": 0,
-      "position": 29.2
+      "position": 6.1
     },
     {
       "query": "hard money lenders lakewood",
       "impressions": 58,
       "clicks": 0,
-      "position": 15.2
-    },
-    {
-      "query": "hard money lenders babylon",
-      "impressions": 55,
-      "clicks": 0,
-      "position": 6.1
-    },
-    {
-      "query": "hard money loans hoboken",
-      "impressions": 54,
-      "clicks": 0,
-      "position": 25
-    },
-    {
-      "query": "fix and flip loans new york",
-      "impressions": 53,
-      "clicks": 0,
-      "position": 51.9
+      "position": 15.4
     },
     {
       "query": "hard money lenders hempstead",
-      "impressions": 53,
+      "impressions": 55,
       "clicks": 0,
       "position": 7.8
     },
     {
       "query": "richmond county conventional loans",
-      "impressions": 52,
+      "impressions": 54,
       "clicks": 0,
       "position": 66.6
     },
     {
       "query": "essex county apartment loans",
-      "impressions": 50,
+      "impressions": 52,
       "clicks": 0,
-      "position": 45.9
+      "position": 46.4
     },
     {
-      "query": "hard money jersey city",
+      "query": "fix and flip loans new york",
+      "impressions": 51,
+      "clicks": 0,
+      "position": 52.3
+    },
+    {
+      "query": "fix and flip calculator",
       "impressions": 50,
       "clicks": 0,
-      "position": 16
+      "position": 29.5
+    },
+    {
+      "query": "hard money loans hoboken",
+      "impressions": 50,
+      "clicks": 0,
+      "position": 25.5
     },
     {
       "query": "dscr rental loans new jersey",
-      "impressions": 47,
+      "impressions": 48,
       "clicks": 0,
-      "position": 33.5
+      "position": 33.3
     },
     {
-      "query": "fix and flip loans new jersey",
-      "impressions": 47,
+      "query": "hard money jersey city",
+      "impressions": 48,
       "clicks": 0,
-      "position": 41.1
-    },
-    {
-      "query": "new rochelle apartment loans",
-      "impressions": 47,
-      "clicks": 0,
-      "position": 34.9
+      "position": 16.5
     },
     {
       "query": "hard money lender islip",
-      "impressions": 46,
+      "impressions": 47,
       "clicks": 0,
-      "position": 12.4
+      "position": 11.9
     },
     {
       "query": "jersey city apartment loans",
-      "impressions": 46,
+      "impressions": 47,
       "clicks": 0,
-      "position": 34.3
-    },
-    {
-      "query": "nassau county mortgage refinance",
-      "impressions": 45,
-      "clicks": 0,
-      "position": 42.1
-    },
-    {
-      "query": "connecticut dscr rental loans",
-      "impressions": 44,
-      "clicks": 0,
-      "position": 27.2
+      "position": 35.6
     },
     {
       "query": "cd secured loan greater houston",
-      "impressions": 43,
+      "impressions": 46,
       "clicks": 0,
-      "position": 77.3
+      "position": 78
     },
     {
-      "query": "fix and flip lender new york",
-      "impressions": 43,
+      "query": "new rochelle apartment loans",
+      "impressions": 46,
       "clicks": 0,
-      "position": 48.5
+      "position": 32.9
+    },
+    {
+      "query": "connecticut dscr rental loans",
+      "impressions": 45,
+      "clicks": 0,
+      "position": 26.8
+    },
+    {
+      "query": "fix and flip loans new jersey",
+      "impressions": 44,
+      "clicks": 0,
+      "position": 42.3
     },
     {
       "query": "hudson county apartment loans",
-      "impressions": 43,
+      "impressions": 44,
       "clicks": 0,
-      "position": 31.6
+      "position": 32.3
     },
     {
       "query": "manhattan ny asset-backed lending",
-      "impressions": 43,
+      "impressions": 44,
       "clicks": 0,
       "position": 69.5
     },
@@ -558,37 +546,43 @@
       "query": "newark apartment loans",
       "impressions": 43,
       "clicks": 0,
-      "position": 14.9
-    },
-    {
-      "query": "hard money newark",
-      "impressions": 42,
-      "clicks": 0,
-      "position": 8
-    },
-    {
-      "query": "dscr refinance calculator",
-      "impressions": 41,
-      "clicks": 0,
-      "position": 28.2
-    },
-    {
-      "query": "fix and flip lenders new york",
-      "impressions": 40,
-      "clicks": 0,
-      "position": 47.7
+      "position": 15.3
     },
     {
       "query": "mortgages in nassau county",
-      "impressions": 40,
+      "impressions": 42,
       "clicks": 0,
-      "position": 61.5
+      "position": 61.6
     },
     {
-      "query": "yonkers apartment loans",
+      "query": "nassau county mortgage refinance",
+      "impressions": 42,
+      "clicks": 0,
+      "position": 42.7
+    },
+    {
+      "query": "fix and flip lender new york",
+      "impressions": 41,
+      "clicks": 0,
+      "position": 48.3
+    },
+    {
+      "query": "hard money newark",
+      "impressions": 41,
+      "clicks": 0,
+      "position": 8.1
+    },
+    {
+      "query": "dscr refinance calculator",
       "impressions": 40,
       "clicks": 0,
-      "position": 20
+      "position": 28.4
+    },
+    {
+      "query": "fix and flip lenders new york",
+      "impressions": 38,
+      "clicks": 0,
+      "position": 47.8
     },
     {
       "query": "how to calculate dscr for rental property",
@@ -597,52 +591,58 @@
       "position": 11.9
     },
     {
+      "query": "bronx apartment loans",
+      "impressions": 37,
+      "clicks": 0,
+      "position": 69.2
+    },
+    {
       "query": "newark commercial mortgage",
       "impressions": 37,
       "clicks": 0,
-      "position": 39
+      "position": 39.2
     },
     {
-      "query": "bronx apartment loans",
-      "impressions": 36,
+      "query": "san antonio apartment loans",
+      "impressions": 37,
       "clicks": 0,
-      "position": 69.2
+      "position": 13.1
     },
     {
       "query": "hard money lender yonkers",
       "impressions": 36,
       "clicks": 0,
-      "position": 9.2
+      "position": 9.3
     },
     {
-      "query": "nassau mortgage refinance",
-      "impressions": 36,
+      "query": "connecticut apartment loan",
+      "impressions": 35,
       "clicks": 0,
-      "position": 46.1
-    },
-    {
-      "query": "nassau mortgage refinancing",
-      "impressions": 36,
-      "clicks": 0,
-      "position": 41
-    },
-    {
-      "query": "san antonio apartment loans",
-      "impressions": 36,
-      "clicks": 0,
-      "position": 12.9
-    },
-    {
-      "query": "hard money lender hoboken",
-      "impressions": 34,
-      "clicks": 0,
-      "position": 19.6
+      "position": 71.1
     },
     {
       "query": "newark multifamily loan",
+      "impressions": 35,
+      "clicks": 0,
+      "position": 22.2
+    },
+    {
+      "query": "how can i afford a $1.1 million house in nassau county",
       "impressions": 34,
       "clicks": 0,
-      "position": 20.6
+      "position": 54.7
+    },
+    {
+      "query": "nassau mortgage refinance",
+      "impressions": 34,
+      "clicks": 0,
+      "position": 46.2
+    },
+    {
+      "query": "nassau mortgage refinancing",
+      "impressions": 34,
+      "clicks": 0,
+      "position": 41.3
     },
     {
       "query": "calculate dscr for rental property",
@@ -651,46 +651,34 @@
       "position": 22
     },
     {
-      "query": "connecticut apartment loan",
-      "impressions": 33,
-      "clicks": 0,
-      "position": 71.2
-    },
-    {
       "query": "houston apartment loans",
       "impressions": 33,
       "clicks": 0,
-      "position": 33.3
-    },
-    {
-      "query": "fix and flip loans paterson",
-      "impressions": 32,
-      "clicks": 0,
-      "position": 11.5
+      "position": 33.8
     },
     {
       "query": "fort worth apartment loans",
       "impressions": 32,
       "clicks": 0,
-      "position": 21.7
+      "position": 22.1
     },
     {
-      "query": "how can i afford a $1.1 million house in nassau county",
+      "query": "hard money lender hoboken",
       "impressions": 32,
       "clicks": 0,
-      "position": 55.3
+      "position": 19.6
+    },
+    {
+      "query": "how can i afford a $1 million house in nassau county",
+      "impressions": 32,
+      "clicks": 0,
+      "position": 51.1
     },
     {
       "query": "jersey city multifamily loan",
       "impressions": 32,
       "clicks": 0,
-      "position": 34.4
-    },
-    {
-      "query": "nassau county mortgage refinancing",
-      "impressions": 32,
-      "clicks": 0,
-      "position": 39.3
+      "position": 35.5
     },
     {
       "query": "new york hard money lenders",
@@ -699,28 +687,34 @@
       "position": 43.2
     },
     {
+      "query": "bridge lender",
+      "impressions": 31,
+      "clicks": 0,
+      "position": 65.4
+    },
+    {
       "query": "fix and flip lenders nj",
       "impressions": 31,
       "clicks": 0,
       "position": 60.4
     },
     {
-      "query": "how can i afford a $1 million house in nassau county",
-      "impressions": 31,
-      "clicks": 0,
-      "position": 50.6
-    },
-    {
       "query": "austin luxury asset loan",
       "impressions": 30,
       "clicks": 0,
-      "position": 58.2
+      "position": 59
     },
     {
       "query": "brooklyn apartment loans",
       "impressions": 30,
       "clicks": 0,
-      "position": 43.8
+      "position": 44.3
+    },
+    {
+      "query": "construction loan calculator",
+      "impressions": 30,
+      "clicks": 0,
+      "position": 55.2
     },
     {
       "query": "fix and flip loan new jersey",
@@ -729,34 +723,64 @@
       "position": 58.5
     },
     {
-      "query": "bridge lender",
-      "impressions": 28,
+      "query": "fix and flip loans paterson",
+      "impressions": 30,
       "clicks": 0,
-      "position": 63.4
+      "position": 10.5
     },
     {
-      "query": "dscr loan rates calculator",
+      "query": "middlesex county apartment loans",
+      "impressions": 30,
+      "clicks": 0,
+      "position": 63.3
+    },
+    {
+      "query": "nassau county mortgage refinancing",
+      "impressions": 30,
+      "clicks": 0,
+      "position": 39.6
+    },
+    {
+      "query": "bridge loan calculator",
+      "impressions": 29,
+      "clicks": 0,
+      "position": 52
+    },
+    {
+      "query": "how can i afford a $1.2 million house in nassau county",
       "impressions": 28,
       "clicks": 0,
-      "position": 22.3
+      "position": 50.1
+    },
+    {
+      "query": "investment property loans savannah ga",
+      "impressions": 28,
+      "clicks": 0,
+      "position": 55.8
     },
     {
       "query": "nassau county reverse mortgage",
       "impressions": 28,
       "clicks": 0,
-      "position": 45.4
+      "position": 46.3
     },
     {
-      "query": "asset based lending cherry hill nj",
-      "impressions": 27,
-      "clicks": 1,
-      "position": 44.5
-    },
-    {
-      "query": "dscr loan new jersey",
+      "query": "asset based solutions",
       "impressions": 27,
       "clicks": 0,
-      "position": 47.1
+      "position": 70.5
+    },
+    {
+      "query": "dscr loan rates calculator",
+      "impressions": 27,
+      "clicks": 0,
+      "position": 22.5
+    },
+    {
+      "query": "georgia apartment loan",
+      "impressions": 27,
+      "clicks": 0,
+      "position": 64.5
     },
     {
       "query": "hard money loans savannah",
@@ -765,34 +789,40 @@
       "position": 26.4
     },
     {
-      "query": "investment property loans savannah ga",
-      "impressions": 27,
-      "clicks": 0,
-      "position": 56.6
+      "query": "asset based lending cherry hill nj",
+      "impressions": 26,
+      "clicks": 1,
+      "position": 46
     },
     {
-      "query": "middlesex county apartment loans",
-      "impressions": 27,
-      "clicks": 0,
-      "position": 63.9
-    },
-    {
-      "query": "yonkers commercial mortgage",
-      "impressions": 27,
-      "clicks": 0,
-      "position": 53.4
-    },
-    {
-      "query": "asset based solutions",
+      "query": "asset-based lending for real estate",
       "impressions": 26,
       "clicks": 0,
-      "position": 70.3
+      "position": 68.2
     },
     {
-      "query": "dscr calculator",
+      "query": "dscr loan new jersey",
       "impressions": 26,
       "clicks": 0,
-      "position": 30.3
+      "position": 47.2
+    },
+    {
+      "query": "fha lenderbrooklyn",
+      "impressions": 26,
+      "clicks": 0,
+      "position": 75
+    },
+    {
+      "query": "fix and flip loans bergen new jersey",
+      "impressions": 26,
+      "clicks": 0,
+      "position": 25.2
+    },
+    {
+      "query": "hard money lenders new jersey",
+      "impressions": 26,
+      "clicks": 0,
+      "position": 36.3
     },
     {
       "query": "jersey loan portfolio sales",
@@ -807,58 +837,16 @@
       "position": 65.7
     },
     {
-      "query": "asset-based lending for real estate",
-      "impressions": 25,
-      "clicks": 0,
-      "position": 67
-    },
-    {
-      "query": "calculate dscr ratio for rental property",
-      "impressions": 25,
-      "clicks": 0,
-      "position": 18.2
-    },
-    {
-      "query": "fha lenderbrooklyn",
-      "impressions": 25,
-      "clicks": 0,
-      "position": 74.8
-    },
-    {
-      "query": "georgia apartment loan",
-      "impressions": 25,
-      "clicks": 0,
-      "position": 64.6
-    },
-    {
-      "query": "how can i afford a $1.2 million house in nassau county",
-      "impressions": 25,
-      "clicks": 0,
-      "position": 51.2
-    },
-    {
-      "query": "fix and flip loans bergen new jersey",
-      "impressions": 24,
-      "clicks": 0,
-      "position": 26.3
-    },
-    {
-      "query": "hard money loans new jersey",
-      "impressions": 24,
-      "clicks": 0,
-      "position": 53.3
-    },
-    {
       "query": "portfolio lenders ny",
-      "impressions": 24,
+      "impressions": 25,
       "clicks": 0,
-      "position": 82.3
+      "position": 82.2
     },
     {
       "query": "san antonio multifamily loan",
       "impressions": 24,
       "clicks": 0,
-      "position": 28.6
+      "position": 29.2
     },
     {
       "query": "asset lend",
@@ -867,10 +855,10 @@
       "position": 71.9
     },
     {
-      "query": "construction loan calculator",
+      "query": "calculate dscr ratio for rental property",
       "impressions": 23,
       "clicks": 0,
-      "position": 54.9
+      "position": 18.6
     },
     {
       "query": "fix and flip loans elizabeth",
@@ -879,16 +867,46 @@
       "position": 6.7
     },
     {
+      "query": "hamptons ny asset-backed lending",
+      "impressions": 23,
+      "clicks": 0,
+      "position": 62.7
+    },
+    {
       "query": "asset loan fort worth",
       "impressions": 22,
       "clicks": 0,
-      "position": 31.5
+      "position": 32.6
     },
     {
-      "query": "hamptons ny asset-backed lending",
+      "query": "dscr refinance",
       "impressions": 22,
       "clicks": 0,
-      "position": 62.3
+      "position": 52.7
+    },
+    {
+      "query": "hard money loans smithtown",
+      "impressions": 22,
+      "clicks": 0,
+      "position": 8.4
+    },
+    {
+      "query": "austin apartment loans",
+      "impressions": 21,
+      "clicks": 0,
+      "position": 63.4
+    },
+    {
+      "query": "austin multifamily loan",
+      "impressions": 21,
+      "clicks": 0,
+      "position": 67.3
+    },
+    {
+      "query": "dscr calculator rental property",
+      "impressions": 21,
+      "clicks": 0,
+      "position": 37.6
     },
     {
       "query": "dscr loan connecticut",
@@ -897,22 +915,28 @@
       "position": 49.5
     },
     {
-      "query": "hard money lenders new jersey",
+      "query": "hard money lender new jersey",
       "impressions": 21,
       "clicks": 0,
-      "position": 51.4
+      "position": 46.6
     },
     {
-      "query": "austin multifamily loan",
-      "impressions": 20,
+      "query": "jersey asset finance",
+      "impressions": 21,
       "clicks": 0,
-      "position": 68.2
+      "position": 64
     },
     {
-      "query": "bridge loan calculator",
-      "impressions": 20,
+      "query": "lakewood apartment loans",
+      "impressions": 21,
       "clicks": 0,
-      "position": 53.9
+      "position": 18.2
+    },
+    {
+      "query": "paterson apartment loans",
+      "impressions": 21,
+      "clicks": 0,
+      "position": 20
     },
     {
       "query": "dscr loan ct",
@@ -921,58 +945,28 @@
       "position": 52.8
     },
     {
-      "query": "dscr refinance",
+      "query": "hard money loans new jersey",
       "impressions": 20,
       "clicks": 0,
-      "position": 53
+      "position": 51.5
     },
     {
-      "query": "hard money lender new jersey",
+      "query": "paterson hard money loans",
       "impressions": 20,
       "clicks": 0,
-      "position": 46.6
+      "position": 14.8
     },
     {
-      "query": "hard money loans smithtown",
+      "query": "rcn capital alternative",
       "impressions": 20,
       "clicks": 0,
-      "position": 8.6
+      "position": 9.9
     },
     {
-      "query": "lakewood apartment loans",
+      "query": "san antonio asset-backed loans",
       "impressions": 20,
       "clicks": 0,
-      "position": 17.9
-    },
-    {
-      "query": "paterson apartment loans",
-      "impressions": 20,
-      "clicks": 0,
-      "position": 19.9
-    },
-    {
-      "query": "syracuse apartment loans",
-      "impressions": 20,
-      "clicks": 0,
-      "position": 38.5
-    },
-    {
-      "query": "yonkers hard money loans",
-      "impressions": 20,
-      "clicks": 0,
-      "position": 15.2
-    },
-    {
-      "query": "austin apartment loans",
-      "impressions": 19,
-      "clicks": 0,
-      "position": 65.4
-    },
-    {
-      "query": "dscr loans calculator",
-      "impressions": 19,
-      "clicks": 0,
-      "position": 18.4
+      "position": 47.1
     },
     {
       "query": "fix and flip loans columbus",
@@ -981,34 +975,28 @@
       "position": 19.5
     },
     {
+      "query": "investment property bridge loans",
+      "impressions": 19,
+      "clicks": 0,
+      "position": 68.6
+    },
+    {
+      "query": "luxury asset lending nyc",
+      "impressions": 19,
+      "clicks": 0,
+      "position": 55.8
+    },
+    {
       "query": "new construction loans elizabeth",
       "impressions": 19,
       "clicks": 0,
       "position": 12.5
     },
     {
-      "query": "paterson hard money loans",
+      "query": "plano apartment loans",
       "impressions": 19,
       "clicks": 0,
-      "position": 14.7
-    },
-    {
-      "query": "rcn capital alternative",
-      "impressions": 19,
-      "clicks": 0,
-      "position": 9.9
-    },
-    {
-      "query": "rental property dscr loan queens ny",
-      "impressions": 19,
-      "clicks": 0,
-      "position": 26.2
-    },
-    {
-      "query": "san antonio asset-backed loans",
-      "impressions": 19,
-      "clicks": 0,
-      "position": 46.5
+      "position": 45.5
     },
     {
       "query": "syracuse hard money",
@@ -1017,16 +1005,22 @@
       "position": 24.1
     },
     {
+      "query": "asset based lenders for real estate",
+      "impressions": 18,
+      "clicks": 0,
+      "position": 46.9
+    },
+    {
       "query": "back calculate price for dscr loan from rental income",
       "impressions": 18,
       "clicks": 0,
       "position": 33.3
     },
     {
-      "query": "dscr calculator rental property",
+      "query": "fix and flip loans middlesex new jersey",
       "impressions": 18,
       "clicks": 0,
-      "position": 35.8
+      "position": 28.6
     },
     {
       "query": "hard money loans patchogue",
@@ -1035,52 +1029,22 @@
       "position": 9.4
     },
     {
-      "query": "investment property bridge loans",
+      "query": "harris county property tax loans",
       "impressions": 18,
       "clicks": 0,
-      "position": 68.3
+      "position": 43.3
     },
     {
-      "query": "luxury asset lending nyc",
-      "impressions": 18,
-      "clicks": 0,
-      "position": 55.9
-    },
-    {
-      "query": "asset based lenders for real estate",
+      "query": "dscr loans calculator",
       "impressions": 17,
       "clicks": 0,
-      "position": 46.6
-    },
-    {
-      "query": "dscr rental loans new york",
-      "impressions": 17,
-      "clicks": 0,
-      "position": 28
-    },
-    {
-      "query": "fix and flip loans middlesex new jersey",
-      "impressions": 17,
-      "clicks": 0,
-      "position": 29.8
-    },
-    {
-      "query": "fix flip calculator",
-      "impressions": 17,
-      "clicks": 0,
-      "position": 32.1
+      "position": 18.3
     },
     {
       "query": "hard money lender long branch",
       "impressions": 17,
       "clicks": 0,
-      "position": 17.1
-    },
-    {
-      "query": "hard money lenders newark",
-      "impressions": 17,
-      "clicks": 0,
-      "position": 19.5
+      "position": 17.2
     },
     {
       "query": "hard money lenders nyc",
@@ -1089,22 +1053,28 @@
       "position": 50.3
     },
     {
-      "query": "harris county property tax loans",
+      "query": "hard money loan vs conventional mortgage",
       "impressions": 17,
       "clicks": 0,
-      "position": 43.2
+      "position": 18.1
     },
     {
-      "query": "jersey asset finance",
+      "query": "new jersey multifamily loan",
       "impressions": 17,
       "clicks": 0,
-      "position": 61.6
+      "position": 59.1
     },
     {
-      "query": "plano apartment loans",
+      "query": "texas luxury asset lending",
       "impressions": 17,
       "clicks": 0,
-      "position": 43.8
+      "position": 51.6
+    },
+    {
+      "query": "atlanta apartment loans",
+      "impressions": 16,
+      "clicks": 0,
+      "position": 37.9
     },
     {
       "query": "bridge loans for real estate",
@@ -1113,10 +1083,28 @@
       "position": 42.2
     },
     {
+      "query": "dallas apartment loans",
+      "impressions": 16,
+      "clicks": 0,
+      "position": 29
+    },
+    {
+      "query": "dscr rental loans new york",
+      "impressions": 16,
+      "clicks": 0,
+      "position": 28.2
+    },
+    {
       "query": "fix and flip loans union new jersey",
       "impressions": 16,
       "clicks": 0,
       "position": 55.9
+    },
+    {
+      "query": "fix flip calculator",
+      "impressions": 16,
+      "clicks": 0,
+      "position": 32
     },
     {
       "query": "hard money lender smithtown",
@@ -1125,34 +1113,34 @@
       "position": 10.5
     },
     {
-      "query": "nassau county debt consolidation reverse mortgage line of credit",
+      "query": "real estate investor loans atlanta",
       "impressions": 16,
       "clicks": 0,
-      "position": 79.8
+      "position": 61.9
     },
     {
-      "query": "new jersey multifamily loan",
+      "query": "syracuse apartment loans",
       "impressions": 16,
       "clicks": 0,
-      "position": 58.7
+      "position": 38.6
     },
     {
-      "query": "newark hard money lender",
-      "impressions": 16,
-      "clicks": 0,
-      "position": 47.2
-    },
-    {
-      "query": "texas luxury asset lending",
-      "impressions": 16,
-      "clicks": 0,
-      "position": 51.3
-    },
-    {
-      "query": "dallas apartment loans",
+      "query": "atlanta multifamily loan",
       "impressions": 15,
       "clicks": 0,
-      "position": 28.6
+      "position": 46.7
+    },
+    {
+      "query": "dallas multifamily loan",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 41.1
+    },
+    {
+      "query": "fix and flip lenders new jersey",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 66.8
     },
     {
       "query": "fix and flip loans long island",
@@ -1161,16 +1149,16 @@
       "position": 34.7
     },
     {
-      "query": "fix and flip loans monmouth new jersey",
+      "query": "fix and flip loans san antonio",
       "impressions": 15,
       "clicks": 0,
-      "position": 24.7
+      "position": 33.9
     },
     {
-      "query": "fix and flip loans new jersey city",
+      "query": "fort worth multifamily loan",
       "impressions": 15,
       "clicks": 0,
-      "position": 38.7
+      "position": 31.4
     },
     {
       "query": "ground up construction loan requirements",
@@ -1185,200 +1173,212 @@
       "position": 11.3
     },
     {
-      "query": "hard money loan vs conventional mortgage",
+      "query": "hard money lenders newark",
       "impressions": 15,
       "clicks": 0,
-      "position": 18
+      "position": 20.3
     },
     {
-      "query": "houston multifamily loan",
+      "query": "home equity lenders brooklyn ny",
       "impressions": 15,
       "clicks": 0,
-      "position": 49.9
+      "position": 77.2
+    },
+    {
+      "query": "nassau county debt consolidation reverse mortgage line of credit",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 80.1
+    },
+    {
+      "query": "san antonio investment property loans",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 33.1
     }
   ],
   "categories": [
     {
       "name": "Hard Money",
-      "queries": 159,
-      "impressions": 1881,
+      "queries": 156,
+      "impressions": 1847,
       "clicks": 0,
-      "position": 27.1,
+      "position": 26.9,
       "topQueries": [
         {
           "query": "hard money loans long branch",
-          "impressions": 134,
-          "position": 19.2
-        },
-        {
-          "query": "hard money lenders nj",
-          "impressions": 87,
-          "position": 55.4
+          "impressions": 130,
+          "position": 19.4
         },
         {
           "query": "hard money lenders paterson",
-          "impressions": 84,
+          "impressions": 82,
           "position": 15.3
         },
         {
+          "query": "hard money lenders nj",
+          "impressions": 81,
+          "position": 54.4
+        },
+        {
           "query": "hard money lenders brooklyn ny",
-          "impressions": 78,
-          "position": 46
+          "impressions": 76,
+          "position": 45.9
         },
         {
           "query": "hard money lenders nassau county",
-          "impressions": 75,
-          "position": 17.6
+          "impressions": 68,
+          "position": 18
         }
       ]
     },
     {
       "name": "Fix & Flip",
-      "queries": 144,
-      "impressions": 1831,
+      "queries": 139,
+      "impressions": 1773,
       "clicks": 0,
-      "position": 37.2,
+      "position": 37.1,
       "topQueries": [
         {
           "query": "fix and flip loan requirements",
-          "impressions": 268,
-          "position": 53.8
+          "impressions": 253,
+          "position": 53.3
         },
         {
           "query": "fix and flip loans newark",
-          "impressions": 138,
-          "position": 22.1
-        },
-        {
-          "query": "fix and flip loans connecticut",
-          "impressions": 110,
-          "position": 30.2
+          "impressions": 136,
+          "position": 22.3
         },
         {
           "query": "fix and flip loans jersey city",
-          "impressions": 110,
-          "position": 14.6
+          "impressions": 111,
+          "position": 14.8
+        },
+        {
+          "query": "fix and flip loans connecticut",
+          "impressions": 104,
+          "position": 29.9
         },
         {
           "query": "fix and flip loan calculator",
-          "impressions": 82,
+          "impressions": 83,
           "position": 23.2
         }
       ]
     },
     {
       "name": "Commercial / Multifamily",
-      "queries": 65,
-      "impressions": 1247,
+      "queries": 64,
+      "impressions": 1212,
       "clicks": 0,
-      "position": 41.8,
+      "position": 42.6,
       "topQueries": [
         {
           "query": "new jersey apartment loan",
-          "impressions": 108,
-          "position": 64.4
+          "impressions": 110,
+          "position": 63.8
         },
         {
           "query": "bergen county apartment loans",
           "impressions": 72,
-          "position": 51.6
+          "position": 51.7
         },
         {
           "query": "essex county apartment loans",
-          "impressions": 50,
-          "position": 45.9
-        },
-        {
-          "query": "new rochelle apartment loans",
-          "impressions": 47,
-          "position": 34.9
+          "impressions": 52,
+          "position": 46.4
         },
         {
           "query": "jersey city apartment loans",
+          "impressions": 47,
+          "position": 35.6
+        },
+        {
+          "query": "new rochelle apartment loans",
           "impressions": 46,
-          "position": 34.3
+          "position": 32.9
         }
       ]
     },
     {
       "name": "DSCR / Rental",
-      "queries": 134,
-      "impressions": 1085,
+      "queries": 136,
+      "impressions": 1053,
       "clicks": 2,
-      "position": 38.6,
+      "position": 39.1,
       "topQueries": [
         {
           "query": "dscr loan calculator",
-          "impressions": 151,
-          "position": 41
+          "impressions": 139,
+          "position": 41.8
         },
         {
           "query": "dscr loans new york",
-          "impressions": 70,
-          "position": 54.4
+          "impressions": 67,
+          "position": 54.6
         },
         {
           "query": "dscr rental loans new jersey",
-          "impressions": 47,
-          "position": 33.5
+          "impressions": 48,
+          "position": 33.3
         },
         {
           "query": "connecticut dscr rental loans",
-          "impressions": 44,
-          "position": 27.2
+          "impressions": 45,
+          "position": 26.8
         },
         {
           "query": "dscr refinance calculator",
-          "impressions": 41,
-          "position": 28.2
+          "impressions": 40,
+          "position": 28.4
         }
       ]
     },
     {
       "name": "Bridge",
-      "queries": 104,
-      "impressions": 552,
+      "queries": 110,
+      "impressions": 582,
       "clicks": 0,
-      "position": 54.1,
+      "position": 55.7,
       "topQueries": [
         {
-          "query": "bridge loans for real estate investors",
-          "impressions": 91,
-          "position": 51.2
+          "query": "commercial real estate bridge lenders",
+          "impressions": 90,
+          "position": 81.5
         },
         {
-          "query": "commercial real estate bridge lenders",
+          "query": "bridge loans for real estate investors",
           "impressions": 80,
-          "position": 81.4
+          "position": 52.7
         },
         {
           "query": "bridge lender",
-          "impressions": 28,
-          "position": 63.4
+          "impressions": 31,
+          "position": 65.4
         },
         {
           "query": "bridge loan calculator",
-          "impressions": 20,
-          "position": 53.9
+          "impressions": 29,
+          "position": 52
         },
         {
           "query": "investment property bridge loans",
-          "impressions": 18,
-          "position": 68.3
+          "impressions": 19,
+          "position": 68.6
         }
       ]
     },
     {
       "name": "Construction",
-      "queries": 67,
-      "impressions": 188,
+      "queries": 71,
+      "impressions": 222,
       "clicks": 0,
-      "position": 51.7,
+      "position": 52.9,
       "topQueries": [
         {
           "query": "construction loan calculator",
-          "impressions": 23,
-          "position": 54.9
+          "impressions": 30,
+          "position": 55.2
         },
         {
           "query": "new construction loans elizabeth",
@@ -1392,33 +1392,26 @@
         },
         {
           "query": "home construction loans savannah ga",
-          "impressions": 12,
-          "position": 59.8
+          "impressions": 14,
+          "position": 60.2
         },
         {
           "query": "construction loan cost",
-          "impressions": 6,
-          "position": 71.5
+          "impressions": 7,
+          "position": 71.7
         }
       ]
     }
   ],
   "recent": {
-    "startDate": "2026-12-21",
-    "endDate": "2026-12-28",
-    "clicks": 4,
-    "impressions": 2985,
-    "ctr": 0.0013,
-    "position": 45.1
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-29",
+    "clicks": 5,
+    "impressions": 3047,
+    "ctr": 0.0016,
+    "position": 46
   },
   "dailyMetrics": [
-    {
-      "date": "2026-11-30",
-      "clicks": 1,
-      "impressions": 355,
-      "ctr": 0.0028,
-      "position": 33.5
-    },
     {
       "date": "2026-12-01",
       "clicks": 0,
@@ -1614,6 +1607,13 @@
       "impressions": 387,
       "ctr": 0,
       "position": 47.7
+    },
+    {
+      "date": "2026-12-29",
+      "clicks": 1,
+      "impressions": 429,
+      "ctr": 0.0023,
+      "position": 45.4
     }
   ],
   "message": "Found 20 striking-distance queries and 15 pages with weak click-through over the last 28 days.",
@@ -1621,345 +1621,352 @@
     {
       "page": "/lending/new-jersey",
       "clicks": 0,
-      "impressions": 752,
+      "impressions": 766,
       "ctr": 0,
-      "position": 47.5
+      "position": 47.9
     },
     {
       "page": "/lending/new-york",
       "clicks": 1,
-      "impressions": 581,
-      "ctr": 0.0017,
-      "position": 51.1
+      "impressions": 569,
+      "ctr": 0.0018,
+      "position": 51.2
     },
     {
       "page": "/loans/bridge",
       "clicks": 1,
-      "impressions": 530,
+      "impressions": 534,
       "ctr": 0.0019,
-      "position": 48.2
+      "position": 49.9
     },
     {
       "page": "/lending/new-jersey/newark",
       "clicks": 0,
-      "impressions": 507,
+      "impressions": 498,
       "ctr": 0,
-      "position": 27.7
-    },
-    {
-      "page": "/tools/dscr-calculator",
-      "clicks": 2,
-      "impressions": 504,
-      "ctr": 0.004,
-      "position": 30.3
+      "position": 28.5
     },
     {
       "page": "/lending/new-york/nassau-county",
       "clicks": 0,
-      "impressions": 503,
+      "impressions": 494,
       "ctr": 0,
-      "position": 40.4
+      "position": 41.2
+    },
+    {
+      "page": "/tools/dscr-calculator",
+      "clicks": 2,
+      "impressions": 469,
+      "ctr": 0.0043,
+      "position": 30.3
     },
     {
       "page": "/lending/new-york/brooklyn",
       "clicks": 0,
-      "impressions": 383,
-      "ctr": 0,
-      "position": 52.3
-    },
-    {
-      "page": "/lending/new-jersey/jersey-city",
-      "clicks": 0,
-      "impressions": 363,
-      "ctr": 0,
-      "position": 25.9
-    },
-    {
-      "page": "/loans/fix-and-flip",
-      "clicks": 0,
-      "impressions": 326,
-      "ctr": 0,
-      "position": 45.8
-    },
-    {
-      "page": "/blog/fix-and-flip-loan-requirements",
-      "clicks": 0,
-      "impressions": 289,
-      "ctr": 0,
-      "position": 56.1
-    },
-    {
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 277,
+      "impressions": 407,
       "ctr": 0,
       "position": 53.2
     },
     {
+      "page": "/lending/new-jersey/jersey-city",
+      "clicks": 0,
+      "impressions": 365,
+      "ctr": 0,
+      "position": 27
+    },
+    {
+      "page": "/loans/fix-and-flip",
+      "clicks": 0,
+      "impressions": 320,
+      "ctr": 0,
+      "position": 45.7
+    },
+    {
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
-      "impressions": 276,
+      "impressions": 277,
       "ctr": 0,
-      "position": 37.5
+      "position": 38.2
+    },
+    {
+      "page": "/blog/fix-and-flip-loan-requirements",
+      "clicks": 0,
+      "impressions": 274,
+      "ctr": 0,
+      "position": 55.8
+    },
+    {
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 270,
+      "ctr": 0,
+      "position": 53.9
     },
     {
       "page": "/tools/fix-and-flip-calculator",
       "clicks": 0,
-      "impressions": 246,
+      "impressions": 236,
       "ctr": 0,
-      "position": 25.3
+      "position": 25
     },
     {
       "page": "/answers/asset-based-loan-companies-real-estate-investors",
       "clicks": 0,
-      "impressions": 200,
+      "impressions": 203,
       "ctr": 0,
-      "position": 60.3
+      "position": 60.8
+    },
+    {
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 195,
+      "ctr": 0,
+      "position": 58.7
     },
     {
       "page": "/lending/georgia/savannah",
       "clicks": 0,
-      "impressions": 180,
+      "impressions": 192,
       "ctr": 0,
-      "position": 48.8
+      "position": 49.8
     },
     {
       "page": "/lending/new-york/yonkers",
       "clicks": 0,
       "impressions": 176,
       "ctr": 0,
-      "position": 28.8
+      "position": 28.9
     },
     {
       "page": "/lending/new-jersey/lakewood",
       "clicks": 0,
-      "impressions": 173,
+      "impressions": 171,
       "ctr": 0,
-      "position": 38.6
-    },
-    {
-      "page": "/",
-      "clicks": 4,
-      "impressions": 172,
-      "ctr": 0.0233,
-      "position": 32.7
-    },
-    {
-      "page": "/lending/connecticut/fix-and-flip-loans",
-      "clicks": 0,
-      "impressions": 169,
-      "ctr": 0,
-      "position": 23.5
+      "position": 38
     },
     {
       "page": "/lending/texas/san-antonio",
       "clicks": 0,
-      "impressions": 157,
+      "impressions": 168,
       "ctr": 0,
-      "position": 32
+      "position": 32.3
     },
     {
-      "page": "/lending/texas/houston",
-      "clicks": 0,
-      "impressions": 151,
-      "ctr": 0,
-      "position": 48.4
+      "page": "/",
+      "clicks": 5,
+      "impressions": 167,
+      "ctr": 0.0299,
+      "position": 32.2
     },
     {
-      "page": "/tools/construction-loan-calculator",
+      "page": "/lending/connecticut/fix-and-flip-loans",
       "clicks": 0,
-      "impressions": 149,
+      "impressions": 163,
       "ctr": 0,
-      "position": 60.6
-    },
-    {
-      "page": "/lending/new-york/fix-and-flip-loans",
-      "clicks": 0,
-      "impressions": 146,
-      "ctr": 0,
-      "position": 26.3
-    },
-    {
-      "page": "/lending/texas/austin",
-      "clicks": 0,
-      "impressions": 143,
-      "ctr": 0,
-      "position": 51.8
+      "position": 23.3
     },
     {
       "page": "/lending/texas/fort-worth",
       "clicks": 0,
-      "impressions": 133,
+      "impressions": 148,
       "ctr": 0,
-      "position": 27.4
+      "position": 28.4
+    },
+    {
+      "page": "/lending/texas/austin",
+      "clicks": 0,
+      "impressions": 144,
+      "ctr": 0,
+      "position": 52.4
+    },
+    {
+      "page": "/lending/texas/houston",
+      "clicks": 0,
+      "impressions": 144,
+      "ctr": 0,
+      "position": 50
+    },
+    {
+      "page": "/lending/new-york/fix-and-flip-loans",
+      "clicks": 0,
+      "impressions": 143,
+      "ctr": 0,
+      "position": 26.2
     },
     {
       "page": "/lending/new-york/new-rochelle",
       "clicks": 0,
-      "impressions": 128,
+      "impressions": 129,
       "ctr": 0,
-      "position": 13.8
-    },
-    {
-      "page": "/lending/new-jersey/paterson",
-      "clicks": 0,
-      "impressions": 123,
-      "ctr": 0,
-      "position": 14.5
-    },
-    {
-      "page": "/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "clicks": 4,
-      "impressions": 118,
-      "ctr": 0.0339,
-      "position": 7.3
-    },
-    {
-      "page": "/lending/georgia/atlanta",
-      "clicks": 0,
-      "impressions": 112,
-      "ctr": 0,
-      "position": 49.4
-    },
-    {
-      "page": "/lending/georgia/augusta-richmond-county",
-      "clicks": 1,
-      "impressions": 108,
-      "ctr": 0.0093,
-      "position": 58.3
+      "position": 13.9
     },
     {
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
-      "impressions": 104,
+      "impressions": 129,
       "ctr": 0,
-      "position": 65.9
+      "position": 64.7
+    },
+    {
+      "page": "/lending/new-jersey/paterson",
+      "clicks": 0,
+      "impressions": 128,
+      "ctr": 0,
+      "position": 14.6
+    },
+    {
+      "page": "/lending/georgia/atlanta",
+      "clicks": 0,
+      "impressions": 125,
+      "ctr": 0,
+      "position": 49.3
+    },
+    {
+      "page": "/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "clicks": 4,
+      "impressions": 116,
+      "ctr": 0.0345,
+      "position": 7.2
+    },
+    {
+      "page": "/lending/georgia/augusta-richmond-county",
+      "clicks": 1,
+      "impressions": 111,
+      "ctr": 0.009,
+      "position": 59.2
     },
     {
       "page": "/lending/new-jersey/elizabeth",
       "clicks": 0,
-      "impressions": 93,
+      "impressions": 95,
       "ctr": 0,
-      "position": 23.6
+      "position": 24.2
     },
     {
       "page": "/lending/georgia",
       "clicks": 0,
-      "impressions": 86,
+      "impressions": 94,
       "ctr": 0,
-      "position": 72.8
-    },
-    {
-      "page": "/lending/new-york/syracuse",
-      "clicks": 1,
-      "impressions": 84,
-      "ctr": 0.0119,
-      "position": 23.3
+      "position": 72.7
     },
     {
       "page": "/lending/texas/harris-county",
       "clicks": 0,
-      "impressions": 82,
+      "impressions": 84,
       "ctr": 0,
-      "position": 34
-    },
-    {
-      "page": "/lending/texas/dallas",
-      "clicks": 0,
-      "impressions": 77,
-      "ctr": 0,
-      "position": 39.3
-    },
-    {
-      "page": "/lending/texas",
-      "clicks": 0,
-      "impressions": 76,
-      "ctr": 0,
-      "position": 57.2
+      "position": 34.3
     },
     {
       "page": "/lending/new-jersey/hudson-county",
       "clicks": 0,
-      "impressions": 75,
+      "impressions": 80,
       "ctr": 0,
-      "position": 33.3
+      "position": 34.1
+    },
+    {
+      "page": "/lending/texas",
+      "clicks": 0,
+      "impressions": 80,
+      "ctr": 0,
+      "position": 56.9
+    },
+    {
+      "page": "/lending/texas/dallas",
+      "clicks": 0,
+      "impressions": 80,
+      "ctr": 0,
+      "position": 39.8
+    },
+    {
+      "page": "/lending/new-york/syracuse",
+      "clicks": 1,
+      "impressions": 78,
+      "ctr": 0.0128,
+      "position": 22.6
     },
     {
       "page": "/loans/dscr-rental",
       "clicks": 1,
-      "impressions": 70,
-      "ctr": 0.0143,
-      "position": 28.9
+      "impressions": 75,
+      "ctr": 0.0133,
+      "position": 29.2
     },
     {
       "page": "/lending/new-york/babylon",
       "clicks": 0,
-      "impressions": 60,
+      "impressions": 63,
       "ctr": 0,
-      "position": 5.8
-    },
-    {
-      "page": "/answers/best-hard-money-lender-fix-and-flip",
-      "clicks": 0,
-      "impressions": 51,
-      "ctr": 0,
-      "position": 31
+      "position": 5.7
     },
     {
       "page": "/compare/hard-money-loans-vs-conventional-mortgages",
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 52,
       "ctr": 0,
-      "position": 14.8
+      "position": 15.1
     },
     {
       "page": "/lending/georgia/columbus-ga",
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 52,
       "ctr": 0,
       "position": 17.7
+    },
+    {
+      "page": "/lending/new-york/hempstead",
+      "clicks": 0,
+      "impressions": 52,
+      "ctr": 0,
+      "position": 6.9
     },
     {
       "page": "/lending/new-jersey/camden-county",
       "clicks": 0,
       "impressions": 51,
       "ctr": 0,
-      "position": 53.6
-    },
-    {
-      "page": "/lending/new-york/hempstead",
-      "clicks": 0,
-      "impressions": 50,
-      "ctr": 0,
-      "position": 6.8
-    },
-    {
-      "page": "/lending/connecticut/dscr-loans",
-      "clicks": 0,
-      "impressions": 44,
-      "ctr": 0,
-      "position": 24.9
-    },
-    {
-      "page": "/contact",
-      "clicks": 0,
-      "impressions": 43,
-      "ctr": 0,
-      "position": 51.7
-    },
-    {
-      "page": "/lending/new-york/dscr-loans",
-      "clicks": 0,
-      "impressions": 43,
-      "ctr": 0,
-      "position": 27.6
+      "position": 54.7
     },
     {
       "page": "/blog/brrrr-refinance-into-dscr-loan",
       "clicks": 1,
+      "impressions": 46,
+      "ctr": 0.0217,
+      "position": 45.8
+    },
+    {
+      "page": "/answers/best-hard-money-lender-fix-and-flip",
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0,
+      "position": 31.9
+    },
+    {
+      "page": "/lending/connecticut/dscr-loans",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 24.6
+    },
+    {
+      "page": "/lending/texas/plano",
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 35.7
+    },
+    {
+      "page": "/lending/new-jersey/dscr-loans",
+      "clicks": 0,
+      "impressions": 42,
+      "ctr": 0,
+      "position": 26.3
+    },
+    {
+      "page": "/contact",
+      "clicks": 0,
       "impressions": 41,
-      "ctr": 0.0244,
-      "position": 45.1
+      "ctr": 0,
+      "position": 53
     },
     {
       "page": "/lending/georgia/athens-clarke-county",
@@ -1969,25 +1976,18 @@
       "position": 6.1
     },
     {
-      "page": "/lending/new-jersey/dscr-loans",
-      "clicks": 0,
-      "impressions": 41,
-      "ctr": 0,
-      "position": 26.5
-    },
-    {
-      "page": "/lending/texas/plano",
-      "clicks": 0,
-      "impressions": 41,
-      "ctr": 0,
-      "position": 34.1
-    },
-    {
       "page": "/blog/how-to-qualify-for-dscr-loan",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 40,
       "ctr": 0,
-      "position": 62.6
+      "position": 62.9
+    },
+    {
+      "page": "/lending/new-jersey/ocean-county",
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 20.4
     },
     {
       "page": "/lending/new-jersey/fix-and-flip-loans",
@@ -1997,39 +1997,67 @@
       "position": 23
     },
     {
-      "page": "/lending/new-jersey/ocean-county",
-      "clicks": 0,
-      "impressions": 38,
-      "ctr": 0,
-      "position": 20.1
-    },
-    {
-      "page": "/portal",
-      "clicks": 0,
-      "impressions": 36,
-      "ctr": 0,
-      "position": 25
+      "page": "/lending/new-jersey/cherry-hill",
+      "clicks": 1,
+      "impressions": 34,
+      "ctr": 0.0294,
+      "position": 26.8
     },
     {
       "page": "/markets",
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 34,
       "ctr": 0,
-      "position": 45.6
+      "position": 46.7
     },
     {
-      "page": "/lending/new-jersey/cherry-hill",
-      "clicks": 1,
+      "page": "/portal",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 23.4
+    },
+    {
+      "page": "/lending/new-jersey/middlesex-county",
+      "clicks": 0,
       "impressions": 33,
-      "ctr": 0.0303,
-      "position": 23
+      "ctr": 0,
+      "position": 37.8
     },
     {
-      "page": "/lending/new-jersey/hoboken",
+      "page": "/lending/new-york/dscr-loans",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 26.3
+    },
+    {
+      "page": "/lending/new-york/islip",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 3.9
+    },
+    {
+      "page": "/lending/new-jersey/bergen-county",
       "clicks": 0,
       "impressions": 31,
       "ctr": 0,
-      "position": 11.5
+      "position": 32.5
+    },
+    {
+      "page": "/lending/new-jersey/essex-county",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 22.1
+    },
+    {
+      "page": "/lending/new-york/smithtown",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 6
     },
     {
       "page": "/faq",
@@ -2039,25 +2067,11 @@
       "position": 24.8
     },
     {
-      "page": "/lending/new-york/islip",
+      "page": "/lending/new-jersey/hoboken",
       "clicks": 0,
       "impressions": 30,
       "ctr": 0,
-      "position": 3.8
-    },
-    {
-      "page": "/blog/ground-up-construction-loan-requirements",
-      "clicks": 0,
-      "impressions": 29,
-      "ctr": 0,
-      "position": 18.5
-    },
-    {
-      "page": "/lending/new-jersey/bergen-county",
-      "clicks": 0,
-      "impressions": 29,
-      "ctr": 0,
-      "position": 33.1
+      "position": 11.6
     },
     {
       "page": "/lending/new-jersey/freehold",
@@ -2067,11 +2081,11 @@
       "position": 32.1
     },
     {
-      "page": "/lending/new-york/manhattan",
+      "page": "/lending/new-jersey/union-county",
       "clicks": 0,
       "impressions": 29,
       "ctr": 0,
-      "position": 55.2
+      "position": 24
     },
     {
       "page": "/lending/new-york/patchogue",
@@ -2081,39 +2095,32 @@
       "position": 4.1
     },
     {
-      "page": "/lending/new-york/smithtown",
-      "clicks": 0,
-      "impressions": 29,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "page": "/lending/new-jersey/middlesex-county",
+      "page": "/lending/georgia/dscr-refinance",
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 36
+      "position": 52.6
     },
     {
-      "page": "/lending/georgia/dscr-refinance",
+      "page": "/lending/new-york/manhattan",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 55.3
+    },
+    {
+      "page": "/lending/new-york/buffalo",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 0.037,
+      "position": 11.7
+    },
+    {
+      "page": "/blog/ground-up-construction-loan-requirements",
       "clicks": 0,
       "impressions": 27,
       "ctr": 0,
-      "position": 53.6
-    },
-    {
-      "page": "/lending/new-jersey/essex-county",
-      "clicks": 0,
-      "impressions": 27,
-      "ctr": 0,
-      "position": 21.4
-    },
-    {
-      "page": "/lending/new-jersey/union-county",
-      "clicks": 0,
-      "impressions": 27,
-      "ctr": 0,
-      "position": 24.6
+      "position": 18.3
     },
     {
       "page": "/lending/new-york/valley-stream",
@@ -2123,53 +2130,39 @@
       "position": 9.9
     },
     {
-      "page": "/blog/dscr-loan-llc-vs-personal-name",
-      "clicks": 1,
-      "impressions": 26,
-      "ctr": 0.0385,
-      "position": 9.5
-    },
-    {
-      "page": "/lending/new-york/buffalo",
-      "clicks": 1,
-      "impressions": 26,
-      "ctr": 0.0385,
-      "position": 11.9
-    },
-    {
       "page": "/about",
       "clicks": 0,
       "impressions": 25,
       "ctr": 0,
-      "position": 23.2
-    },
-    {
-      "page": "/loans/ground-up-construction",
-      "clicks": 1,
-      "impressions": 23,
-      "ctr": 0.0435,
-      "position": 38.5
+      "position": 23
     },
     {
       "page": "/compare/assetlift-alternatives-rcn-capital",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 25,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.4
     },
     {
       "page": "/lending/new-jersey/north-bergen",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 25,
       "ctr": 0,
       "position": 12.1
     },
     {
       "page": "/answers/best-dscr-lender-no-income-verification",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 23,
       "ctr": 0,
-      "position": 26.2
+      "position": 28.7
+    },
+    {
+      "page": "/blog/dscr-loan-llc-vs-personal-name",
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 0.0455,
+      "position": 9.8
     },
     {
       "page": "/lending/new-jersey/red-bank",
@@ -2183,21 +2176,35 @@
       "clicks": 0,
       "impressions": 19,
       "ctr": 0,
-      "position": 11.5
+      "position": 11.3
     },
     {
-      "page": "/lending/new-york/port-chester",
+      "page": "/loans/ground-up-construction",
       "clicks": 0,
       "impressions": 19,
       "ctr": 0,
-      "position": 20.7
+      "position": 44.2
     },
     {
       "page": "/lending/new-jersey/piscataway",
       "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 35.7
+    },
+    {
+      "page": "/lending/new-york/port-chester",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 22.1
+    },
+    {
+      "page": "/compare/assetlift-alternatives-visio-lending",
+      "clicks": 0,
       "impressions": 16,
       "ctr": 0,
-      "position": 31.8
+      "position": 7.4
     },
     {
       "page": "/lending/new-jersey/south-brunswick",
@@ -2212,13 +2219,6 @@
       "impressions": 16,
       "ctr": 0,
       "position": 28.8
-    },
-    {
-      "page": "/compare/assetlift-alternatives-visio-lending",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 7.2
     },
     {
       "page": "/lending/new-jersey/old-bridge",
@@ -2242,6 +2242,13 @@
       "position": 6.6
     },
     {
+      "page": "/lending/new-jersey/cape-may-county",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 8.4
+    },
+    {
       "page": "/lending/new-jersey/middletown",
       "clicks": 0,
       "impressions": 13,
@@ -2256,13 +2263,6 @@
       "position": 18.2
     },
     {
-      "page": "/compare/bridge-loans-vs-hard-money-loans",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 14.7
-    },
-    {
       "page": "/lending/connecticut/stamford",
       "clicks": 0,
       "impressions": 12,
@@ -2270,18 +2270,18 @@
       "position": 11.3
     },
     {
-      "page": "/lending/new-jersey/cape-may-county",
+      "page": "/resources/fix-and-flip-borrower-package",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 11,
       "ctr": 0,
-      "position": 8.5
+      "position": 8.3
     },
     {
       "page": "/lending/new-york/brookhaven",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 10,
       "ctr": 0,
-      "position": 48.5
+      "position": 47.6
     },
     {
       "page": "/lending/texas/arlington",
@@ -2291,11 +2291,18 @@
       "position": 37.3
     },
     {
-      "page": "/lending/new-jersey/sayreville",
+      "page": "/lending/texas/dallas-county",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 39.2
+    },
+    {
+      "page": "/compare/bridge-loans-vs-hard-money-loans",
       "clicks": 0,
       "impressions": 9,
       "ctr": 0,
-      "position": 3.1
+      "position": 15.1
     },
     {
       "page": "/lending/new-york/mount-vernon",
@@ -2303,13 +2310,6 @@
       "impressions": 9,
       "ctr": 0,
       "position": 21.1
-    },
-    {
-      "page": "/lending/texas/dallas-county",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0,
-      "position": 42.8
     },
     {
       "page": "/lending/texas/dscr-refinance",
@@ -2326,11 +2326,32 @@
       "position": 9
     },
     {
-      "page": "/resources/fix-and-flip-borrower-package",
+      "page": "/lending/new-jersey/sayreville",
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 8.8
+      "position": 3.3
+    },
+    {
+      "page": "/lending/new-jersey/teaneck",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 45
+    },
+    {
+      "page": "/lending/new-jersey/west-new-york",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 32.4
+    },
+    {
+      "page": "/lending/new-york/kingston",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 2.7
     },
     {
       "page": "/lending/new-york/middletown",
@@ -2338,6 +2359,13 @@
       "impressions": 7,
       "ctr": 0,
       "position": 36.1
+    },
+    {
+      "page": "/lending/new-york/niagara-falls",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 2.7
     },
     {
       "page": "/lending/new-jersey/clifton",
@@ -2368,11 +2396,11 @@
       "position": 5.2
     },
     {
-      "page": "/lending/new-jersey/teaneck",
+      "page": "/lending/new-york/binghamton",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 59
+      "position": 5.2
     },
     {
       "page": "/lending/new-york/ithaca",
@@ -2380,20 +2408,6 @@
       "impressions": 6,
       "ctr": 0,
       "position": 4.5
-    },
-    {
-      "page": "/lending/new-york/kingston",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 2.7
-    },
-    {
-      "page": "/apply",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 1.6
     },
     {
       "page": "/lending/new-jersey/manalapan",
@@ -2417,25 +2431,18 @@
       "position": 4.6
     },
     {
-      "page": "/lending/new-jersey/west-new-york",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 23.8
-    },
-    {
-      "page": "/lending/new-york/binghamton",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 5.2
-    },
-    {
       "page": "/lending/new-york/levittown",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
       "position": 12.4
+    },
+    {
+      "page": "/apply",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 1
     },
     {
       "page": "/blog/hard-money-loan-rates-2026",
@@ -2530,13 +2537,6 @@
     },
     {
       "page": "/lending/new-york/long-beach",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 2.8
-    },
-    {
-      "page": "/lending/new-york/niagara-falls",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
@@ -2676,6 +2676,13 @@
       "position": 9.7
     },
     {
+      "page": "/blog/how-100-percent-rehab-financing-works-fix-and-flip",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 33.5
+    },
+    {
       "page": "/blog/how-to-back-into-purchase-price-from-rent-dscr",
       "clicks": 0,
       "impressions": 2,
@@ -2753,6 +2760,13 @@
       "position": 29.5
     },
     {
+      "page": "/recently-funded",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
       "page": "/state-disclosures",
       "clicks": 0,
       "impressions": 2,
@@ -2823,6 +2837,13 @@
       "position": 1
     },
     {
+      "page": "/lending/texas/dscr-loans",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 86
+    },
+    {
       "page": "/loans/asset-based-lending",
       "clicks": 0,
       "impressions": 1,
@@ -2837,25 +2858,11 @@
       "position": 1
     },
     {
-      "page": "/pre-approval",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
       "page": "/privacy",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 29
-    },
-    {
-      "page": "/recently-funded",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
     }
   ],
   "queryPages": [
@@ -2863,7 +2870,7 @@
       "query": "fix and flip loan requirements",
       "page": "/blog/fix-and-flip-loan-requirements",
       "clicks": 0,
-      "impressions": 255,
+      "impressions": 240,
       "ctr": 0,
       "position": 61.2
     },
@@ -2871,15 +2878,15 @@
       "query": "dscr loan calculator",
       "page": "/tools/dscr-calculator",
       "clicks": 2,
-      "impressions": 151,
-      "ctr": 0.0132,
-      "position": 41
+      "impressions": 139,
+      "ctr": 0.0144,
+      "position": 41.8
     },
     {
       "query": "fix and flip loans newark",
       "page": "/lending/new-jersey/newark",
       "clicks": 0,
-      "impressions": 121,
+      "impressions": 119,
       "ctr": 0,
       "position": 16.3
     },
@@ -2887,65 +2894,57 @@
       "query": "fix and flip loans jersey city",
       "page": "/lending/new-jersey/jersey-city",
       "clicks": 0,
-      "impressions": 108,
+      "impressions": 109,
       "ctr": 0,
-      "position": 13.6
-    },
-    {
-      "query": "fix and flip loans connecticut",
-      "page": "/lending/connecticut/fix-and-flip-loans",
-      "clicks": 0,
-      "impressions": 94,
-      "ctr": 0,
-      "position": 23.6
-    },
-    {
-      "query": "bridge loans for real estate investors",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 91,
-      "ctr": 0,
-      "position": 51.2
-    },
-    {
-      "query": "fix and flip loan calculator",
-      "page": "/tools/fix-and-flip-calculator",
-      "clicks": 0,
-      "impressions": 82,
-      "ctr": 0,
-      "position": 23.2
+      "position": 13.9
     },
     {
       "query": "commercial real estate bridge lenders",
       "page": "/loans/bridge",
       "clicks": 0,
-      "impressions": 80,
+      "impressions": 90,
       "ctr": 0,
-      "position": 81.4
+      "position": 81.5
     },
     {
-      "query": "hard money loans long branch",
-      "page": "/lending/new-jersey",
+      "query": "fix and flip loans connecticut",
+      "page": "/lending/connecticut/fix-and-flip-loans",
       "clicks": 0,
-      "impressions": 78,
+      "impressions": 89,
       "ctr": 0,
-      "position": 21.4
+      "position": 23.4
+    },
+    {
+      "query": "fix and flip loan calculator",
+      "page": "/tools/fix-and-flip-calculator",
+      "clicks": 0,
+      "impressions": 83,
+      "ctr": 0,
+      "position": 23.2
+    },
+    {
+      "query": "bridge loans for real estate investors",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 80,
+      "ctr": 0,
+      "position": 52.7
     },
     {
       "query": "asset based lending real estate",
       "page": "/answers/asset-based-loan-companies-real-estate-investors",
       "clicks": 0,
-      "impressions": 75,
+      "impressions": 74,
       "ctr": 0,
-      "position": 68
+      "position": 68.1
     },
     {
-      "query": "hard money lenders nassau county",
-      "page": "/lending/new-york/nassau-county",
+      "query": "hard money loans long branch",
+      "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 73,
       "ctr": 0,
-      "position": 16.5
+      "position": 21.8
     },
     {
       "query": "fix and flip financing",
@@ -2959,9 +2958,17 @@
       "query": "dscr loans new york",
       "page": "/lending/new-york",
       "clicks": 0,
-      "impressions": 69,
+      "impressions": 66,
       "ctr": 0,
-      "position": 54.7
+      "position": 54.9
+    },
+    {
+      "query": "hard money lenders nassau county",
+      "page": "/lending/new-york/nassau-county",
+      "clicks": 0,
+      "impressions": 66,
+      "ctr": 0,
+      "position": 16.8
     },
     {
       "query": "hard money lender new rochelle",
@@ -2969,7 +2976,7 @@
       "clicks": 0,
       "impressions": 59,
       "ctr": 0,
-      "position": 6.9
+      "position": 7.2
     },
     {
       "query": "brooklyn conventional loans",
@@ -2977,15 +2984,7 @@
       "clicks": 0,
       "impressions": 58,
       "ctr": 0,
-      "position": 54.7
-    },
-    {
-      "query": "fix and flip calculator",
-      "page": "/tools/fix-and-flip-calculator",
-      "clicks": 0,
-      "impressions": 58,
-      "ctr": 0,
-      "position": 29.2
+      "position": 55.7
     },
     {
       "query": "hard money lenders lakewood",
@@ -2993,7 +2992,15 @@
       "clicks": 0,
       "impressions": 58,
       "ctr": 0,
-      "position": 15.3
+      "position": 15.6
+    },
+    {
+      "query": "hard money lenders babylon",
+      "page": "/lending/new-york/babylon",
+      "clicks": 0,
+      "impressions": 55,
+      "ctr": 0,
+      "position": 5.7
     },
     {
       "query": "fix and flip loan requirements",
@@ -3004,132 +3011,124 @@
       "position": 35
     },
     {
-      "query": "hard money lenders babylon",
-      "page": "/lending/new-york/babylon",
-      "clicks": 0,
-      "impressions": 52,
-      "ctr": 0,
-      "position": 5.7
-    },
-    {
       "query": "hard money lenders brooklyn ny",
       "page": "/lending/new-york/brooklyn",
       "clicks": 0,
       "impressions": 52,
       "ctr": 0,
-      "position": 37.6
+      "position": 38.2
     },
     {
-      "query": "hard money lenders nj",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 51,
-      "ctr": 0,
-      "position": 61.2
-    },
-    {
-      "query": "fix and flip loan connecticut",
-      "page": "/lending/connecticut/fix-and-flip-loans",
+      "query": "fix and flip calculator",
+      "page": "/tools/fix-and-flip-calculator",
       "clicks": 0,
       "impressions": 50,
       "ctr": 0,
-      "position": 22.4
+      "position": 29.5
     },
     {
       "query": "hard money lenders hempstead",
       "page": "/lending/new-york/hempstead",
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 50,
       "ctr": 0,
-      "position": 6.7
+      "position": 6.8
+    },
+    {
+      "query": "hard money lenders nj",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 61.6
+    },
+    {
+      "query": "fix and flip loan connecticut",
+      "page": "/lending/connecticut/fix-and-flip-loans",
+      "clicks": 0,
+      "impressions": 49,
+      "ctr": 0,
+      "position": 22.3
     },
     {
       "query": "hard money loans long branch",
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 49,
       "ctr": 0,
-      "position": 17.4
-    },
-    {
-      "query": "hard money jersey city",
-      "page": "/lending/new-jersey/jersey-city",
-      "clicks": 0,
-      "impressions": 46,
-      "ctr": 0,
-      "position": 13.4
-    },
-    {
-      "query": "fix and flip loans new york",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 45,
-      "ctr": 0,
-      "position": 47.8
-    },
-    {
-      "query": "hard money lenders paterson",
-      "page": "/lending/new-jersey/paterson",
-      "clicks": 0,
-      "impressions": 44,
-      "ctr": 0,
-      "position": 14.1
+      "position": 17.5
     },
     {
       "query": "cd secured loan greater houston",
       "page": "/lending/texas/houston",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 46,
       "ctr": 0,
-      "position": 77.3
+      "position": 78
+    },
+    {
+      "query": "hard money lenders paterson",
+      "page": "/lending/new-jersey/paterson",
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0,
+      "position": 14.1
+    },
+    {
+      "query": "hard money jersey city",
+      "page": "/lending/new-jersey/jersey-city",
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 13.8
     },
     {
       "query": "connecticut dscr rental loans",
       "page": "/lending/connecticut/dscr-loans",
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 43,
       "ctr": 0,
-      "position": 25.2
+      "position": 24.9
     },
     {
-      "query": "hard money newark",
-      "page": "/lending/new-jersey/newark",
+      "query": "fix and flip loans new york",
+      "page": "/lending/new-york",
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 43,
       "ctr": 0,
-      "position": 8
-    },
-    {
-      "query": "dscr refinance calculator",
-      "page": "/tools/dscr-calculator",
-      "clicks": 0,
-      "impressions": 41,
-      "ctr": 0,
-      "position": 28.2
+      "position": 48
     },
     {
       "query": "dscr rental loans new jersey",
       "page": "/lending/new-jersey/dscr-loans",
       "clicks": 0,
+      "impressions": 42,
+      "ctr": 0,
+      "position": 26.3
+    },
+    {
+      "query": "hard money newark",
+      "page": "/lending/new-jersey/newark",
+      "clicks": 0,
       "impressions": 41,
       "ctr": 0,
-      "position": 26.5
+      "position": 8.1
+    },
+    {
+      "query": "dscr refinance calculator",
+      "page": "/tools/dscr-calculator",
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 28.4
     },
     {
       "query": "fix and flip loan new york",
       "page": "/lending/new-york/fix-and-flip-loans",
       "clicks": 0,
-      "impressions": 40,
-      "ctr": 0,
-      "position": 29.4
-    },
-    {
-      "query": "hard money lenders paterson",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
       "impressions": 39,
       "ctr": 0,
-      "position": 16.6
+      "position": 29.4
     },
     {
       "query": "how to calculate dscr for rental property",
@@ -3140,12 +3139,36 @@
       "position": 11.9
     },
     {
+      "query": "connecticut apartment loan",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 71.1
+    },
+    {
       "query": "hard money lender yonkers",
       "page": "/lending/new-york/yonkers",
       "clicks": 0,
       "impressions": 35,
       "ctr": 0,
-      "position": 8.1
+      "position": 8.2
+    },
+    {
+      "query": "hard money lenders paterson",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 16.7
+    },
+    {
+      "query": "how can i afford a $1.1 million house in nassau county",
+      "page": "/lending/new-york/nassau-county",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 54.7
     },
     {
       "query": "calculate dscr for rental property",
@@ -3156,28 +3179,12 @@
       "position": 22
     },
     {
-      "query": "connecticut apartment loan",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 33,
-      "ctr": 0,
-      "position": 71.2
-    },
-    {
-      "query": "hard money lenders nj",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 33,
-      "ctr": 0,
-      "position": 44
-    },
-    {
       "query": "houston apartment loans",
       "page": "/lending/texas/houston",
       "clicks": 0,
       "impressions": 33,
       "ctr": 0,
-      "position": 33.3
+      "position": 33.8
     },
     {
       "query": "fort worth apartment loans",
@@ -3185,23 +3192,31 @@
       "clicks": 0,
       "impressions": 32,
       "ctr": 0,
-      "position": 21.7
+      "position": 22.1
     },
     {
-      "query": "how can i afford a $1.1 million house in nassau county",
-      "page": "/lending/new-york/nassau-county",
+      "query": "hard money lenders nj",
+      "page": "/lending/new-jersey/camden",
       "clicks": 0,
       "impressions": 32,
       "ctr": 0,
-      "position": 55.3
+      "position": 44.3
     },
     {
       "query": "how can i afford a $1 million house in nassau county",
       "page": "/lending/new-york/nassau-county",
       "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 51.1
+    },
+    {
+      "query": "bridge lender",
+      "page": "/loans/bridge",
+      "clicks": 0,
       "impressions": 31,
       "ctr": 0,
-      "position": 50.6
+      "position": 65.4
     },
     {
       "query": "austin luxury asset loan",
@@ -3209,7 +3224,7 @@
       "clicks": 0,
       "impressions": 30,
       "ctr": 0,
-      "position": 58.2
+      "position": 59
     },
     {
       "query": "brooklyn apartment loans",
@@ -3217,23 +3232,31 @@
       "clicks": 0,
       "impressions": 30,
       "ctr": 0,
-      "position": 43.8
+      "position": 44.3
     },
     {
-      "query": "bridge lender",
-      "page": "/loans/bridge",
+      "query": "construction loan calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 55.2
+    },
+    {
+      "query": "bridge loan calculator",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 52
+    },
+    {
+      "query": "how can i afford a $1.2 million house in nassau county",
+      "page": "/lending/new-york/nassau-county",
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 63.4
-    },
-    {
-      "query": "dscr loan rates calculator",
-      "page": "/tools/dscr-calculator",
-      "clicks": 0,
-      "impressions": 28,
-      "ctr": 0,
-      "position": 22.3
+      "position": 50.1
     },
     {
       "query": "hudson county apartment loans",
@@ -3241,15 +3264,47 @@
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 44
+      "position": 45.8
     },
     {
-      "query": "dscr loan new jersey",
-      "page": "/lending/new-jersey",
+      "query": "asset based solutions",
+      "page": "/answers/asset-based-loan-companies-real-estate-investors",
       "clicks": 0,
       "impressions": 27,
       "ctr": 0,
-      "position": 47.1
+      "position": 70.5
+    },
+    {
+      "query": "dscr loan rates calculator",
+      "page": "/tools/dscr-calculator",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 22.5
+    },
+    {
+      "query": "essex county apartment loans",
+      "page": "/lending/new-jersey/newark",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 49.7
+    },
+    {
+      "query": "georgia apartment loan",
+      "page": "/lending/georgia",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 64.5
+    },
+    {
+      "query": "hard money lender islip",
+      "page": "/lending/new-york/islip",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 3.8
     },
     {
       "query": "hard money loans savannah",
@@ -3260,44 +3315,28 @@
       "position": 26.4
     },
     {
-      "query": "asset based solutions",
+      "query": "asset-based lending for real estate",
       "page": "/answers/asset-based-loan-companies-real-estate-investors",
       "clicks": 0,
       "impressions": 26,
       "ctr": 0,
-      "position": 70.3
+      "position": 68.2
     },
     {
-      "query": "dscr calculator",
-      "page": "/tools/dscr-calculator",
+      "query": "dscr loan new jersey",
+      "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 26,
       "ctr": 0,
-      "position": 30.3
+      "position": 47.2
     },
     {
-      "query": "essex county apartment loans",
-      "page": "/lending/new-jersey/newark",
+      "query": "fha lenderbrooklyn",
+      "page": "/lending/new-york/brooklyn",
       "clicks": 0,
       "impressions": 26,
       "ctr": 0,
-      "position": 48.5
-    },
-    {
-      "query": "fix and flip lender new york",
-      "page": "/lending/new-york/fix-and-flip-loans",
-      "clicks": 0,
-      "impressions": 26,
-      "ctr": 0,
-      "position": 30
-    },
-    {
-      "query": "fix and flip loan new york",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 26,
-      "ctr": 0,
-      "position": 76.7
+      "position": 75
     },
     {
       "query": "fix and flip loans paterson",
@@ -3308,84 +3347,44 @@
       "position": 7.4
     },
     {
+      "query": "fix and flip lender new york",
+      "page": "/lending/new-york/fix-and-flip-loans",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 29.9
+    },
+    {
+      "query": "fix and flip loan new york",
+      "page": "/lending/new-york",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 76.8
+    },
+    {
       "query": "hard money lenders brooklyn ny",
       "page": "/lending/new-york",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 24,
       "ctr": 0,
-      "position": 62.7
-    },
-    {
-      "query": "asset-based lending for real estate",
-      "page": "/answers/asset-based-loan-companies-real-estate-investors",
-      "clicks": 0,
-      "impressions": 25,
-      "ctr": 0,
-      "position": 67
-    },
-    {
-      "query": "calculate dscr ratio for rental property",
-      "page": "/tools/dscr-calculator",
-      "clicks": 0,
-      "impressions": 25,
-      "ctr": 0,
-      "position": 18.2
-    },
-    {
-      "query": "fha lenderbrooklyn",
-      "page": "/lending/new-york/brooklyn",
-      "clicks": 0,
-      "impressions": 25,
-      "ctr": 0,
-      "position": 74.8
-    },
-    {
-      "query": "georgia apartment loan",
-      "page": "/lending/georgia",
-      "clicks": 0,
-      "impressions": 25,
-      "ctr": 0,
-      "position": 64.6
-    },
-    {
-      "query": "hard money lender islip",
-      "page": "/lending/new-york/islip",
-      "clicks": 0,
-      "impressions": 25,
-      "ctr": 0,
-      "position": 3.8
-    },
-    {
-      "query": "how can i afford a $1.2 million house in nassau county",
-      "page": "/lending/new-york/nassau-county",
-      "clicks": 0,
-      "impressions": 25,
-      "ctr": 0,
-      "position": 51.2
+      "position": 62.6
     },
     {
       "query": "bergen county apartment loans",
       "page": "/lending/new-jersey",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 23,
       "ctr": 0,
-      "position": 41.4
+      "position": 41.8
     },
     {
-      "query": "construction loan calculator",
-      "page": "/tools/construction-loan-calculator",
+      "query": "calculate dscr ratio for rental property",
+      "page": "/tools/dscr-calculator",
       "clicks": 0,
       "impressions": 23,
       "ctr": 0,
-      "position": 54.9
-    },
-    {
-      "query": "fix and flip lenders new york",
-      "page": "/lending/new-york/fix-and-flip-loans",
-      "clicks": 0,
-      "impressions": 23,
-      "ctr": 0,
-      "position": 29.1
+      "position": 18.6
     },
     {
       "query": "fix and flip loans elizabeth",
@@ -3401,15 +3400,47 @@
       "clicks": 0,
       "impressions": 22,
       "ctr": 0,
-      "position": 31.5
+      "position": 32.6
     },
     {
-      "query": "hard money loans hoboken",
-      "page": "/lending/new-jersey",
+      "query": "dscr refinance",
+      "page": "/blog/brrrr-refinance-into-dscr-loan",
       "clicks": 0,
       "impressions": 22,
       "ctr": 0,
-      "position": 25.3
+      "position": 52.7
+    },
+    {
+      "query": "fix and flip lenders new york",
+      "page": "/lending/new-york/fix-and-flip-loans",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 29.2
+    },
+    {
+      "query": "austin apartment loans",
+      "page": "/lending/texas/austin",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 63.4
+    },
+    {
+      "query": "austin multifamily loan",
+      "page": "/lending/texas/austin",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 67.3
+    },
+    {
+      "query": "dscr calculator rental property",
+      "page": "/tools/dscr-calculator",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 37.6
     },
     {
       "query": "dscr loan connecticut",
@@ -3420,36 +3451,20 @@
       "position": 49.5
     },
     {
-      "query": "fix and flip loans new jersey",
-      "page": "/lending/new-jersey/newark",
+      "query": "fix and flip loans bergen new jersey",
+      "page": "/lending/new-jersey/north-bergen",
       "clicks": 0,
       "impressions": 21,
       "ctr": 0,
-      "position": 24.4
+      "position": 12.8
     },
     {
-      "query": "hard money lender hoboken",
+      "query": "hard money loans hoboken",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 21,
       "ctr": 0,
-      "position": 23.9
-    },
-    {
-      "query": "austin multifamily loan",
-      "page": "/lending/texas/austin",
-      "clicks": 0,
-      "impressions": 20,
-      "ctr": 0,
-      "position": 68.2
-    },
-    {
-      "query": "bridge loan calculator",
-      "page": "/tools/bridge-loan-calculator",
-      "clicks": 0,
-      "impressions": 20,
-      "ctr": 0,
-      "position": 53.9
+      "position": 25.8
     },
     {
       "query": "bronx apartment loans",
@@ -3457,7 +3472,7 @@
       "clicks": 0,
       "impressions": 20,
       "ctr": 0,
-      "position": 78.8
+      "position": 79.5
     },
     {
       "query": "dscr loan ct",
@@ -3468,44 +3483,20 @@
       "position": 52.8
     },
     {
-      "query": "dscr refinance",
-      "page": "/blog/brrrr-refinance-into-dscr-loan",
+      "query": "hard money lender hoboken",
+      "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 20,
       "ctr": 0,
-      "position": 53
+      "position": 23.8
     },
     {
-      "query": "austin apartment loans",
-      "page": "/lending/texas/austin",
+      "query": "hard money lenders new jersey",
+      "page": "/lending/new-jersey",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 65.4
-    },
-    {
-      "query": "dscr loans calculator",
-      "page": "/tools/dscr-calculator",
-      "clicks": 0,
-      "impressions": 19,
-      "ctr": 0,
-      "position": 18.4
-    },
-    {
-      "query": "fix and flip lenders new york",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 19,
-      "ctr": 0,
-      "position": 73.2
-    },
-    {
-      "query": "fix and flip loans bergen new jersey",
-      "page": "/lending/new-jersey/north-bergen",
-      "clicks": 0,
-      "impressions": 19,
-      "ctr": 0,
-      "position": 12.8
+      "position": 36.1
     },
     {
       "query": "fix and flip loans columbus",
@@ -3516,76 +3507,108 @@
       "position": 19.5
     },
     {
-      "query": "hard money lender islip",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 19,
-      "ctr": 0,
-      "position": 22
-    },
-    {
-      "query": "dscr calculator rental property",
-      "page": "/tools/dscr-calculator",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 35.8
-    },
-    {
-      "query": "fix and flip loans connecticut",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 69.6
-    },
-    {
       "query": "investment property bridge loans",
       "page": "/loans/bridge",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 68.3
+      "position": 68.6
     },
     {
       "query": "asset based lenders for real estate",
       "page": "/answers/asset-based-loan-companies-real-estate-investors",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 46.6
+      "position": 46.9
     },
     {
       "query": "essex county apartment loans",
       "page": "/lending/new-jersey/essex-county",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 24.8
+      "position": 25.4
     },
     {
-      "query": "fix flip calculator",
-      "page": "/tools/fix-and-flip-calculator",
+      "query": "fix and flip lenders new york",
+      "page": "/lending/new-york",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 32.1
+      "position": 73.6
     },
     {
-      "query": "hard money lenders newark",
+      "query": "fix and flip loans new jersey",
       "page": "/lending/new-jersey/newark",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 19.5
+      "position": 24.7
+    },
+    {
+      "query": "hard money lender islip",
+      "page": "/lending/new-york",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 22.3
     },
     {
       "query": "harris county property tax loans",
       "page": "/lending/texas/harris-county",
       "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 43.3
+    },
+    {
+      "query": "bronx apartment loans",
+      "page": "/lending/new-york/yonkers",
+      "clicks": 0,
       "impressions": 17,
       "ctr": 0,
-      "position": 43.2
+      "position": 57.2
+    },
+    {
+      "query": "dscr loans calculator",
+      "page": "/tools/dscr-calculator",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 18.3
+    },
+    {
+      "query": "fix and flip loans connecticut",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 69.1
+    },
+    {
+      "query": "hard money loan vs conventional mortgage",
+      "page": "/compare/hard-money-loans-vs-conventional-mortgages",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 18.1
+    },
+    {
+      "query": "hard money loans smithtown",
+      "page": "/lending/new-york/smithtown",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "query": "atlanta apartment loans",
+      "page": "/lending/georgia/atlanta",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 37.9
     },
     {
       "query": "back calculate price for dscr loan from rental income",
@@ -3596,6 +3619,14 @@
       "position": 33.3
     },
     {
+      "query": "bergen county apartment loans",
+      "page": "/lending/new-jersey/bergen-county",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 38.7
+    },
+    {
       "query": "bridge loans for real estate",
       "page": "/loans/bridge",
       "clicks": 0,
@@ -3604,20 +3635,20 @@
       "position": 42.2
     },
     {
-      "query": "bronx apartment loans",
-      "page": "/lending/new-york/yonkers",
+      "query": "dallas apartment loans",
+      "page": "/lending/texas/dallas",
       "clicks": 0,
       "impressions": 16,
       "ctr": 0,
-      "position": 57.2
+      "position": 29
     },
     {
-      "query": "dscr rental loans new york",
-      "page": "/lending/new-york/dscr-loans",
+      "query": "fix flip calculator",
+      "page": "/tools/fix-and-flip-calculator",
       "clicks": 0,
       "impressions": 16,
       "ctr": 0,
-      "position": 27.3
+      "position": 32
     },
     {
       "query": "hard money lenders nyc",
@@ -3628,28 +3659,52 @@
       "position": 49.3
     },
     {
-      "query": "bergen county apartment loans",
-      "page": "/lending/new-jersey/bergen-county",
+      "query": "hudson county apartment loans",
+      "page": "/lending/new-jersey/hudson-county",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8.6
+    },
+    {
+      "query": "atlanta multifamily loan",
+      "page": "/lending/georgia/atlanta",
       "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 38.5
+      "position": 46.7
     },
     {
-      "query": "dallas apartment loans",
+      "query": "dallas multifamily loan",
       "page": "/lending/texas/dallas",
       "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 28.6
+      "position": 41.1
     },
     {
-      "query": "fix and flip lender new york",
-      "page": "/lending/new-york",
+      "query": "dscr rental loans new york",
+      "page": "/lending/new-york/dscr-loans",
       "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 75.9
+      "position": 27.5
+    },
+    {
+      "query": "fix and flip loans san antonio",
+      "page": "/lending/texas/san-antonio",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 33.9
+    },
+    {
+      "query": "fort worth multifamily loan",
+      "page": "/lending/texas/fort-worth",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 31.4
     },
     {
       "query": "ground up construction loan requirements",
@@ -3660,52 +3715,44 @@
       "position": 18.4
     },
     {
-      "query": "hard money lender hoboken",
-      "page": "/lending/new-jersey/hoboken",
+      "query": "hard money lenders newark",
+      "page": "/lending/new-jersey/newark",
       "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 13.5
+      "position": 20.3
     },
     {
-      "query": "hard money loan vs conventional mortgage",
-      "page": "/compare/hard-money-loans-vs-conventional-mortgages",
+      "query": "home equity lenders brooklyn ny",
+      "page": "/lending/new-york/brooklyn",
       "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 18
+      "position": 77.2
     },
     {
-      "query": "hard money loans smithtown",
-      "page": "/lending/new-york/smithtown",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 5.4
-    },
-    {
-      "query": "houston multifamily loan",
-      "page": "/lending/texas/houston",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 49.9
-    },
-    {
-      "query": "hudson county apartment loans",
-      "page": "/lending/new-jersey/hudson-county",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 8.3
-    },
-    {
-      "query": "atlanta multifamily loan",
-      "page": "/lending/georgia/atlanta",
+      "query": "augusta apartment loans",
+      "page": "/lending/georgia/augusta-richmond-county",
       "clicks": 0,
       "impressions": 14,
       "ctr": 0,
-      "position": 46.5
+      "position": 62
+    },
+    {
+      "query": "augusta commercial mortgage",
+      "page": "/lending/georgia/augusta-richmond-county",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 73.6
+    },
+    {
+      "query": "bergen county apartment loans",
+      "page": "/lending/new-jersey/hudson-county",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 54.3
     },
     {
       "query": "bergen county apartment loans",
@@ -3724,20 +3771,28 @@
       "position": 25.4
     },
     {
-      "query": "dallas multifamily loan",
-      "page": "/lending/texas/dallas",
+      "query": "elizabeth apartment loans",
+      "page": "/lending/new-jersey/elizabeth",
       "clicks": 0,
       "impressions": 14,
       "ctr": 0,
-      "position": 40.5
+      "position": 33.1
     },
     {
-      "query": "fort worth multifamily loan",
-      "page": "/lending/texas/fort-worth",
+      "query": "fix and flip lender new york",
+      "page": "/lending/new-york",
       "clicks": 0,
       "impressions": 14,
       "ctr": 0,
-      "position": 31.4
+      "position": 76.1
+    },
+    {
+      "query": "hamptons ny asset-backed lending",
+      "page": "/lending/new-york",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 65.1
     },
     {
       "query": "hard money fort worth",
@@ -3746,6 +3801,14 @@
       "impressions": 14,
       "ctr": 0,
       "position": 28.9
+    },
+    {
+      "query": "hard money lender hoboken",
+      "page": "/lending/new-jersey/hoboken",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 13.6
     },
     {
       "query": "hard money lenders elizabeth",
@@ -3764,12 +3827,20 @@
       "position": 4.3
     },
     {
-      "query": "home equity lenders brooklyn ny",
-      "page": "/lending/new-york/brooklyn",
+      "query": "harris county property tax lenders",
+      "page": "/lending/texas/harris-county",
       "clicks": 0,
       "impressions": 14,
       "ctr": 0,
-      "position": 77.4
+      "position": 43.2
+    },
+    {
+      "query": "home construction loans savannah ga",
+      "page": "/lending/georgia/savannah",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 60.2
     },
     {
       "query": "asset-based lending atlanta",
@@ -3780,36 +3851,20 @@
       "position": 47.5
     },
     {
-      "query": "atlanta apartment loans",
+      "query": "atlanta investment loan refinance",
       "page": "/lending/georgia/atlanta",
       "clicks": 0,
       "impressions": 13,
       "ctr": 0,
-      "position": 37.5
+      "position": 66.6
     },
     {
-      "query": "augusta apartment loans",
-      "page": "/lending/georgia/augusta-richmond-county",
+      "query": "bridge lenders commercial real estate",
+      "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 13,
       "ctr": 0,
-      "position": 60.4
-    },
-    {
-      "query": "augusta commercial mortgage",
-      "page": "/lending/georgia/augusta-richmond-county",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 73.4
-    },
-    {
-      "query": "bergen county apartment loans",
-      "page": "/lending/new-jersey/hudson-county",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 52.6
+      "position": 85.5
     },
     {
       "query": "dscr loans nj",
@@ -3820,12 +3875,12 @@
       "position": 53
     },
     {
-      "query": "elizabeth apartment loans",
-      "page": "/lending/new-jersey/elizabeth",
+      "query": "fha 40 year loan savannah ga",
+      "page": "/lending/georgia/savannah",
       "clicks": 0,
       "impressions": 13,
       "ctr": 0,
-      "position": 32.7
+      "position": 85.3
     },
     {
       "query": "fix and flip financing for investors",
@@ -3844,20 +3899,12 @@
       "position": 64
     },
     {
-      "query": "hamptons ny asset-backed lending",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 64.6
-    },
-    {
-      "query": "hard money lenders new jersey",
+      "query": "hard money lender new jersey",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 13,
       "ctr": 0,
-      "position": 53.9
+      "position": 53.2
     },
     {
       "query": "hard money loans new jersey",
@@ -3865,15 +3912,7 @@
       "clicks": 0,
       "impressions": 13,
       "ctr": 0,
-      "position": 56.5
-    },
-    {
-      "query": "harris county property tax lenders",
-      "page": "/lending/texas/harris-county",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 42.4
+      "position": 58.2
     },
     {
       "query": "harris county property tax loan",
@@ -3882,6 +3921,14 @@
       "impressions": 13,
       "ctr": 0,
       "position": 47.1
+    },
+    {
+      "query": "houston multifamily loan",
+      "page": "/lending/texas/houston",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 49.7
     },
     {
       "query": "how to apply for a dscr loan",
@@ -3908,22 +3955,6 @@
       "position": 85.4
     },
     {
-      "query": "atlanta investment loan refinance",
-      "page": "/lending/georgia/atlanta",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 66.2
-    },
-    {
-      "query": "bridge lenders commercial real estate",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 85.9
-    },
-    {
       "query": "bridge lending solutions",
       "page": "/loans/bridge",
       "clicks": 0,
@@ -3932,36 +3963,28 @@
       "position": 21
     },
     {
-      "query": "buffalo hard money loans",
-      "page": "/lending/new-york/buffalo",
+      "query": "commercial bridge loan",
+      "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 14.3
+      "position": 8.9
     },
     {
-      "query": "dscr loan long island ny",
-      "page": "/lending/new-york",
+      "query": "dscr calculator",
+      "page": "/tools/dscr-calculator",
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 51.7
+      "position": 15.1
     },
     {
-      "query": "dscr loan nj",
-      "page": "/lending/new-jersey",
+      "query": "fha loans savannah ga",
+      "page": "/lending/georgia/savannah",
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 56.6
-    },
-    {
-      "query": "dscr loans connecticut",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 46.6
+      "position": 76.9
     },
     {
       "query": "fix and flip hard money lender",
@@ -3972,36 +3995,20 @@
       "position": 31.9
     },
     {
+      "query": "fix and flip loan connecticut",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 67.4
+    },
+    {
       "query": "fix and flip loans long island",
       "page": "/lending/new-york/fix-and-flip-loans",
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
       "position": 25
-    },
-    {
-      "query": "fix and flip loans monmouth new jersey",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 27
-    },
-    {
-      "query": "fix and flip loans san antonio",
-      "page": "/lending/texas/san-antonio",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 31.6
-    },
-    {
-      "query": "hard money lender new jersey",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 50.9
     },
     {
       "query": "hard money lender smithtown",
@@ -4021,14 +4028,6 @@
     },
     {
       "query": "hard money loans hoboken",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 29.8
-    },
-    {
-      "query": "hard money loans hoboken",
       "page": "/lending/new-jersey/hoboken",
       "clicks": 0,
       "impressions": 12,
@@ -4036,52 +4035,36 @@
       "position": 11.3
     },
     {
-      "query": "hard money loans vs bridge loans for flipping",
-      "page": "/compare/bridge-loans-vs-hard-money-loans",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 14.7
-    },
-    {
-      "query": "home construction loans savannah ga",
-      "page": "/lending/georgia/savannah",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 59.8
-    },
-    {
-      "query": "asset based lending cherry hill nj",
-      "page": "/lending/new-jersey/cherry-hill",
-      "clicks": 1,
-      "impressions": 11,
-      "ctr": 0.0909,
-      "position": 10
-    },
-    {
-      "query": "asset based lending for real estate",
-      "page": "/answers/asset-based-loan-companies-real-estate-investors",
+      "query": "buffalo hard money loans",
+      "page": "/lending/new-york/buffalo",
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 63.8
+      "position": 14.4
     },
     {
-      "query": "commercial bridge loan",
-      "page": "/loans/bridge",
+      "query": "dscr loan long island ny",
+      "page": "/lending/new-york",
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 9.2
+      "position": 53.2
     },
     {
-      "query": "dscr loan for rental property",
-      "page": "/loans/dscr-rental",
+      "query": "dscr loan nj",
+      "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 46.1
+      "position": 56.8
+    },
+    {
+      "query": "dscr loans connecticut",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 47
     },
     {
       "query": "el paso apartment loans",
@@ -4092,44 +4075,12 @@
       "position": 30.9
     },
     {
-      "query": "fha 40 year loan savannah ga",
-      "page": "/lending/georgia/savannah",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 85.5
-    },
-    {
-      "query": "fha loans savannah ga",
-      "page": "/lending/georgia/savannah",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 77
-    },
-    {
-      "query": "fix and flip bridge loans",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 25
-    },
-    {
       "query": "fix and flip lenders nj",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
       "position": 79.4
-    },
-    {
-      "query": "fix and flip loan connecticut",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 68.2
     },
     {
       "query": "fix and flip loan new york",
@@ -4140,20 +4091,20 @@
       "position": 96
     },
     {
-      "query": "fix and flip loans ct",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 43.2
-    },
-    {
       "query": "fix and flip loans lakewood",
       "page": "/lending/new-jersey/lakewood",
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
       "position": 9.8
+    },
+    {
+      "query": "fix and flip loans monmouth new jersey",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 27.6
     },
     {
       "query": "fix and flip loans union new jersey",
@@ -4164,12 +4115,44 @@
       "position": 60.5
     },
     {
-      "query": "fix & flip hard money loans",
-      "page": "/answers/best-hard-money-lender-fix-and-flip",
+      "query": "asset based lending cherry hill nj",
+      "page": "/lending/new-jersey/cherry-hill",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 10.5
+    },
+    {
+      "query": "asset based lending for real estate",
+      "page": "/answers/asset-based-loan-companies-real-estate-investors",
       "clicks": 0,
       "impressions": 10,
       "ctr": 0,
-      "position": 31.4
+      "position": 64.5
+    },
+    {
+      "query": "brooklyn reverse mortgage",
+      "page": "/lending/new-york/brooklyn",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 79.6
+    },
+    {
+      "query": "commercial real estate bridge loan lenders",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 55.5
+    },
+    {
+      "query": "dscr loan for rental property",
+      "page": "/loans/dscr-rental",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 46.9
     },
     {
       "query": "fix and flip 100% ltc",
@@ -4188,20 +4171,20 @@
       "position": 22.5
     },
     {
+      "query": "fix and flip loans ct",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 43.4
+    },
+    {
       "query": "fix and flip loans new jersey",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 10,
       "ctr": 0,
       "position": 73.3
-    },
-    {
-      "query": "hard money lender long branch",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 19.8
     },
     {
       "query": "hard money lender patchogue",
@@ -4212,12 +4195,12 @@
       "position": 4.7
     },
     {
-      "query": "hard money loans new jersey",
-      "page": "/lending/new-jersey/camden",
+      "query": "hard money loans brooklyn",
+      "page": "/lending/new-york/brooklyn",
       "clicks": 0,
       "impressions": 10,
       "ctr": 0,
-      "position": 46
+      "position": 37.6
     },
     {
       "query": "how to qualify for a dscr loan",
@@ -4226,6 +4209,14 @@
       "impressions": 10,
       "ctr": 0,
       "position": 56.6
+    },
+    {
+      "query": "bridge loan for maturing commercial loan",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 78.8
     },
     {
       "query": "bridge loans connecticut",
@@ -4244,12 +4235,28 @@
       "position": 51.8
     },
     {
-      "query": "fix and flip loans new jersey city",
-      "page": "/lending/new-jersey/jersey-city",
+      "query": "dscr refi",
+      "page": "/blog/brrrr-refinance-into-dscr-loan",
       "clicks": 0,
       "impressions": 9,
       "ctr": 0,
-      "position": 14.4
+      "position": 53.1
+    },
+    {
+      "query": "fix and flip bridge loans",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 24.9
+    },
+    {
+      "query": "fix and flip loans fort worth",
+      "page": "/lending/texas/fort-worth",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 23
     },
     {
       "query": "fix and flip loans new york",
@@ -4268,6 +4275,30 @@
       "position": 32.1
     },
     {
+      "query": "hard money lender long branch",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 16.9
+    },
+    {
+      "query": "hard money lender long branch",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 20
+    },
+    {
+      "query": "hard money lender new jersey",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 40.8
+    },
+    {
       "query": "hard money lenders stamford",
       "page": "/lending/connecticut/stamford",
       "clicks": 0,
@@ -4284,6 +4315,14 @@
       "position": 12.4
     },
     {
+      "query": "hard money loans hoboken",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 33.3
+    },
+    {
       "query": "hard money loans long branch",
       "page": "/lending/new-jersey/ocean-county",
       "clicks": 0,
@@ -4292,12 +4331,52 @@
       "position": 11.2
     },
     {
-      "query": "bridge loan for maturing commercial loan",
+      "query": "hard money loans new jersey",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 47.9
+    },
+    {
+      "query": "hard money loans ocean county nj",
+      "page": "/lending/new-jersey/ocean-county",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "query": "hard money loans vs bridge loans for flipping",
+      "page": "/compare/bridge-loans-vs-hard-money-loans",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 15.1
+    },
+    {
+      "query": "atlanta ga luxury asset loans",
+      "page": "/lending/georgia/atlanta",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 49.3
+    },
+    {
+      "query": "bridge loan for real estate investors",
       "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 79.3
+      "position": 28.1
+    },
+    {
+      "query": "bridge loans commercial real estate",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 85.9
     },
     {
       "query": "bridge loans new jersey",
@@ -4308,22 +4387,6 @@
       "position": 49.5
     },
     {
-      "query": "brooklyn reverse mortgage",
-      "page": "/lending/new-york/brooklyn",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 78.3
-    },
-    {
-      "query": "commercial real estate bridge loan lenders",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 67.6
-    },
-    {
       "query": "connecticut bridge loans",
       "page": "/lending/connecticut",
       "clicks": 0,
@@ -4332,20 +4395,28 @@
       "position": 60
     },
     {
-      "query": "dscr lenders newark",
-      "page": "/lending/new-jersey/newark",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 19.6
-    },
-    {
       "query": "dscr loans new jersey",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
       "position": 54.1
+    },
+    {
+      "query": "fix and flip loans essex new jersey",
+      "page": "/lending/new-jersey/essex-county",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 14.5
+    },
+    {
+      "query": "fix and flip loans middlesex new jersey",
+      "page": "/lending/new-jersey/middlesex-county",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.3
     },
     {
       "query": "fix and flip loans savannah",
@@ -4372,30 +4443,6 @@
       "position": 45.1
     },
     {
-      "query": "hard money lender long branch",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 16.6
-    },
-    {
-      "query": "hard money lender new jersey",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 40.1
-    },
-    {
-      "query": "hard money lender new york",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 38.8
-    },
-    {
       "query": "hard money lenders savannah",
       "page": "/lending/georgia/savannah",
       "clicks": 0,
@@ -4412,14 +4459,6 @@
       "position": 61.5
     },
     {
-      "query": "hard money loans brooklyn",
-      "page": "/lending/new-york/brooklyn",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 36.9
-    },
-    {
       "query": "hard money loans hoboken",
       "page": "/lending/new-jersey/lakewood",
       "clicks": 0,
@@ -4428,12 +4467,28 @@
       "position": 40.8
     },
     {
-      "query": "hard money loans ocean county nj",
-      "page": "/lending/new-jersey/ocean-county",
+      "query": "hard money loans jersey shore",
+      "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 10.8
+      "position": 42.4
+    },
+    {
+      "query": "hard money loans nj",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 60.9
+    },
+    {
+      "query": "home loans brooklyn ny",
+      "page": "/lending/new-york/brooklyn",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 60.5
     },
     {
       "query": "housing loan savannah ga",
@@ -4442,14 +4497,6 @@
       "impressions": 8,
       "ctr": 0,
       "position": 61.8
-    },
-    {
-      "query": "investment property loans richmond hill ga",
-      "page": "/lending/georgia/augusta-richmond-county",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 47.5
     },
     {
       "query": "asset based lending cherry hill nj",
@@ -4468,28 +4515,36 @@
       "position": 74.7
     },
     {
-      "query": "atlanta ga luxury asset loans",
-      "page": "/lending/georgia/atlanta",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 48.7
-    },
-    {
-      "query": "bridge loans commercial real estate",
+      "query": "bridge loan commercial real estate",
       "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 85.6
+      "position": 88.9
     },
     {
-      "query": "bridge loans for fix and flip",
+      "query": "bridge loans ct",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 64
+    },
+    {
+      "query": "bridge loans for commercial real estate",
       "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 22.6
+      "position": 92.6
+    },
+    {
+      "query": "commercial bridge loans",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.9
     },
     {
       "query": "commercial real estate debt advisory new jersey",
@@ -4500,12 +4555,36 @@
       "position": 5.3
     },
     {
+      "query": "construction loan cost",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 71.7
+    },
+    {
+      "query": "construction to perm loan calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 68.1
+    },
+    {
       "query": "danbury hard money lender",
       "page": "/lending/connecticut",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
       "position": 19
+    },
+    {
+      "query": "dscr lenders newark",
+      "page": "/lending/new-jersey/newark",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 19.6
     },
     {
       "query": "dscr loan appraisal cost akron ohio",
@@ -4548,14 +4627,6 @@
       "position": 68.7
     },
     {
-      "query": "dscr refi",
-      "page": "/blog/brrrr-refinance-into-dscr-loan",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 52.7
-    },
-    {
       "query": "essex county apartment loans",
       "page": "/lending/new-jersey",
       "clicks": 0,
@@ -4564,12 +4635,12 @@
       "position": 87.6
     },
     {
-      "query": "fix and flip hard money lenders",
+      "query": "fix & flip hard money loans",
       "page": "/answers/best-hard-money-lender-fix-and-flip",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 21.9
+      "position": 35
     },
     {
       "query": "fix and flip lenders nj",
@@ -4604,20 +4675,20 @@
       "position": 22.6
     },
     {
-      "query": "fix and flip loans middlesex new jersey",
-      "page": "/lending/new-jersey/middlesex-county",
+      "query": "fix and flip loans new jersey city",
+      "page": "/lending/new-jersey/jersey-city",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 6
+      "position": 14.6
     },
     {
-      "query": "hard money lender atlantic city",
-      "page": "/lending/new-jersey/camden",
+      "query": "hard money lender new york",
+      "page": "/lending/new-york",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 27.9
+      "position": 38.3
     },
     {
       "query": "hard money lender vs traditional mortgage",
@@ -4628,12 +4699,20 @@
       "position": 18.4
     },
     {
+      "query": "hard money lenders in new jersey",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 57
+    },
+    {
       "query": "hard money lenders new jersey",
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 41.6
+      "position": 42.1
     },
     {
       "query": "hard money loans atlantic city",
@@ -4645,11 +4724,11 @@
     },
     {
       "query": "hard money loans jersey shore",
-      "page": "/lending/new-jersey",
+      "page": "/lending/new-jersey/lakewood",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 42.6
+      "position": 77.6
     },
     {
       "query": "hard money loans new haven",
@@ -4658,14 +4737,6 @@
       "impressions": 7,
       "ctr": 0,
       "position": 26.9
-    },
-    {
-      "query": "hard money loans nj",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 58.4
     },
     {
       "query": "hard money new jersey",
@@ -4684,28 +4755,12 @@
       "position": 62.1
     },
     {
-      "query": "home loans brooklyn ny",
-      "page": "/lending/new-york/brooklyn",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 59.6
-    },
-    {
       "query": "houston investment property loans",
       "page": "/lending/texas/houston",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
       "position": 32.3
-    },
-    {
-      "query": "investment property loan fort worth",
-      "page": "/lending/texas/fort-worth",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 30.7
     },
     {
       "query": "asset based lending cherry hill nj",
@@ -4732,28 +4787,12 @@
       "position": 41.2
     },
     {
-      "query": "bridge loan commercial real estate",
-      "page": "/loans/bridge",
+      "query": "bridging loan calculator",
+      "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 89
-    },
-    {
-      "query": "bridge loans for commercial real estate",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 91.7
-    },
-    {
-      "query": "bridge loans for seasonal flipping",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 11.8
+      "position": 60.2
     },
     {
       "query": "brio at lookout san antonio tx debt information",
@@ -4764,6 +4803,14 @@
       "position": 60.3
     },
     {
+      "query": "builders loan calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 45.5
+    },
+    {
       "query": "connecticut bridge loan",
       "page": "/lending/connecticut",
       "clicks": 0,
@@ -4772,20 +4819,20 @@
       "position": 58.8
     },
     {
-      "query": "construction loan cost",
+      "query": "construction loan repayment calculator",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 71.5
+      "position": 30.8
     },
     {
-      "query": "construction to perm loan calculator",
-      "page": "/tools/construction-loan-calculator",
+      "query": "construction loans camden county",
+      "page": "/lending/new-jersey/camden-county",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 68
+      "position": 76
     },
     {
       "query": "construction to permanent loan calculator",
@@ -4794,6 +4841,22 @@
       "impressions": 6,
       "ctr": 0,
       "position": 37.7
+    },
+    {
+      "query": "dscr loan no income verification",
+      "page": "/answers/best-dscr-lender-no-income-verification",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 15.5
+    },
+    {
+      "query": "dscr loan rental property",
+      "page": "/loans/dscr-rental",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 63.2
     },
     {
       "query": "dscr rental loans connecticut",
@@ -4810,6 +4873,14 @@
       "impressions": 6,
       "ctr": 0,
       "position": 87.2
+    },
+    {
+      "query": "fix and flip hard money lenders",
+      "page": "/answers/best-hard-money-lender-fix-and-flip",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 21.3
     },
     {
       "query": "fix and flip lenders ct",
@@ -4844,22 +4915,6 @@
       "position": 70.2
     },
     {
-      "query": "fix and flip loans brandywine",
-      "page": "/loans/fix-and-flip",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 45
-    },
-    {
-      "query": "fix and flip loans essex new jersey",
-      "page": "/lending/new-jersey/essex-county",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 13
-    },
-    {
       "query": "fix and flip loans middletown",
       "page": "/lending/new-jersey/middletown",
       "clicks": 0,
@@ -4882,14 +4937,6 @@
       "impressions": 6,
       "ctr": 0,
       "position": 45.5
-    },
-    {
-      "query": "fix and flip loans paterson",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 29
     },
     {
       "query": "fix and flip loans westchester new york",
@@ -4916,12 +4963,36 @@
       "position": 34.2
     },
     {
-      "query": "hard money fix and flip loans",
-      "page": "/answers/best-hard-money-lender-fix-and-flip",
+      "query": "hard money for luxury flips jersey shore",
+      "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 19.7
+      "position": 60.5
+    },
+    {
+      "query": "hard money lender atlantic city",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 29.2
+    },
+    {
+      "query": "hard money lender kingston",
+      "page": "/lending/new-york/kingston",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 2.8
+    },
+    {
+      "query": "hard money lender nj",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 67.2
     },
     {
       "query": "hard money lenders avalon nj",
@@ -4932,20 +5003,28 @@
       "position": 67
     },
     {
-      "query": "hard money lenders connecticut",
-      "page": "/lending/connecticut",
+      "query": "hard money lenders avalon nj",
+      "page": "/lending/new-jersey/lakewood",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 41.3
+      "position": 88.7
     },
     {
-      "query": "hard money lenders in new jersey",
+      "query": "hard money lenders brooklyn",
+      "page": "/lending/new-york/brooklyn",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 42.2
+    },
+    {
+      "query": "hard money lenders in nj",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 54.3
+      "position": 30.3
     },
     {
       "query": "hard money lenders jersey city",
@@ -4956,28 +5035,28 @@
       "position": 32.2
     },
     {
-      "query": "hard money lenders nj",
+      "query": "hard money loans nj",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 38.8
+    },
+    {
+      "query": "hard money loans ocean county nj",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 64.7
+    },
+    {
+      "query": "hard money loans ocean county nj",
       "page": "/lending/new-jersey/lakewood",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 80.3
-    },
-    {
-      "query": "hard money lenders suffolk county",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 24.5
-    },
-    {
-      "query": "hard money loans jersey shore",
-      "page": "/lending/new-jersey/lakewood",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 77.5
+      "position": 82.5
     },
     {
       "query": "hard money loans patchogue",
@@ -4994,38 +5073,6 @@
       "impressions": 6,
       "ctr": 0,
       "position": 56.8
-    },
-    {
-      "query": "investment property dscr loan queens ny",
-      "page": "/lending/new-york/dscr-loans",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 35
-    },
-    {
-      "query": "investment property loans atlantic city",
-      "page": "/lending/new-jersey/middlesex-county",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 83.7
-    },
-    {
-      "query": "investment property loans columbus ga",
-      "page": "/lending/georgia/columbus-ga",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 16.3
-    },
-    {
-      "query": "investment property loans near me",
-      "page": "/lending/new-york/brooklyn",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 23
     },
     {
       "query": "arlington multifamily loan",
@@ -5084,36 +5131,44 @@
       "position": 59.4
     },
     {
-      "query": "best short-term fix and flip financing for rehabs",
-      "page": "/loans/fix-and-flip",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 44.6
-    },
-    {
-      "query": "bridge loan for real estate investors",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 31.8
-    },
-    {
-      "query": "bridge loans ct",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 64.8
-    },
-    {
-      "query": "bridging loan calculator",
+      "query": "bridge loan rates",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 60.8
+      "position": 81
+    },
+    {
+      "query": "bridge loans for fix and flip",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 22.8
+    },
+    {
+      "query": "bridge loans for investment property",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 54
+    },
+    {
+      "query": "bridge loans for seasonal flipping",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 11.4
+    },
+    {
+      "query": "building loan calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 70
     },
     {
       "query": "cash out refinance savannah ga",
@@ -5122,14 +5177,6 @@
       "impressions": 5,
       "ctr": 0,
       "position": 54.4
-    },
-    {
-      "query": "commercial bridge loans",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 8.6
     },
     {
       "query": "commercial hard money lenders new york",
@@ -5146,14 +5193,6 @@
       "impressions": 5,
       "ctr": 0,
       "position": 63.2
-    },
-    {
-      "query": "construction loans camden county",
-      "page": "/lending/new-jersey/camden-county",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 73.8
     },
     {
       "query": "ct hard money lenders",
@@ -5196,12 +5235,12 @@
       "position": 19.4
     },
     {
-      "query": "dscr loan no income verification",
-      "page": "/answers/best-dscr-lender-no-income-verification",
+      "query": "dscr loan refinance",
+      "page": "/blog/brrrr-refinance-into-dscr-loan",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 10.8
+      "position": 46.4
     },
     {
       "query": "dscr loans ct",
@@ -5210,6 +5249,14 @@
       "impressions": 5,
       "ctr": 0,
       "position": 54
+    },
+    {
+      "query": "fha lender brooklyn",
+      "page": "/lending/new-york/brooklyn",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 76
     },
     {
       "query": "fix and flip bridge loans new york",
@@ -5244,20 +5291,12 @@
       "position": 67
     },
     {
-      "query": "fix and flip loans fort worth",
-      "page": "/lending/texas/fort-worth",
+      "query": "fix and flip loans brooklyn",
+      "page": "/lending/new-york/brooklyn",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 21.8
-    },
-    {
-      "query": "fix and flip loans hartford",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 34.4
+      "position": 37.8
     },
     {
       "query": "fix and flip loans long island",
@@ -5300,20 +5339,12 @@
       "position": 59.4
     },
     {
-      "query": "hard money for luxury flips jersey shore",
-      "page": "/lending/new-jersey",
+      "query": "hard money fix and flip loans",
+      "page": "/answers/best-hard-money-lender-fix-and-flip",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 54.2
-    },
-    {
-      "query": "hard money lender kingston",
-      "page": "/lending/new-york/kingston",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 2.8
+      "position": 20
     },
     {
       "query": "hard money lender new rochelle",
@@ -5322,14 +5353,6 @@
       "impressions": 5,
       "ctr": 0,
       "position": 41
-    },
-    {
-      "query": "hard money lender nj",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 63.8
     },
     {
       "query": "hard money lender patchogue",
@@ -5348,12 +5371,12 @@
       "position": 43.8
     },
     {
-      "query": "hard money lenders avalon nj",
-      "page": "/lending/new-jersey/lakewood",
+      "query": "hard money lenders connecticut",
+      "page": "/lending/connecticut",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 89.6
+      "position": 40.8
     },
     {
       "query": "hard money lenders hempstead",
@@ -5372,44 +5395,20 @@
       "position": 47.4
     },
     {
+      "query": "hard money lenders suffolk county",
+      "page": "/lending/new-york",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 24.2
+    },
+    {
       "query": "hard money lenders syracuse ny",
       "page": "/lending/new-york",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
       "position": 31.8
-    },
-    {
-      "query": "hard money loans new york",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 44.6
-    },
-    {
-      "query": "hard money loans nj",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 37.8
-    },
-    {
-      "query": "hard money loans ocean county nj",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 66
-    },
-    {
-      "query": "hard money loans ocean county nj",
-      "page": "/lending/new-jersey/lakewood",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 82.8
     },
     {
       "query": "hard money loans smithtown",
@@ -5508,6 +5507,14 @@
       "position": 76.8
     },
     {
+      "query": "assetcc.com",
+      "page": "/portal",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
       "query": "assetlife",
       "page": "/portal",
       "clicks": 0,
@@ -5516,12 +5523,20 @@
       "position": 92.8
     },
     {
-      "query": "bridge financing for house flipping",
-      "page": "/loans/bridge",
+      "query": "best hard money lenders nj for house flips.",
+      "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 25.3
+      "position": 1
+    },
+    {
+      "query": "best short-term fix and flip financing for rehabs",
+      "page": "/loans/fix-and-flip",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 47.3
     },
     {
       "query": "bridge lenders",
@@ -5548,28 +5563,12 @@
       "position": 30.3
     },
     {
-      "query": "bridge loan rates",
-      "page": "/tools/bridge-loan-calculator",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 80
-    },
-    {
       "query": "bridge loan refinance investment property",
       "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 24.8
-    },
-    {
-      "query": "bridge loans for investment property",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 44.5
     },
     {
       "query": "bridge loans new jersey",
@@ -5604,20 +5603,20 @@
       "position": 20.8
     },
     {
-      "query": "connecticut hard money lenders",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 42.3
-    },
-    {
       "query": "construction loans camden county",
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 95
+    },
+    {
+      "query": "construction loans cherry hill",
+      "page": "/lending/new-jersey/cherry-hill",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 84.3
     },
     {
       "query": "distressed investment property fort worth",
@@ -5636,14 +5635,6 @@
       "position": 64.3
     },
     {
-      "query": "dscr calculator real estate",
-      "page": "/tools/dscr-calculator",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 22
-    },
-    {
       "query": "dscr interest only loan calculator",
       "page": "/tools/dscr-calculator",
       "clicks": 0,
@@ -5658,22 +5649,6 @@
       "impressions": 4,
       "ctr": 0,
       "position": 46
-    },
-    {
-      "query": "dscr loan refinance",
-      "page": "/blog/brrrr-refinance-into-dscr-loan",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 45.5
-    },
-    {
-      "query": "dscr loan rental property",
-      "page": "/loans/dscr-rental",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 57.5
     },
     {
       "query": "dscr loans jersey city",
@@ -5725,6 +5700,14 @@
     },
     {
       "query": "fix and flip lenders new jersey",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 82.8
+    },
+    {
+      "query": "fix and flip lenders new jersey",
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
       "impressions": 4,
@@ -5764,12 +5747,28 @@
       "position": 83
     },
     {
-      "query": "fix and flip loans brooklyn",
-      "page": "/lending/new-york/brooklyn",
+      "query": "fix and flip loans austin",
+      "page": "/lending/texas/austin",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 31.8
+      "position": 35.3
+    },
+    {
+      "query": "fix and flip loans brandywine",
+      "page": "/loans/fix-and-flip",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 45
+    },
+    {
+      "query": "fix and flip loans hartford",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 33.5
     },
     {
       "query": "fix and flip loans jersey city",
@@ -5778,6 +5777,14 @@
       "impressions": 4,
       "ctr": 0,
       "position": 71.3
+    },
+    {
+      "query": "fix and flip loans paterson",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 30.8
     },
     {
       "query": "fix to rent loans nj",
@@ -5796,6 +5803,22 @@
       "position": 45
     },
     {
+      "query": "hard money for land development nj shore",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 56.5
+    },
+    {
+      "query": "hard money for land development nj shore",
+      "page": "/lending/new-jersey/lakewood",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 82
+    },
+    {
       "query": "hard money jersey city",
       "page": "/lending/new-jersey",
       "clicks": 0,
@@ -5812,6 +5835,14 @@
       "position": 26.3
     },
     {
+      "query": "hard money lender nj",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 44.8
+    },
+    {
       "query": "hard money lender smithtown",
       "page": "/lending/new-york",
       "clicks": 0,
@@ -5820,28 +5851,12 @@
       "position": 22.3
     },
     {
-      "query": "hard money lenders brooklyn",
-      "page": "/lending/new-york/brooklyn",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 41.5
-    },
-    {
       "query": "hard money lenders essex new jersey",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 62.5
-    },
-    {
-      "query": "hard money lenders in nj",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 45
     },
     {
       "query": "hard money lenders jersey city",
@@ -5900,6 +5915,30 @@
       "position": 23.8
     },
     {
+      "query": "hard money loans new york",
+      "page": "/lending/new-york",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 45
+    },
+    {
+      "query": "hard money loans ocean city nj",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 67
+    },
+    {
+      "query": "hard money loans ocean city nj",
+      "page": "/lending/new-jersey/ocean-county",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 34.5
+    },
+    {
       "query": "hard money loans ocean county nj",
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
@@ -5924,20 +5963,20 @@
       "position": 19
     },
     {
+      "query": "home construction loan calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 49
+    },
+    {
       "query": "investflip",
       "page": "/",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 56.5
-    },
-    {
-      "query": "investment property loans richmond hill ga",
-      "page": "/lending/georgia",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 79.5
     },
     {
       "query": "asset lift",
@@ -6092,12 +6131,12 @@
       "position": 15.3
     },
     {
-      "query": "assetcc.com",
-      "page": "/portal",
+      "query": "atlanta private lending",
+      "page": "/lending/georgia/atlanta",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 7.3
+      "position": 47
     },
     {
       "query": "best free dscr calculator",
@@ -6108,28 +6147,20 @@
       "position": 29.3
     },
     {
-      "query": "best hard money lenders nj for house flips.",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "query": "bridge loan for a family office until a portfolio company exit in a few years",
+      "query": "bridge financing for house flipping",
       "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 6.3
+      "position": 23.7
     },
     {
-      "query": "bridge loan for fix and flip",
-      "page": "/loans/bridge",
+      "query": "bridge loan costs",
+      "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 51
+      "position": 75
     },
     {
       "query": "bridge loan payment calculator",
@@ -6140,28 +6171,20 @@
       "position": 45
     },
     {
+      "query": "bridge loan rate",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 76
+    },
+    {
       "query": "bridge loan rates today",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 81.3
-    },
-    {
-      "query": "bridge loans for fix and flip investors",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 26.7
-    },
-    {
-      "query": "building loan calculator",
-      "page": "/tools/construction-loan-calculator",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 69
     },
     {
       "query": "cash out refi richmond hill ga",
@@ -6196,6 +6219,14 @@
       "position": 57.7
     },
     {
+      "query": "connecticut hard money lenders",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 41
+    },
+    {
       "query": "construction loan affordability calculator",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
@@ -6204,12 +6235,12 @@
       "position": 69.7
     },
     {
-      "query": "construction loans cherry hill",
-      "page": "/lending/new-jersey/cherry-hill",
+      "query": "construction loan estimator",
+      "page": "/tools/construction-loan-calculator",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 84.3
+      "position": 72.7
     },
     {
       "query": "construction loans ocean city nj",
@@ -6218,6 +6249,14 @@
       "impressions": 3,
       "ctr": 0,
       "position": 60
+    },
+    {
+      "query": "cre bridge loans",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 92
     },
     {
       "query": "current bridge loan rates",
@@ -6242,6 +6281,14 @@
       "impressions": 3,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "query": "dscr calculator real estate",
+      "page": "/tools/dscr-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 28.3
     },
     {
       "query": "dscr lenders augusta",
@@ -6340,14 +6387,6 @@
       "position": 76.7
     },
     {
-      "query": "fix and flip lenders new jersey",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 84.7
-    },
-    {
       "query": "fix and flip loan new york",
       "page": "/",
       "clicks": 0,
@@ -6380,14 +6419,6 @@
       "position": 17
     },
     {
-      "query": "fix and flip loans austin",
-      "page": "/lending/texas/austin",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 33.7
-    },
-    {
       "query": "fix and flip loans bergen new jersey",
       "page": "/lending/new-jersey/newark",
       "clicks": 0,
@@ -6396,28 +6427,12 @@
       "position": 73
     },
     {
-      "query": "fix and flip loans brooklyn",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 79
-    },
-    {
       "query": "fix and flip loans essex new jersey",
       "page": "/lending/new-jersey/fix-and-flip-loans",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 16
-    },
-    {
-      "query": "fix and flip loans houston",
-      "page": "/lending/texas/houston",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 30.3
     },
     {
       "query": "fix and flip loans jackson",
@@ -6540,22 +6555,6 @@
       "position": 20.3
     },
     {
-      "query": "hard money for land development nj shore",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 57
-    },
-    {
-      "query": "hard money for land development nj shore",
-      "page": "/lending/new-jersey/lakewood",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 82.3
-    },
-    {
       "query": "hard money lender atlantic city",
       "page": "/lending/new-jersey",
       "clicks": 0,
@@ -6578,14 +6577,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 34.7
-    },
-    {
-      "query": "hard money lender nj",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 43.7
     },
     {
       "query": "hard money lender white plains",
@@ -6612,12 +6603,12 @@
       "position": 21
     },
     {
-      "query": "hard money lenders in connecticut",
-      "page": "/lending/connecticut",
+      "query": "hard money lenders in new jersey",
+      "page": "/lending/new-jersey/camden",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 40.3
+      "position": 45
     },
     {
       "query": "hard money lenders middletown",
@@ -6634,6 +6625,14 @@
       "impressions": 3,
       "ctr": 0,
       "position": 5.7
+    },
+    {
+      "query": "hard money lenders nj",
+      "page": "/lending/new-jersey/lakewood",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 73.7
     },
     {
       "query": "hard money lenders savannah ga",
@@ -6684,28 +6683,20 @@
       "position": 3
     },
     {
-      "query": "hard money loans ocean city nj",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 66.3
-    },
-    {
-      "query": "hard money loans ocean city nj",
-      "page": "/lending/new-jersey/ocean-county",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 33.7
-    },
-    {
       "query": "hard money new york",
       "page": "/lending/new-york",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 40.3
+    },
+    {
+      "query": "home construction loans calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 41
     },
     {
       "query": "how does asset based lending structure loans for real estate investors?",
@@ -6716,12 +6707,20 @@
       "position": 7
     },
     {
-      "query": "investment property loan near me",
-      "page": "/lending/new-york/brooklyn",
+      "query": "apartment loan store",
+      "page": "/lending/texas/san-antonio",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 27.7
+      "position": 38
+    },
+    {
+      "query": "archerfield funding",
+      "page": "/lending/georgia/atlanta",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 76
     },
     {
       "query": "asset based commercial real estate loans",
@@ -6868,14 +6867,6 @@
       "position": 47.5
     },
     {
-      "query": "atlanta private lending",
-      "page": "/lending/georgia/atlanta",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 46.5
-    },
-    {
       "query": "back calculate price for dscr loan from rental income",
       "page": "/blog/how-to-back-into-purchase-price-from-rent-dscr",
       "clicks": 0,
@@ -6916,12 +6907,20 @@
       "position": 64
     },
     {
-      "query": "bridge loan costs",
-      "page": "/tools/bridge-loan-calculator",
+      "query": "bridge loan for a family office until a portfolio company exit in a few years",
+      "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 78.5
+      "position": 6
+    },
+    {
+      "query": "bridge loan for fix and flip",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 49
     },
     {
       "query": "bridge loan for investment property",
@@ -6997,14 +6996,6 @@
     },
     {
       "query": "builder loan calculator",
-      "page": "/tools/construction-loan-calculator",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 63
-    },
-    {
-      "query": "builders loan calculator",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
       "impressions": 2,
@@ -7156,6 +7147,14 @@
       "position": 64.5
     },
     {
+      "query": "construction loan budget",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 80.5
+    },
+    {
       "query": "construction loan calculator with land",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
@@ -7178,6 +7177,22 @@
       "impressions": 2,
       "ctr": 0,
       "position": 77
+    },
+    {
+      "query": "construction loan interest calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 45
+    },
+    {
+      "query": "construction loan payment calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 68.5
     },
     {
       "query": "construction loan pre approval calculator",
@@ -7210,14 +7225,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 75.5
-    },
-    {
-      "query": "cre bridge loans",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 91
     },
     {
       "query": "debt raising new york ny",
@@ -7268,6 +7275,22 @@
       "position": 41.5
     },
     {
+      "query": "dscr lenders new york city",
+      "page": "/lending/new-york",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 72
+    },
+    {
+      "query": "dscr loan 85 ltv",
+      "page": "/loans/dscr-rental",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 55
+    },
+    {
       "query": "dscr loan austin",
       "page": "/lending/texas/austin",
       "clicks": 0,
@@ -7290,6 +7313,14 @@
       "impressions": 2,
       "ctr": 0,
       "position": 57.5
+    },
+    {
+      "query": "dscr loan no credit check",
+      "page": "/answers/best-dscr-lender-no-income-verification",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 67
     },
     {
       "query": "dscr loan queens ny",
@@ -7372,28 +7403,12 @@
       "position": 28
     },
     {
-      "query": "fha lender brooklyn",
-      "page": "/lending/new-york/brooklyn",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 76.5
-    },
-    {
       "query": "finance rates on bridging loans",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 77
-    },
-    {
-      "query": "fix and flip bridge financing",
-      "page": "/loans/bridge",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 23.5
     },
     {
       "query": "fix and flip financing calculator",
@@ -7484,12 +7499,28 @@
       "position": 14
     },
     {
+      "query": "fix and flip loans brooklyn",
+      "page": "/lending/new-york",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 75.5
+    },
+    {
       "query": "fix and flip loans caldwell",
       "page": "/loans/fix-and-flip",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 45.5
+    },
+    {
+      "query": "fix and flip loans in georgia",
+      "page": "/lending/georgia",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 41.5
     },
     {
       "query": "fix and flip loans jersey city",
@@ -7708,6 +7739,14 @@
       "position": 94.5
     },
     {
+      "query": "hard money for luxury flips jersey shore",
+      "page": "/lending/new-jersey/west-new-york",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 37.5
+    },
+    {
       "query": "hard money lender islip",
       "page": "/lending/new-york/brooklyn",
       "clicks": 0,
@@ -7748,12 +7787,28 @@
       "position": 26.5
     },
     {
-      "query": "hard money lenders in new jersey",
+      "query": "hard money lenders in connecticut",
+      "page": "/lending/connecticut",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 42
+    },
+    {
+      "query": "hard money lenders in nj",
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 43
+      "position": 44
+    },
+    {
+      "query": "hard money lenders in savannah ga",
+      "page": "/lending/georgia/savannah",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 34.5
     },
     {
       "query": "hard money lenders nassau county",
@@ -7820,14 +7875,6 @@
       "position": 44.5
     },
     {
-      "query": "hard money loans atlantic city",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 24
-    },
-    {
       "query": "hard money loans atlantic county nj",
       "page": "/lending/new-jersey",
       "clicks": 0,
@@ -7842,14 +7889,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 6
-    },
-    {
-      "query": "hard money loans new jersey",
-      "page": "/lending/new-jersey/lakewood",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 81
     },
     {
       "query": "hard money loans new york city",
@@ -7908,12 +7947,20 @@
       "position": 39
     },
     {
-      "query": "home construction loan calculator",
+      "query": "home building loan calculator",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 69
+      "position": 67.5
+    },
+    {
+      "query": "home improvements loan calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
     },
     {
       "query": "houston luxury asset loan",
@@ -7930,14 +7977,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 23.5
-    },
-    {
-      "query": "how do you calculate dscr on a rental property?",
-      "page": "/tools/dscr-calculator",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 2.5
     },
     {
       "query": "how much do fix and flip loans cost",
@@ -7972,6 +8011,22 @@
       "position": 70.5
     },
     {
+      "query": "how texas clients borrow",
+      "page": "/lending/texas",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 83
+    },
+    {
+      "query": "how to apply for dscr loan",
+      "page": "/blog/how-to-qualify-for-dscr-loan",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 77
+    },
+    {
       "query": "interest rate on bridge loan",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
@@ -7988,44 +8043,12 @@
       "position": 46
     },
     {
-      "query": "investment property loans georgia",
-      "page": "/lending/georgia",
+      "query": "investment property dscr loan queens ny",
+      "page": "/lending/new-york/dscr-loans",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 83.5
-    },
-    {
-      "query": "investment property loans georgia",
-      "page": "/lending/georgia/atlanta",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 57
-    },
-    {
-      "query": "investment property loans new york",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 65.5
-    },
-    {
-      "query": "investment property loans nj",
-      "page": "/lending/new-jersey",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 97.5
-    },
-    {
-      "query": "investment property loans nj",
-      "page": "/lending/new-jersey/newark",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 70.5
+      "position": 33.5
     },
     {
       "query": "6 figure asset loan",
@@ -8068,12 +8091,28 @@
       "position": 21
     },
     {
+      "query": "access point financial",
+      "page": "/lending/georgia",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 86
+    },
+    {
       "query": "acquisition bridge loan",
       "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 15
+    },
+    {
+      "query": "adaptable lending",
+      "page": "/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "query": "allstar lending legit",
@@ -8106,6 +8145,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 66
+    },
+    {
+      "query": "archerfield funding",
+      "page": "/lending/georgia",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 63
     },
     {
       "query": "are there hard money lenders in atlanta that finance 100% of the cost?",
@@ -8226,6 +8273,70 @@
       "impressions": 1,
       "ctr": 0,
       "position": 18
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey/camden",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 49
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey/cherry-hill",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 73
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey/elizabeth",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 70
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey/jersey-city",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 32
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey/lakewood",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 74
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey/middlesex-county",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 62
+    },
+    {
+      "query": "asset based lending jersey city",
+      "page": "/lending/new-jersey/newark",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 75
     },
     {
       "query": "asset based lending llc hoboken nj",
@@ -8356,38 +8467,6 @@
       "position": 8
     },
     {
-      "query": "asset link capital",
-      "page": "/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 55
-    },
-    {
-      "query": "asset link capital contact number",
-      "page": "/contact",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 35
-    },
-    {
-      "query": "asset link financial",
-      "page": "/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 82
-    },
-    {
-      "query": "asset link financial",
-      "page": "/portal",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 98
-    },
-    {
       "query": "asset-based lending for real estate investors",
       "page": "/answers/asset-based-loan-companies-real-estate-investors",
       "clicks": 0,
@@ -8402,6 +8481,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 70
+    },
+    {
+      "query": "asset-based solution",
+      "page": "/answers/asset-based-loan-companies-real-estate-investors",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 73
     },
     {
       "query": "assetfin",
@@ -8476,14 +8563,6 @@
       "position": 1
     },
     {
-      "query": "best hard money lenders in nj",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 45
-    },
-    {
       "query": "bridge amount",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
@@ -8514,6 +8593,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 38
+    },
+    {
+      "query": "bridge loan cost",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64
     },
     {
       "query": "bridge loan financing rates",
@@ -8548,6 +8635,14 @@
       "position": 29
     },
     {
+      "query": "bridge loan interest",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 81
+    },
+    {
       "query": "bridge loan investing",
       "page": "/loans/bridge",
       "clicks": 0,
@@ -8564,20 +8659,20 @@
       "position": 22
     },
     {
+      "query": "bridge loan new jersey",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64
+    },
+    {
       "query": "bridge loan nj",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 68
-    },
-    {
-      "query": "bridge loan rate",
-      "page": "/tools/bridge-loan-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 74
     },
     {
       "query": "bridge loan rates and fees",
@@ -8610,6 +8705,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 37
+    },
+    {
+      "query": "bridge loans for fix and flip investors",
+      "page": "/loans/bridge",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25
     },
     {
       "query": "bridge loans for flipping houses",
@@ -8668,6 +8771,14 @@
       "position": 12
     },
     {
+      "query": "bridging loan cost",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67
+    },
+    {
       "query": "bridging loan quote",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
@@ -8690,6 +8801,30 @@
       "impressions": 1,
       "ctr": 0,
       "position": 53
+    },
+    {
+      "query": "bridging loans cost",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 74
+    },
+    {
+      "query": "bridging loans inessex",
+      "page": "/lending/new-jersey/essex-county",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 34
+    },
+    {
+      "query": "bridging loans near me",
+      "page": "/lending/new-york/brooklyn",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 71
     },
     {
       "query": "bridging loans quotes",
@@ -8724,6 +8859,14 @@
       "position": 65
     },
     {
+      "query": "building loan payment calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67
+    },
+    {
       "query": "building loans calculator",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
@@ -8746,6 +8889,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2
+    },
+    {
+      "query": "calculate bridge loan",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 61
     },
     {
       "query": "calculate construction loan payment",
@@ -8794,6 +8945,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 62
+    },
+    {
+      "query": "certified funding",
+      "page": "/lending/texas/dallas",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 69
     },
     {
       "query": "charleston fix and flip financing options",
@@ -8892,14 +9051,6 @@
       "position": 75
     },
     {
-      "query": "connecticut hard money",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 42
-    },
-    {
       "query": "connecticut hard money loans",
       "page": "/lending/connecticut",
       "clicks": 0,
@@ -8956,28 +9107,20 @@
       "position": 61
     },
     {
+      "query": "construction loan cost calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64
+    },
+    {
       "query": "construction loan estimate example",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 66
-    },
-    {
-      "query": "construction loan estimator",
-      "page": "/tools/construction-loan-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 72
-    },
-    {
-      "query": "construction loan interest calculator",
-      "page": "/tools/construction-loan-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 67
     },
     {
       "query": "construction loan interest rate calculator",
@@ -8996,12 +9139,20 @@
       "position": 69
     },
     {
-      "query": "construction loan payment calculator",
+      "query": "construction loan payment estimator",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 68
+      "position": 74
+    },
+    {
+      "query": "construction loan rate calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 65
     },
     {
       "query": "construction loan rates calculator",
@@ -9068,6 +9219,14 @@
       "position": 73
     },
     {
+      "query": "cost of a bridge loan",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67
+    },
+    {
       "query": "cost of a bridging loan",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
@@ -9090,22 +9249,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 69
-    },
-    {
-      "query": "davis penn mortgage",
-      "page": "/lending/texas/houston",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 53
-    },
-    {
-      "query": "davis-penn mortgage co",
-      "page": "/lending/texas/houston",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 57
     },
     {
       "query": "debt bridge",
@@ -9146,6 +9289,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 15
+    },
+    {
+      "query": "dscr cash-out loans georgia",
+      "page": "/lending/georgia/dscr-refinance",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25
     },
     {
       "query": "dscr financing ct",
@@ -9212,28 +9363,12 @@
       "position": 75
     },
     {
-      "query": "dscr lenders new york city",
-      "page": "/lending/new-york",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 67
-    },
-    {
       "query": "dscr lending for rental properties",
       "page": "/loans/dscr-rental",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 37
-    },
-    {
-      "query": "dscr loan 85 ltv",
-      "page": "/loans/dscr-rental",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 60
     },
     {
       "query": "dscr loan appraisal requirements",
@@ -9284,14 +9419,6 @@
       "position": 63
     },
     {
-      "query": "dscr loan no credit check",
-      "page": "/answers/best-dscr-lender-no-income-verification",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 64
-    },
-    {
       "query": "dscr loan ny",
       "page": "/lending/new-york",
       "clicks": 0,
@@ -9333,6 +9460,14 @@
     },
     {
       "query": "dscr loans texas",
+      "page": "/lending/texas/dscr-loans",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 86
+    },
+    {
+      "query": "dscr loans texas",
       "page": "/lending/texas/dscr-refinance",
       "clicks": 0,
       "impressions": 1,
@@ -9356,20 +9491,20 @@
       "position": 70
     },
     {
+      "query": "dscr rental loans",
+      "page": "/loans/dscr-rental",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64
+    },
+    {
       "query": "dscr rental loans jersey city",
       "page": "/lending/new-jersey",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 74
-    },
-    {
-      "query": "easyrent loans austin",
-      "page": "/lending/texas/austin",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 21
     },
     {
       "query": "emergency real estate funding dallas",
@@ -9436,6 +9571,14 @@
       "position": 86
     },
     {
+      "query": "fha loans nassau",
+      "page": "/lending/new-york/nassau-county",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 89
+    },
+    {
       "query": "finance rateas on bridging loans",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
@@ -9468,12 +9611,12 @@
       "position": 37
     },
     {
-      "query": "fix and flip bridge loan",
+      "query": "fix and flip bridge financing",
       "page": "/loans/bridge",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 25
+      "position": 22
     },
     {
       "query": "fix and flip cost calculator",
@@ -9532,14 +9675,6 @@
       "position": 18
     },
     {
-      "query": "fix and flip line of credit lenders",
-      "page": "/loans/fix-and-flip",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 47
-    },
-    {
       "query": "fix and flip loan costs",
       "page": "/loans/fix-and-flip",
       "clicks": 0,
@@ -9588,14 +9723,6 @@
       "position": 90
     },
     {
-      "query": "fix and flip loans brooklyn",
-      "page": "/loans/fix-and-flip",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 68
-    },
-    {
       "query": "fix and flip loans columbus ga",
       "page": "/lending/georgia",
       "clicks": 0,
@@ -9634,14 +9761,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 30
-    },
-    {
-      "query": "fix and flip loans in georgia",
-      "page": "/lending/georgia",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 40
     },
     {
       "query": "fix and flip loans jersey city",
@@ -9748,28 +9867,12 @@
       "position": 37
     },
     {
-      "query": "fix and flip loans norwalk",
-      "page": "/loans/fix-and-flip",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 44
-    },
-    {
       "query": "fix and flip loans queens new york",
       "page": "/lending/new-york",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 24
-    },
-    {
-      "query": "fix and flip loans stamford",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 50
     },
     {
       "query": "fix and flip loans union new jersey",
@@ -9802,14 +9905,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 57
-    },
-    {
-      "query": "fix and flip loans washington dc",
-      "page": "/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 68
     },
     {
       "query": "fix and flip loans westchester new york",
@@ -9940,14 +10035,6 @@
       "position": 56
     },
     {
-      "query": "ground up construction financing",
-      "page": "/loans/ground-up-construction",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 17
-    },
-    {
       "query": "ground up construction lender",
       "page": "/loans/ground-up-construction",
       "clicks": 0,
@@ -9964,28 +10051,12 @@
       "position": 25
     },
     {
-      "query": "ground up construction loan",
-      "page": "/loans/ground-up-construction",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 19
-    },
-    {
       "query": "ground up construction nj",
       "page": "/loans/ground-up-construction",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 71
-    },
-    {
-      "query": "hard money ct",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 43
     },
     {
       "query": "hard money fix and flip",
@@ -10018,14 +10089,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 78
-    },
-    {
-      "query": "hard money for luxury flips jersey shore",
-      "page": "/lending/new-jersey/west-new-york",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 38
     },
     {
       "query": "hard money for rentals",
@@ -10116,14 +10179,6 @@
       "position": 32
     },
     {
-      "query": "hard money lenders augusta ga",
-      "page": "/lending/georgia/augusta-richmond-county",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 19
-    },
-    {
       "query": "hard money lenders avalon nj",
       "page": "/lending/new-jersey/camden",
       "clicks": 0,
@@ -10156,14 +10211,6 @@
       "position": 98
     },
     {
-      "query": "hard money lenders in nj",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 43
-    },
-    {
       "query": "hard money lenders in ny",
       "page": "/lending/new-york",
       "clicks": 0,
@@ -10178,14 +10225,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 49
-    },
-    {
-      "query": "hard money lenders in savannah ga",
-      "page": "/lending/georgia/savannah",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 33
     },
     {
       "query": "hard money lenders jackson",
@@ -10242,14 +10281,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 12
-    },
-    {
-      "query": "hard money lenders new jersey",
-      "page": "/lending/new-jersey/lakewood",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 87
     },
     {
       "query": "hard money lenders nj",
@@ -10348,6 +10379,14 @@
       "position": 23
     },
     {
+      "query": "hard money lenders without credit check",
+      "page": "/lending/new-jersey/west-new-york",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 71
+    },
+    {
       "query": "hard money lending ny",
       "page": "/lending/new-york",
       "clicks": 0,
@@ -10386,6 +10425,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 43
+    },
+    {
+      "query": "hard money loans atlantic city",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 22
     },
     {
       "query": "hard money loans atlantic city",
@@ -10442,14 +10489,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 21
-    },
-    {
-      "query": "hard money loans long branch",
-      "page": "/lending/new-jersey/camden-county",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 30
     },
     {
       "query": "hard money loans near me",
@@ -10564,14 +10603,6 @@
       "position": 87
     },
     {
-      "query": "home building loan calculator",
-      "page": "/tools/construction-loan-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 67
-    },
-    {
       "query": "home building loans calculator",
       "page": "/tools/construction-loan-calculator",
       "clicks": 0,
@@ -10586,14 +10617,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 79
-    },
-    {
-      "query": "home construction loans calculator",
-      "page": "/tools/construction-loan-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 66
     },
     {
       "query": "home flip calculator",
@@ -10620,6 +10643,14 @@
       "position": 49
     },
     {
+      "query": "house construction loan calculator",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 69
+    },
+    {
       "query": "houston rental income collection",
       "page": "/lending/texas/houston",
       "clicks": 0,
@@ -10636,6 +10667,14 @@
       "position": 23
     },
     {
+      "query": "how do you calculate dscr on a rental property?",
+      "page": "/tools/dscr-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
       "query": "how much are bridging loans",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
@@ -10650,6 +10689,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 65
+    },
+    {
+      "query": "how much can i borrow with a construction loan",
+      "page": "/tools/construction-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72
     },
     {
       "query": "how much construction loan can i afford calculator",
@@ -10682,6 +10729,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 77
+    },
+    {
+      "query": "how much does a bidge loan cost",
+      "page": "/tools/bridge-loan-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72
     },
     {
       "query": "how much does a bridge loan cost",
@@ -10722,22 +10777,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 63
-    },
-    {
-      "query": "how texas clients borrow",
-      "page": "/lending/texas",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 84
-    },
-    {
-      "query": "how to apply for dscr loan",
-      "page": "/blog/how-to-qualify-for-dscr-loan",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 77
     },
     {
       "query": "how to calculate bridging loan",
@@ -10796,6 +10835,14 @@
       "position": 31
     },
     {
+      "query": "in-custody asset lending",
+      "page": "/lending/new-jersey",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 23
+    },
+    {
       "query": "interest rate on a bridge loan",
       "page": "/tools/bridge-loan-calculator",
       "clicks": 0,
@@ -10818,46 +10865,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 44
-    },
-    {
-      "query": "investment property financing ct",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 68
-    },
-    {
-      "query": "investment property loans atlantic city",
-      "page": "/lending/new-jersey/camden",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 79
-    },
-    {
-      "query": "investment property loans columbus ga",
-      "page": "/lending/georgia",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 71
-    },
-    {
-      "query": "investment property loans ct",
-      "page": "/lending/connecticut",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 54
-    },
-    {
-      "query": "investment property loans in texas",
-      "page": "/lending/texas",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 84
     }
   ]
 }
